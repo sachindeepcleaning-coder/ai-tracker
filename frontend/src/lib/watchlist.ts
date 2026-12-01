@@ -194,8 +194,8 @@ export const WATCH_ITEMS: WatchItem[] = [
     context: null,
     params: '~1T (reported)',
     summary:
-      'Reuters (Aug 11, citing The Information) reports NVIDIA is building a 1-trillion-parameter Nemotron 4 to rival open models from China. The 3.5 generation already shipped open (Super VL Oct 15, Bolt E4B Oct 23, Dory 4B Oct 16), so a 1T Nemotron would extend an open-weight line — but NVIDIA has given no size, timing or license commitment for Nemotron 4.',
-    source: { label: 'Reuters Aug 11 (citing The Information)' },
+      'GRADUATED to announced: NVIDIA unveiled the Nemotron 4 open family at GTC Washington on Dec 1 2026 (nvidianews.nvidia.com) - frontier multimodal models for long-running coding/knowledge-work agents, new architecture, up to 5x throughput; Nemotron 4 Super debuts early 2027, Ultra + Lightning later; no weights/benchmarks/params/price yet. Catalog row 390 added as unreleased. Earlier signal: Reuters (Aug 11, citing The Information) reported a ~1-trillion-parameter Nemotron 4; the 3.5 generation already shipped open (Super VL Oct 15, Bolt E4B Oct 23, Dory 4B Oct 16).',
+    source: { label: 'nvidianews.nvidia.com Dec 1 2026' },
   },
   {
     id: 'nanbeige-43-small',

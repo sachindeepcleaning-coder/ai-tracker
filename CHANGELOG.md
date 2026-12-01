@@ -1,5 +1,11 @@
 # Changelog — coding_benchmarks.csv
 
+## Dec 1, 2026 — Nemotron 4 added as unreleased (390); Step 5 GA update (288)
+- Added **Nemotron 4** (390) — NVIDIA, announced Dec 1 2026 at GTC Washington (nvidianews.nvidia.com): open frontier multimodal family for long-running coding/knowledge-work agents, new architecture, up to 5x higher throughput across coding/math/multilingual; Nemotron 4 Super debuts early 2027, Ultra + Lightning later. No weights, benchmarks, parameter count, or price published yet — row added as unreleased with low confidence; watchlist rumor entry graduated to announced
+- Updated **Step 5** (288) from Preview to GA (Dec 1 2026, stepfun.com; API on StepFun/Bailian/OpenRouter at $1/$2.70 per 1M): 600B/27B MoE, 1M ctx, intelligence index 40 (up from 29). Coding gains (vendor): TB4.1 44.4 (from 33.8) with 63% fewer output tokens, DeepSWE v1.1 74.8 (from 62.0), FrontierCode-v2 25.1, SWE-Sweep 3.88%
+- Sweep Dec 1: also found T-Tech T-Decision-1 (0.8B-27B decision models), Ai2 Olmicro (275M-2.7B base), IBM Granite Vision 5.0 4B (document VLM), KT Mi:dm K 3.0 Pro formal launch (general reasoning) — all skipped
+- Catalog now 390 rows (ranks 1-390), 233 open-weight, 278 with release dates; data as of Nov 16, 2026
+
 ## Nov 27, 2026 — GigaChat 4 708B (388) + 37B (389) added
 - Added **GigaChat 4 708B-A41B** (388) — Sber, MIT weights announced Nov 26 2026 (HF ai-sage/GigaChat4-708B-A41B): 708B total / 41B active hybrid MoE with DeepSeek Sparse Attention + Gated DeltaNet, 64 layers, 1M ctx, instant/reasoning modes. Vendor coding (7-hour timeouts): SWE-bench Verified 80.89, SWE-bench Multilingual 77.0, LiveCodeBench v6 88.82, Terminal-Bench 2.1 69.66, TB2.0 71.26, DeepSWE 35.40; RL on coding/tool use/agent workflows, technical report, SGLang/vLLM support; 2x8 H100 (TP16) serving. No external re-run
 - Added **GigaChat 4 37B-A4B** (389) — Sber, open weights under a noncommercial license for individuals (HF ai-sage/GigaChat4-37B-A4B): 37B/4B hybrid MoE, 32 layers, 1M ctx; SWE-V 70.80, SWE-bench Multilingual 61.67, LCB v6 85.00, TB2.1 39.33; runs on 1x H100 80GB with recurrent MTP speculative decoding
