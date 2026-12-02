@@ -1,5 +1,10 @@
 # Changelog — coding_benchmarks.csv
 
+## Dec 2, 2026 — Amazon Ergo 1.0 added (391)
+- Added **Ergo 1.0** (391) — Amazon, open weights Nov 30 2026 (HF Amazon-FMR/Ergo + BF16/MXFP8/DSpark builds; OpenRouter amazon/ergo-1.0 from Dec 1): 1.1T total / 55B active MoE trained specifically for coding agents, 1M ctx. Vendor: DeepSWE 74.2, Terminal-Bench 4.0 46.2, FrontierSWE v2 31.5, TB-Science 0.1 21.3, internal FMR-Bench AI SWE 65.4; narrower focus (lower general knowledge/science by design). $1/$3 per 1M ($0.03 cache); custom Amazon open-weights license with MaaS >$20M/yr clause; no external re-run
+- Sweep Dec 1-2: llm-releases also listed Gemini 4 Argon/Carbon introductory pricing ending Dec 1 ($2/$10 -> $4/$20) and T-Tech T-Decision-1 decision models — no other coding releases
+- Catalog now 391 rows (ranks 1-391), 234 open-weight, 279 with release dates; data as of Nov 16, 2026
+
 ## Dec 1, 2026 — Nemotron 4 added as unreleased (390); Step 5 GA update (288)
 - Added **Nemotron 4** (390) — NVIDIA, announced Dec 1 2026 at GTC Washington (nvidianews.nvidia.com): open frontier multimodal family for long-running coding/knowledge-work agents, new architecture, up to 5x higher throughput across coding/math/multilingual; Nemotron 4 Super debuts early 2027, Ultra + Lightning later. No weights, benchmarks, parameter count, or price published yet — row added as unreleased with low confidence; watchlist rumor entry graduated to announced
 - Updated **Step 5** (288) from Preview to GA (Dec 1 2026, stepfun.com; API on StepFun/Bailian/OpenRouter at $1/$2.70 per 1M): 600B/27B MoE, 1M ctx, intelligence index 40 (up from 29). Coding gains (vendor): TB4.1 44.4 (from 33.8) with 63% fewer output tokens, DeepSWE v1.1 74.8 (from 62.0), FrontierCode-v2 25.1, SWE-Sweep 3.88%
