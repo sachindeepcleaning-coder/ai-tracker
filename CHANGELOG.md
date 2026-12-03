@@ -1,5 +1,11 @@
 # Changelog — coding_benchmarks.csv
 
+## Dec 3, 2026 — Flint 1.1 added (392); GLM-5.4 OpenRouter pricing
+- Added **Flint 1.1** (392) — Recursive, Apache 2.0 weights released Dec 2 2026 (HF RecursiveSI/flint-v1.1; free on OpenRouter as recursive/flint-v1.1:free): 39.8B total / 2.5B active MoE built for coding agents, 262K ctx, multimodal text+image. Upgrade over Flint v1.0 (row 330): Terminal-Bench 2.1 64.5 (from 54.9), MCP-Atlas 66.8 (from 44.2), fewer tool-call errors. Release date is past the Nov 16 catalog snapshot, so `released` stays null per the catalog future-date rule
+- Updated row 382 **GLM-5.4**: per-token API is live on OpenRouter (Dec 2) at $1.40 in / $4.40 out per 1M tokens ($0.26 cache); open weights still planned after safety hardening
+- Sweep Dec 2-3: skipped non-coding launches (VisionPsy2-850M/490M VLMs, Evon v3.5 Indic MoE, MolmoWeb 2 4B/9B/27B visual web agents, DR Tulu 2 deep-research agent, GPT-6.2 Cyber announcement, Gemini 4 Argon deprecation)
+- Catalog now 392 rows (ranks 1-392), 235 open-weight, 279 with release dates; data as of Nov 16, 2026
+
 ## Dec 2, 2026 — Amazon Ergo 1.0 added (391)
 - Added **Ergo 1.0** (391) — Amazon, open weights Nov 30 2026 (HF Amazon-FMR/Ergo + BF16/MXFP8/DSpark builds; OpenRouter amazon/ergo-1.0 from Dec 1): 1.1T total / 55B active MoE trained specifically for coding agents, 1M ctx. Vendor: DeepSWE 74.2, Terminal-Bench 4.0 46.2, FrontierSWE v2 31.5, TB-Science 0.1 21.3, internal FMR-Bench AI SWE 65.4; narrower focus (lower general knowledge/science by design). $1/$3 per 1M ($0.03 cache); custom Amazon open-weights license with MaaS >$20M/yr clause; no external re-run
 - Sweep Dec 1-2: llm-releases also listed Gemini 4 Argon/Carbon introductory pricing ending Dec 1 ($2/$10 -> $4/$20) and T-Tech T-Decision-1 decision models — no other coding releases
