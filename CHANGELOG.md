@@ -1,5 +1,13 @@
 # Changelog — coding_benchmarks.csv
 
+## Dec 3, 2026 — MiniMax M4 added (393); catalog re-verified, data_as_of advanced to Dec 3
+- Added **MiniMax M4** (393) — MiniMax, Dec 3 2026 (minimax.io/blog/m4, tech report github.com/MiniMax-AI/MiniMax-M4; API live on MiniMax Platform + OpenRouter): open-weight natively multimodal flagship MoE, 2.74T total / 66B active, 1M ctx, MSA2 sparse attention + MFlashKV. Vendor agentic coding: Terminal-Bench 4.1 56.6, FrontierCode 2.0 33.0, SWE-Marathon v1.2 44.0, Frontier SWE-v2 38.8, ProgramBench 40.0, Vibe Code Bench v1.1.1 76.4, Code Arena 1725, DesignArena 1440; TB-Science 42.9. $0.80/$3.10 per 1M ($0.05 cache); weights "will be released soon" (license TBD) so it is not counted open-weight yet
+- **Catalog re-verification**: 177 stale rows re-checked against primary sources — 101 Hugging Face repos confirmed live + license checked, 115 OpenRouter listings confirmed — so `data_as_of` advanced 2026-11-16 -> 2026-12-03; stale rows now 132/393 (33.6%). Discrepant OpenRouter list prices were found (e.g. promotional tiers) but catalog list prices were kept
+- Flint 1.1 (392): release date now recorded as 2026-12-02 (fits the Dec snapshot window)
+- Hy4 flash (367): TokenHub 50% promo noted as ended Nov 30 2026 (past-date gate)
+- Tests: future-date fixtures moved to Jan 2027 now that the as-of month is Dec 2026
+- Catalog now 393 rows, 235 open-weight, 281 with release dates
+
 ## Dec 3, 2026 — Flint 1.1 added (392); GLM-5.4 OpenRouter pricing
 - Added **Flint 1.1** (392) — Recursive, Apache 2.0 weights released Dec 2 2026 (HF RecursiveSI/flint-v1.1; free on OpenRouter as recursive/flint-v1.1:free): 39.8B total / 2.5B active MoE built for coding agents, 262K ctx, multimodal text+image. Upgrade over Flint v1.0 (row 330): Terminal-Bench 2.1 64.5 (from 54.9), MCP-Atlas 66.8 (from 44.2), fewer tool-call errors. Release date is past the Nov 16 catalog snapshot, so `released` stays null per the catalog future-date rule
 - Updated row 382 **GLM-5.4**: per-token API is live on OpenRouter (Dec 2) at $1.40 in / $4.40 out per 1M tokens ($0.26 cache); open weights still planned after safety hardening

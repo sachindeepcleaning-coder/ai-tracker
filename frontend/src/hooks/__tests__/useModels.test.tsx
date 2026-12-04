@@ -127,7 +127,7 @@ describe('useModels wiring — regressions for #1, #2, #5, #8', () => {
     const swe2 = { model: 'SWE-2', rank: '265', released: '2026-09-15' } as Model
     const flash = { model: 'DeepSeek V4.1 Flash', rank: '256', released: '2026-09-10' } as Model
     expect(compare(swe2, flash, 'latest')).toBeLessThan(0)
-    const future = { model: 'Gemini 3.7 Flash', rank: '99', released: '2026-12-31' } as Model
+    const future = { model: 'Gemini 3.7 Flash', rank: '99', released: '2027-01-31' } as Model
     const invalid = { model: 'Gemini 3.1 Pro', rank: '98', released: '2026-10-66' } as Model
     const missing = { model: 'No Date', rank: '1', released: null } as Model
     for (const bad of [future, invalid, missing]) {

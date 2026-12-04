@@ -69,7 +69,7 @@
       "price_in_inr_per_mtok": 475.6,
       "price_out_inr_per_mtok": 2378,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -81,7 +81,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "premium",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: anthropic.com/pricing ($5/$25).",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: anthropic.com/pricing ($5/$25).",
       "indep": false
     },
     {
@@ -111,7 +111,7 @@
       "price_in_inr_per_mtok": 475.6,
       "price_out_inr_per_mtok": 2378,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -123,7 +123,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "premium",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: anthropic.com/pricing ($5/$25).",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: anthropic.com/pricing ($5/$25).",
       "indep": false
     },
     {
@@ -153,7 +153,7 @@
       "price_in_inr_per_mtok": 380.48,
       "price_out_inr_per_mtok": 1902.4,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -165,7 +165,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "premium",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -279,7 +279,7 @@
       "price_in_inr_per_mtok": 190.24,
       "price_out_inr_per_mtok": 760.96,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -291,7 +291,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Single bench 71.7% ; medium confidence; check AA/BenchLM for independent scores",
+      "note_excerpt": "Single bench 71.7% ; medium confidence; check AA/BenchLM for independent scores Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -321,7 +321,7 @@
       "price_in_inr_per_mtok": 475.6,
       "price_out_inr_per_mtok": 2853.6,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -333,7 +333,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "premium",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -363,7 +363,7 @@
       "price_in_inr_per_mtok": 190.24,
       "price_out_inr_per_mtok": 951.2,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -375,7 +375,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Single bench 85.2% ; medium confidence; check AA/BenchLM for independent scores re-verified 2026-10-17: anthropic.com/pricing ($2/$10).",
+      "note_excerpt": "Single bench 85.2% ; medium confidence; check AA/BenchLM for independent scores re-verified 2026-12-03: anthropic.com/pricing ($2/$10).",
       "indep": false
     },
     {
@@ -405,7 +405,7 @@
       "price_in_inr_per_mtok": 166.46,
       "price_out_inr_per_mtok": 1331.68,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -417,7 +417,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -447,7 +447,7 @@
       "price_in_inr_per_mtok": 28.54,
       "price_out_inr_per_mtok": 114.14,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -459,7 +459,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Single bench 80.5% ; medium confidence; check AA/BenchLM for independent scores re-verified 2026-10-17: HF MiniMaxAI/MiniMax-M3 (other).",
+      "note_excerpt": "Single bench 80.5% ; medium confidence; check AA/BenchLM for independent scores re-verified 2026-12-03: HF MiniMaxAI/MiniMax-M3 (other).",
       "indep": false
     },
     {
@@ -489,7 +489,7 @@
       "price_in_inr_per_mtok": 285.36,
       "price_out_inr_per_mtok": 1426.8,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -501,7 +501,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "premium",
-      "note_excerpt": "Vendor-reported bench; indep DeepSWE 69.0 (Datacurve) above vendor 67.5; check AA/Scale verification re-verified 2026-10-17: HF…",
+      "note_excerpt": "Vendor-reported bench; indep DeepSWE 69.0 (Datacurve) above vendor 67.5; check AA/Scale verification re-verified 2026-12-03: HF…",
       "indep": true
     },
     {
@@ -531,7 +531,7 @@
       "price_in_inr_per_mtok": 71.34,
       "price_out_inr_per_mtok": 332.92,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -543,7 +543,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF moonshotai/Kimi-K2.6 (other).",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF moonshotai/Kimi-K2.6 (other).",
       "indep": false
     },
     {
@@ -573,7 +573,7 @@
       "price_in_inr_per_mtok": 118.9,
       "price_out_inr_per_mtok": 356.7,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -585,7 +585,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -615,7 +615,7 @@
       "price_in_inr_per_mtok": 285.36,
       "price_out_inr_per_mtok": 1426.8,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -627,7 +627,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "premium",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: anthropic.com/pricing ($3/$15).",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: anthropic.com/pricing ($3/$15).",
       "indep": false
     },
     {
@@ -699,7 +699,7 @@
       "price_in_inr_per_mtok": 47.56,
       "price_out_inr_per_mtok": 285.36,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -711,7 +711,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -741,7 +741,7 @@
       "price_in_inr_per_mtok": 40.9,
       "price_out_inr_per_mtok": 82.75,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -753,7 +753,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Single bench 78.9% ; medium confidence; check AA/BenchLM for independent scores re-verified 2026-10-17: HF XiaomiMiMo/MiMo-V2.5-Pro (mit).",
+      "note_excerpt": "Single bench 78.9% ; medium confidence; check AA/BenchLM for independent scores re-verified 2026-12-03: HF XiaomiMiMo/MiMo-V2.5-Pro (mit).",
       "indep": false
     },
     {
@@ -909,7 +909,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -951,7 +951,7 @@
       "price_in_inr_per_mtok": 95.12,
       "price_out_inr_per_mtok": 418.53,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -1035,7 +1035,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -1047,7 +1047,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF moonshotai/Kimi-K2.5 (other).",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF moonshotai/Kimi-K2.5 (other).",
       "indep": false
     },
     {
@@ -1119,7 +1119,7 @@
       "price_in_inr_per_mtok": 28.54,
       "price_out_inr_per_mtok": 114.14,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -1131,7 +1131,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Single bench 75.8% ; medium confidence; check AA/BenchLM for independent scores re-verified 2026-10-17: HF MiniMaxAI/MiniMax-M2.5 (other).",
+      "note_excerpt": "Single bench 75.8% ; medium confidence; check AA/BenchLM for independent scores re-verified 2026-12-03: HF MiniMaxAI/MiniMax-M2.5 (other).",
       "indep": false
     },
     {
@@ -1203,7 +1203,7 @@
       "price_in_inr_per_mtok": 142.68,
       "price_out_inr_per_mtok": 713.4,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -1215,7 +1215,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Single bench 77.6% ; medium confidence; check AA/BenchLM for independent scores re-verified 2026-10-17: docs.mistral.ai/models.",
+      "note_excerpt": "Single bench 77.6% ; medium confidence; check AA/BenchLM for independent scores re-verified 2026-12-03: docs.mistral.ai/models.",
       "indep": false
     },
     {
@@ -1287,7 +1287,7 @@
       "price_in_inr_per_mtok": 57.07,
       "price_out_inr_per_mtok": 342.43,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -1299,7 +1299,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF Qwen/Qwen3.6-27B (apache-2.0).",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF Qwen/Qwen3.6-27B (apache-2.0).",
       "indep": false
     },
     {
@@ -1329,7 +1329,7 @@
       "price_in_inr_per_mtok": 95.12,
       "price_out_inr_per_mtok": 475.6,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -1341,7 +1341,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: anthropic.com/pricing ($1/$5).",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: anthropic.com/pricing ($1/$5).",
       "indep": false
     },
     {
@@ -1371,7 +1371,7 @@
       "price_in_inr_per_mtok": 26.63,
       "price_out_inr_per_mtok": 39.95,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -1383,7 +1383,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -1455,7 +1455,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -1467,7 +1467,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF Qwen/Qwen3.6-35B-A3B…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF Qwen/Qwen3.6-35B-A3B…",
       "indep": false
     },
     {
@@ -1581,7 +1581,7 @@
       "price_in_inr_per_mtok": 38.05,
       "price_out_inr_per_mtok": 166.46,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -1593,7 +1593,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -1749,7 +1749,7 @@
       "price_in_inr_per_mtok": 26.63,
       "price_out_inr_per_mtok": 104.63,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -1761,7 +1761,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF deepseek-ai/DeepSeek-V3 (no…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF deepseek-ai/DeepSeek-V3 (no…",
       "indep": false
     },
     {
@@ -1791,7 +1791,7 @@
       "price_in_inr_per_mtok": 118.9,
       "price_out_inr_per_mtok": 237.8,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -1803,7 +1803,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Single bench 70.0% ; medium confidence; check AA/BenchLM for independent scores re-verified 2026-10-17: docs.x.ai/models (grok-4.7 +…",
+      "note_excerpt": "Single bench 70.0% ; medium confidence; check AA/BenchLM for independent scores re-verified 2026-12-03: docs.x.ai/models (grok-4.7 +…",
       "indep": false
     },
     {
@@ -1833,7 +1833,7 @@
       "price_in_inr_per_mtok": 190.24,
       "price_out_inr_per_mtok": 570.72,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -1845,7 +1845,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Vendor-reported bench; check independent AA/Scale/BenchLM verification",
+      "note_excerpt": "Vendor-reported bench; check independent AA/Scale/BenchLM verification Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -1959,7 +1959,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -1971,7 +1971,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -2127,7 +2127,7 @@
       "price_in_inr_per_mtok": 28.54,
       "price_out_inr_per_mtok": 228.29,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -2139,7 +2139,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF Qwen/Qwen3.5-27B (apache-2.0).",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF Qwen/Qwen3.5-27B (apache-2.0).",
       "indep": false
     },
     {
@@ -2169,7 +2169,7 @@
       "price_in_inr_per_mtok": 12.37,
       "price_out_inr_per_mtok": 36.15,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -2181,7 +2181,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Sparse bench coverage — no SWE-V/TB; vendor-reported only; low confidence re-verified 2026-10-17: HF google/gemma-4-31B (apache-2.0).",
+      "note_excerpt": "Sparse bench coverage — no SWE-V/TB; vendor-reported only; low confidence re-verified 2026-12-03: HF google/gemma-4-31B (apache-2.0).",
       "indep": false
     },
     {
@@ -2253,7 +2253,7 @@
       "price_in_inr_per_mtok": 12.37,
       "price_out_inr_per_mtok": 38.05,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -2265,7 +2265,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Sparse bench coverage — no SWE-V/TB; vendor-reported only; low confidence re-verified 2026-10-17: HF google/gemma-4-26B-A4B (apache-2.0).",
+      "note_excerpt": "Sparse bench coverage — no SWE-V/TB; vendor-reported only; low confidence re-verified 2026-12-03: HF google/gemma-4-26B-A4B (apache-2.0).",
       "indep": false
     },
     {
@@ -2337,7 +2337,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -2349,7 +2349,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF Qwen/Qwen3.5-122B-A10B…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF Qwen/Qwen3.5-122B-A10B…",
       "indep": false
     },
     {
@@ -2421,7 +2421,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -2433,7 +2433,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF Qwen/Qwen3.5-35B-A3B…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF Qwen/Qwen3.5-35B-A3B…",
       "indep": false
     },
     {
@@ -2505,7 +2505,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -2517,7 +2517,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF Qwen/Qwen3-235B-A22B…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF Qwen/Qwen3-235B-A22B…",
       "indep": false
     },
     {
@@ -2673,7 +2673,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -2685,7 +2685,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Sparse bench coverage — no SWE-V/TB; vendor-reported only; low confidence re-verified 2026-10-17: HF google/gemma-4-12B (apache-2.0).",
+      "note_excerpt": "Sparse bench coverage — no SWE-V/TB; vendor-reported only; low confidence re-verified 2026-12-03: HF google/gemma-4-12B (apache-2.0).",
       "indep": false
     },
     {
@@ -2925,7 +2925,7 @@
       "price_in_inr_per_mtok": 0,
       "price_out_inr_per_mtok": 0,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -2937,7 +2937,7 @@
       "released_src": "curated",
       "is_free": true,
       "price_band": "free",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF zai-org/GLM-5 (mit).",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF zai-org/GLM-5 (mit).",
       "indep": false
     },
     {
@@ -3345,7 +3345,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -3357,7 +3357,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF Qwen/Qwen3.5-9B (apache-2.0).",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF Qwen/Qwen3.5-9B (apache-2.0).",
       "indep": false
     },
     {
@@ -3513,7 +3513,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -3525,7 +3525,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF…",
       "indep": false
     },
     {
@@ -3555,7 +3555,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -3567,7 +3567,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF Qwen/Qwen3.5-4B (apache-2.0).",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF Qwen/Qwen3.5-4B (apache-2.0).",
       "indep": false
     },
     {
@@ -3597,7 +3597,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -3609,7 +3609,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -3639,7 +3639,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -3651,7 +3651,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF moonshotai/Kimi-K2-Instruct…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF moonshotai/Kimi-K2-Instruct…",
       "indep": false
     },
     {
@@ -3681,7 +3681,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -3693,7 +3693,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Sparse bench coverage — no SWE-V/TB; vendor-reported only; low confidence re-verified 2026-10-17: HF google/gemma-4-E4B (apache-2.0).",
+      "note_excerpt": "Sparse bench coverage — no SWE-V/TB; vendor-reported only; low confidence re-verified 2026-12-03: HF google/gemma-4-E4B (apache-2.0).",
       "indep": false
     },
     {
@@ -3723,7 +3723,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -3735,7 +3735,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Sparse bench coverage — no SWE-V/TB; vendor-reported only; low confidence re-verified 2026-10-17: HF openbmb/MiniCPM-SALA (apache-2.0).",
+      "note_excerpt": "Sparse bench coverage — no SWE-V/TB; vendor-reported only; low confidence re-verified 2026-12-03: HF openbmb/MiniCPM-SALA (apache-2.0).",
       "indep": false
     },
     {
@@ -3765,7 +3765,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -3777,7 +3777,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF…",
       "indep": false
     },
     {
@@ -3849,7 +3849,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -3861,7 +3861,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Sparse bench coverage — no SWE-V/TB; vendor-reported only; low confidence re-verified 2026-10-17: HF google/gemma-4-E2B (apache-2.0).",
+      "note_excerpt": "Sparse bench coverage — no SWE-V/TB; vendor-reported only; low confidence re-verified 2026-12-03: HF google/gemma-4-E2B (apache-2.0).",
       "indep": false
     },
     {
@@ -3933,7 +3933,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -3945,7 +3945,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -3975,7 +3975,7 @@
       "price_in_inr_per_mtok": 9.51,
       "price_out_inr_per_mtok": 26.63,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -3987,7 +3987,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Vendor-reported bench; check independent AA/Scale/BenchLM verification re-verified 2026-10-17: HF XiaomiMiMo/MiMo-V2.5 (mit).",
+      "note_excerpt": "Vendor-reported bench; check independent AA/Scale/BenchLM verification re-verified 2026-12-03: HF XiaomiMiMo/MiMo-V2.5 (mit).",
       "indep": false
     },
     {
@@ -4311,7 +4311,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -4323,7 +4323,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Sparse bench coverage — no SWE-V/TB; vendor-reported only; low confidence re-verified 2026-10-17: HF meta-llama/Llama-4-Maverick-17B-128E…",
+      "note_excerpt": "Sparse bench coverage — no SWE-V/TB; vendor-reported only; low confidence re-verified 2026-12-03: HF meta-llama/Llama-4-Maverick-17B-128E…",
       "indep": false
     },
     {
@@ -4353,7 +4353,7 @@
       "price_in_inr_per_mtok": 3.52,
       "price_out_inr_per_mtok": 9.51,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -4365,7 +4365,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF openai/gpt-oss-120b…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF openai/gpt-oss-120b…",
       "indep": false
     },
     {
@@ -4437,7 +4437,7 @@
       "price_in_inr_per_mtok": 9.51,
       "price_out_inr_per_mtok": 41.85,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -4449,7 +4449,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -4479,7 +4479,7 @@
       "price_in_inr_per_mtok": 9.51,
       "price_out_inr_per_mtok": 28.54,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -4491,7 +4491,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -4521,7 +4521,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -4533,7 +4533,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF Qwen/QwQ-32B (apache-2.0).",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF Qwen/QwQ-32B (apache-2.0).",
       "indep": false
     },
     {
@@ -4563,7 +4563,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -4605,7 +4605,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -4617,7 +4617,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF…",
       "indep": false
     },
     {
@@ -4647,7 +4647,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -4659,7 +4659,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF…",
       "indep": false
     },
     {
@@ -4689,7 +4689,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -4701,7 +4701,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF…",
       "indep": false
     },
     {
@@ -4731,7 +4731,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -4743,7 +4743,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF…",
       "indep": false
     },
     {
@@ -5277,7 +5277,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -5289,7 +5289,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Vendor-reported bench; check independent AA/Scale/BenchLM verification",
+      "note_excerpt": "Vendor-reported bench; check independent AA/Scale/BenchLM verification Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -5319,7 +5319,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -5331,7 +5331,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Vendor-reported bench; check independent AA/Scale/BenchLM verification re-verified 2026-10-17: HF LGAI-EXAONE/K-EXAONE-236B-A23B (other).",
+      "note_excerpt": "Vendor-reported bench; check independent AA/Scale/BenchLM verification re-verified 2026-12-03: HF LGAI-EXAONE/K-EXAONE-236B-A23B (other).",
       "indep": false
     },
     {
@@ -5445,7 +5445,7 @@
       "price_in_inr_per_mtok": 38.05,
       "price_out_inr_per_mtok": 152.19,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -5457,7 +5457,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF…",
       "indep": false
     },
     {
@@ -5487,7 +5487,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -5499,7 +5499,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF…",
       "indep": false
     },
     {
@@ -5613,7 +5613,7 @@
       "price_in_inr_per_mtok": 118.9,
       "price_out_inr_per_mtok": 951.2,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -5625,7 +5625,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -5655,7 +5655,7 @@
       "price_in_inr_per_mtok": 118.9,
       "price_out_inr_per_mtok": 951.2,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -5667,7 +5667,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -5697,7 +5697,7 @@
       "price_in_inr_per_mtok": 166.46,
       "price_out_inr_per_mtok": 1331.68,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -5709,7 +5709,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -5739,7 +5739,7 @@
       "price_in_inr_per_mtok": 166.46,
       "price_out_inr_per_mtok": 1331.68,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -5751,7 +5751,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -5823,7 +5823,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -5835,7 +5835,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -5949,7 +5949,7 @@
       "price_in_inr_per_mtok": 237.8,
       "price_out_inr_per_mtok": 1426.8,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -5961,7 +5961,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "premium",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -5991,7 +5991,7 @@
       "price_in_inr_per_mtok": 2853.6,
       "price_out_inr_per_mtok": 17121.6,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -6003,7 +6003,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "premium",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -6033,7 +6033,7 @@
       "price_in_inr_per_mtok": 2853.6,
       "price_out_inr_per_mtok": 17121.6,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -6045,7 +6045,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "premium",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -6075,7 +6075,7 @@
       "price_in_inr_per_mtok": 142.68,
       "price_out_inr_per_mtok": 856.08,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -6087,7 +6087,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: ai.google.dev + Vertex model…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: ai.google.dev + Vertex model…",
       "indep": false
     },
     {
@@ -6159,7 +6159,7 @@
       "price_in_inr_per_mtok": 47.56,
       "price_out_inr_per_mtok": 285.36,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -6171,7 +6171,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: ai.google.dev + Vertex model…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: ai.google.dev + Vertex model…",
       "indep": false
     },
     {
@@ -6369,7 +6369,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -6381,7 +6381,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Sparse coding benchmarks; vendor-reported only; low signal — planning estimate only",
+      "note_excerpt": "Sparse coding benchmarks; vendor-reported only; low signal — planning estimate only Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -6411,7 +6411,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -6423,7 +6423,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF inclusionAI/Ling-2.6-1T (mit).",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF inclusionAI/Ling-2.6-1T (mit).",
       "indep": false
     },
     {
@@ -6453,7 +6453,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -6465,7 +6465,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Sparse coding benchmarks; vendor-reported only; low signal — planning estimate only re-verified 2026-10-17: HF inclusionAI/Ring-2.6-1T…",
+      "note_excerpt": "Sparse coding benchmarks; vendor-reported only; low signal — planning estimate only re-verified 2026-12-03: HF inclusionAI/Ring-2.6-1T…",
       "indep": false
     },
     {
@@ -6537,7 +6537,7 @@
       "price_in_inr_per_mtok": 133.17,
       "price_out_inr_per_mtok": 418.53,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -6549,7 +6549,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF zai-org/GLM-5.2 (mit).",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF zai-org/GLM-5.2 (mit).",
       "indep": false
     },
     {
@@ -6579,7 +6579,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -6591,7 +6591,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF zai-org/GLM-4.6 (mit).",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF zai-org/GLM-4.6 (mit).",
       "indep": false
     },
     {
@@ -6705,7 +6705,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -6717,7 +6717,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -6831,7 +6831,7 @@
       "price_in_inr_per_mtok": 23.78,
       "price_out_inr_per_mtok": 190.24,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -6843,7 +6843,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -6915,7 +6915,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -6927,7 +6927,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Closed API-only; no local weights; sparse bench coverage — planning estimate only",
+      "note_excerpt": "Closed API-only; no local weights; sparse bench coverage — planning estimate only Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -7041,7 +7041,7 @@
       "price_in_inr_per_mtok": 28.54,
       "price_out_inr_per_mtok": 114.14,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -7053,7 +7053,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Vendor-reported bench; check independent AA/Scale/BenchLM verification re-verified 2026-10-17: HF MiniMaxAI/MiniMax-M2 (other).",
+      "note_excerpt": "Vendor-reported bench; check independent AA/Scale/BenchLM verification re-verified 2026-12-03: HF MiniMaxAI/MiniMax-M2 (other).",
       "indep": false
     },
     {
@@ -7083,7 +7083,7 @@
       "price_in_inr_per_mtok": 28.54,
       "price_out_inr_per_mtok": 114.14,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -7095,7 +7095,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Vendor-reported bench; check independent AA/Scale/BenchLM verification re-verified 2026-10-17: HF MiniMaxAI/MiniMax-M2.1 (other).",
+      "note_excerpt": "Vendor-reported bench; check independent AA/Scale/BenchLM verification re-verified 2026-12-03: HF MiniMaxAI/MiniMax-M2.1 (other).",
       "indep": false
     },
     {
@@ -7125,7 +7125,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -7137,7 +7137,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Vendor-reported bench; check independent AA/Scale/BenchLM verification re-verified 2026-10-17: HF MiniMaxAI/MiniMax-M1-80k (apache-2.0).",
+      "note_excerpt": "Vendor-reported bench; check independent AA/Scale/BenchLM verification re-verified 2026-12-03: HF MiniMaxAI/MiniMax-M1-80k (apache-2.0).",
       "indep": false
     },
     {
@@ -7167,7 +7167,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -7179,7 +7179,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Vendor-reported bench; check independent AA/Scale/BenchLM verification re-verified 2026-10-17: HF MiniMaxAI/MiniMax-M1-40k (apache-2.0).",
+      "note_excerpt": "Vendor-reported bench; check independent AA/Scale/BenchLM verification re-verified 2026-12-03: HF MiniMaxAI/MiniMax-M1-40k (apache-2.0).",
       "indep": false
     },
     {
@@ -7209,7 +7209,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -7221,7 +7221,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Sparse coding benchmarks; vendor-reported only; low signal — planning estimate only re-verified 2026-10-17: HF…",
+      "note_excerpt": "Sparse coding benchmarks; vendor-reported only; low signal — planning estimate only re-verified 2026-12-03: HF…",
       "indep": false
     },
     {
@@ -7251,7 +7251,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -7263,7 +7263,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Sparse coding benchmarks; vendor-reported only; low signal — planning estimate only re-verified 2026-10-17: HF…",
+      "note_excerpt": "Sparse coding benchmarks; vendor-reported only; low signal — planning estimate only re-verified 2026-12-03: HF…",
       "indep": false
     },
     {
@@ -7293,7 +7293,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -7305,7 +7305,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF…",
       "indep": false
     },
     {
@@ -7335,7 +7335,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -7347,7 +7347,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF Qwen/Qwen2.5-72B-Instruct…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF Qwen/Qwen2.5-72B-Instruct…",
       "indep": false
     },
     {
@@ -7377,7 +7377,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -7389,7 +7389,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF Qwen/Qwen2.5-32B-Instruct…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF Qwen/Qwen2.5-32B-Instruct…",
       "indep": false
     },
     {
@@ -7419,7 +7419,7 @@
       "price_in_inr_per_mtok": 26.63,
       "price_out_inr_per_mtok": 108.44,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -7431,7 +7431,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Vendor-reported bench; check independent AA/Scale/BenchLM verification re-verified 2026-10-17: HF deepseek-ai/DeepSeek-V3-0324 (mit).",
+      "note_excerpt": "Vendor-reported bench; check independent AA/Scale/BenchLM verification re-verified 2026-12-03: HF deepseek-ai/DeepSeek-V3-0324 (mit).",
       "indep": false
     },
     {
@@ -7461,7 +7461,7 @@
       "price_in_inr_per_mtok": 52.32,
       "price_out_inr_per_mtok": 208.31,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -7473,7 +7473,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Vendor-reported bench; check independent AA/Scale/BenchLM verification re-verified 2026-10-17: HF deepseek-ai/DeepSeek-R1-0528 (mit).",
+      "note_excerpt": "Vendor-reported bench; check independent AA/Scale/BenchLM verification re-verified 2026-12-03: HF deepseek-ai/DeepSeek-R1-0528 (mit).",
       "indep": false
     },
     {
@@ -7503,7 +7503,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -7515,7 +7515,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF deepseek-ai/DeepSeek-R1-Zero…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF deepseek-ai/DeepSeek-R1-Zero…",
       "indep": false
     },
     {
@@ -7587,7 +7587,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -7599,7 +7599,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF zai-org/GLM-4.5-Air (mit).",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF zai-org/GLM-4.5-Air (mit).",
       "indep": false
     },
     {
@@ -7755,7 +7755,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -7767,7 +7767,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Llama 4 Scout 109B/17B open weights (Llama 4 Community); sparse bench coverage re-verified 2026-10-17: HF…",
+      "note_excerpt": "Llama 4 Scout 109B/17B open weights (Llama 4 Community); sparse bench coverage re-verified 2026-12-03: HF…",
       "indep": false
     },
     {
@@ -7797,7 +7797,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -7809,7 +7809,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -7923,7 +7923,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -7935,7 +7935,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF moonshotai/Kimi-K2-Instruct…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF moonshotai/Kimi-K2-Instruct…",
       "indep": false
     },
     {
@@ -7965,7 +7965,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -7977,7 +7977,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Vendor-reported bench; check independent AA/Scale/BenchLM verification re-verified 2026-10-17: HF moonshotai/Kimi-K2-Thinking (other).",
+      "note_excerpt": "Vendor-reported bench; check independent AA/Scale/BenchLM verification re-verified 2026-12-03: HF moonshotai/Kimi-K2-Thinking (other).",
       "indep": false
     },
     {
@@ -8007,7 +8007,7 @@
       "price_in_inr_per_mtok": 90.36,
       "price_out_inr_per_mtok": 380.48,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -8019,7 +8019,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF moonshotai/Kimi-K2.7-Code…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF moonshotai/Kimi-K2.7-Code…",
       "indep": false
     },
     {
@@ -8217,7 +8217,7 @@
       "price_in_inr_per_mtok": 190.24,
       "price_out_inr_per_mtok": 1141.44,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -8229,7 +8229,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -8259,7 +8259,7 @@
       "price_in_inr_per_mtok": 19.02,
       "price_out_inr_per_mtok": 114.14,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -8271,7 +8271,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -8469,7 +8469,7 @@
       "price_in_inr_per_mtok": 71.34,
       "price_out_inr_per_mtok": 356.7,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -8481,7 +8481,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: ai.google.dev + Vertex model…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: ai.google.dev + Vertex model…",
       "indep": false
     },
     {
@@ -8511,7 +8511,7 @@
       "price_in_inr_per_mtok": 118.9,
       "price_out_inr_per_mtok": 404.26,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -8523,7 +8523,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -8553,7 +8553,7 @@
       "price_in_inr_per_mtok": 19.02,
       "price_out_inr_per_mtok": 114.14,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -8565,7 +8565,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -8595,7 +8595,7 @@
       "price_in_inr_per_mtok": 28.54,
       "price_out_inr_per_mtok": 237.8,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -8607,7 +8607,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: ai.google.dev + Vertex model…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: ai.google.dev + Vertex model…",
       "indep": false
     },
     {
@@ -8847,7 +8847,7 @@
       "price_in_inr_per_mtok": 475.6,
       "price_out_inr_per_mtok": 2378,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -8859,7 +8859,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "premium",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: anthropic.com/pricing ($5/$25).",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: anthropic.com/pricing ($5/$25).",
       "indep": false
     },
     {
@@ -8889,7 +8889,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -8901,7 +8901,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF inclusionAI/Ling-3.0-flash…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF inclusionAI/Ling-3.0-flash…",
       "indep": false
     },
     {
@@ -8931,7 +8931,7 @@
       "price_in_inr_per_mtok": 66.58,
       "price_out_inr_per_mtok": 133.17,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -8943,7 +8943,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Closed API-only; no local weights; sparse bench coverage — planning estimate only",
+      "note_excerpt": "Closed API-only; no local weights; sparse bench coverage — planning estimate only Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -9015,7 +9015,7 @@
       "price_in_inr_per_mtok": 0,
       "price_out_inr_per_mtok": 0,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -9027,7 +9027,7 @@
       "released_src": null,
       "is_free": true,
       "price_band": "free",
-      "note_excerpt": "Single bench 68.5% ; medium confidence; check AA/BenchLM for independent scores re-verified 2026-10-17: HF OpenPangu/OpenPangu-2.0-Pro (no…",
+      "note_excerpt": "Single bench 68.5% ; medium confidence; check AA/BenchLM for independent scores re-verified 2026-12-03: HF OpenPangu/OpenPangu-2.0-Pro (no…",
       "indep": false
     },
     {
@@ -9141,7 +9141,7 @@
       "price_in_inr_per_mtok": 40.43,
       "price_out_inr_per_mtok": 242.56,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "artificial-analysis",
       "confidence": "high",
       "is_orchestrator": false,
@@ -9153,7 +9153,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "LCB 90.3 + TB 73.0; Apache 2.0 dense 27B; strong Q4 14GB re-verified 2026-10-17: HF Qwen/Qwen3.8-27B (apache-2.0).",
+      "note_excerpt": "LCB 90.3 + TB 73.0; Apache 2.0 dense 27B; strong Q4 14GB re-verified 2026-12-03: HF Qwen/Qwen3.8-27B (apache-2.0).",
       "indep": true
     },
     {
@@ -9225,7 +9225,7 @@
       "price_in_inr_per_mtok": 5.71,
       "price_out_inr_per_mtok": 17.12,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -9237,7 +9237,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF inclusionAI/Ling-3.0-Tiny…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF inclusionAI/Ling-3.0-Tiny…",
       "indep": false
     },
     {
@@ -9267,7 +9267,7 @@
       "price_in_inr_per_mtok": 133.17,
       "price_out_inr_per_mtok": 418.53,
       "model_type": "foundation",
-      "last_verified": "2026-10-08",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -9309,7 +9309,7 @@
       "price_in_inr_per_mtok": 71.34,
       "price_out_inr_per_mtok": 356.7,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -9321,7 +9321,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: ai.google.dev + Vertex model…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: ai.google.dev + Vertex model…",
       "indep": false
     },
     {
@@ -9351,7 +9351,7 @@
       "price_in_inr_per_mtok": 118.9,
       "price_out_inr_per_mtok": 404.26,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -9363,7 +9363,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -9393,7 +9393,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -9405,7 +9405,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF meta-models/Muse-Glimmer-30B…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF meta-models/Muse-Glimmer-30B…",
       "indep": false
     },
     {
@@ -9435,7 +9435,7 @@
       "price_in_inr_per_mtok": 40.9,
       "price_out_inr_per_mtok": 196.9,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -9447,7 +9447,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Closed API-only; no local weights; sparse bench coverage — planning estimate only",
+      "note_excerpt": "Closed API-only; no local weights; sparse bench coverage — planning estimate only Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -9477,7 +9477,7 @@
       "price_in_inr_per_mtok": 14.27,
       "price_out_inr_per_mtok": 47.56,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -9489,7 +9489,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Vendor-reported bench; AA 42 v4.3.2 (was 57 v4.1.1); indep Vals TB 62.9 vs vendor 84.3 — harness gap re-verified 2026-10-17: HF…",
+      "note_excerpt": "Vendor-reported bench; AA 42 v4.3.2 (was 57 v4.1.1); indep Vals TB 62.9 vs vendor 84.3 — harness gap re-verified 2026-12-03: HF…",
       "indep": true
     },
     {
@@ -9519,7 +9519,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -9531,7 +9531,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Sparse coding benchmarks; vendor-reported only; low signal — planning estimate only re-verified 2026-10-17: HF ibm-granite/granite-4.2-8b…",
+      "note_excerpt": "Sparse coding benchmarks; vendor-reported only; low signal — planning estimate only re-verified 2026-12-03: HF ibm-granite/granite-4.2-8b…",
       "indep": false
     },
     {
@@ -9603,7 +9603,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -9687,7 +9687,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -9699,7 +9699,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Sparse coding benchmarks; vendor-reported only; low signal — planning estimate only re-verified 2026-10-17: HF…",
+      "note_excerpt": "Sparse coding benchmarks; vendor-reported only; low signal — planning estimate only re-verified 2026-12-03: HF…",
       "indep": false
     },
     {
@@ -9729,7 +9729,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "huggingface",
       "confidence": "high",
       "is_orchestrator": false,
@@ -9741,7 +9741,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Self-host 403B; SWE 86.0 + TB 86.1 + GPQA 92.8; 1M ctx re-verified 2026-10-17: HF ornith-ai/Ornith-1.5-397B (mit).",
+      "note_excerpt": "Self-host 403B; SWE 86.0 + TB 86.1 + GPQA 92.8; 1M ctx re-verified 2026-12-03: HF ornith-ai/Ornith-1.5-397B (mit).",
       "indep": false
     },
     {
@@ -9771,7 +9771,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "huggingface",
       "confidence": "high",
       "is_orchestrator": false,
@@ -9783,7 +9783,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "SWE 79.0 + TB 67.8; MoE 36B/3B; 22GB Q4 re-verified 2026-10-17: HF ornith-ai/Ornith-1.5-35B-A3B (mit).",
+      "note_excerpt": "SWE 79.0 + TB 67.8; MoE 36B/3B; 22GB Q4 re-verified 2026-12-03: HF ornith-ai/Ornith-1.5-35B-A3B (mit).",
       "indep": false
     },
     {
@@ -9813,7 +9813,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -9825,7 +9825,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Single bench 70.6% ; medium confidence; check AA/BenchLM for independent scores re-verified 2026-10-17: HF ornith-ai/Ornith-1.5-9B (mit).",
+      "note_excerpt": "Single bench 70.6% ; medium confidence; check AA/BenchLM for independent scores re-verified 2026-12-03: HF ornith-ai/Ornith-1.5-9B (mit).",
       "indep": false
     },
     {
@@ -9855,7 +9855,7 @@
       "price_in_inr_per_mtok": 0,
       "price_out_inr_per_mtok": 0,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -9867,7 +9867,7 @@
       "released_src": "curated",
       "is_free": true,
       "price_band": "free",
-      "note_excerpt": "Single bench 77.7% ; medium confidence; check AA/BenchLM for independent scores re-verified 2026-10-17: HF apodex/Apodex-1.1-mini…",
+      "note_excerpt": "Single bench 77.7% ; medium confidence; check AA/BenchLM for independent scores re-verified 2026-12-03: HF apodex/Apodex-1.1-mini…",
       "indep": false
     },
     {
@@ -9897,7 +9897,7 @@
       "price_in_inr_per_mtok": 14.27,
       "price_out_inr_per_mtok": 44.71,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -9909,7 +9909,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17:…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03:…",
       "indep": false
     },
     {
@@ -9981,7 +9981,7 @@
       "price_in_inr_per_mtok": 5.71,
       "price_out_inr_per_mtok": 17.12,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -9993,7 +9993,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Sparse coding benchmarks; vendor-reported only; low signal — planning estimate only re-verified 2026-10-17: HF…",
+      "note_excerpt": "Sparse coding benchmarks; vendor-reported only; low signal — planning estimate only re-verified 2026-12-03: HF…",
       "indep": false
     },
     {
@@ -10065,7 +10065,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -10077,7 +10077,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Sparse coding benchmarks; vendor-reported only; low signal — planning estimate only re-verified 2026-10-17: HF tencent/Hy-MT2-30B-A3B…",
+      "note_excerpt": "Sparse coding benchmarks; vendor-reported only; low signal — planning estimate only re-verified 2026-12-03: HF tencent/Hy-MT2-30B-A3B…",
       "indep": false
     },
     {
@@ -10149,7 +10149,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -10161,7 +10161,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: HF LiquidAI/LFM2.5-VL-3B (other).",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: HF LiquidAI/LFM2.5-VL-3B (other).",
       "indep": false
     },
     {
@@ -10191,7 +10191,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -10203,7 +10203,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Single bench 51.56% ; medium confidence; check AA/BenchLM for independent scores",
+      "note_excerpt": "Single bench 51.56% ; medium confidence; check AA/BenchLM for independent scores Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -10275,7 +10275,7 @@
       "price_in_inr_per_mtok": 28.54,
       "price_out_inr_per_mtok": 114.14,
       "model_type": "foundation",
-      "last_verified": "2026-10-07",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -10287,7 +10287,7 @@
       "released_src": null,
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Closed API-only; no local weights; sparse bench coverage — planning estimate only",
+      "note_excerpt": "Closed API-only; no local weights; sparse bench coverage — planning estimate only Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -10359,7 +10359,7 @@
       "price_in_inr_per_mtok": 951.2,
       "price_out_inr_per_mtok": 4756,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -10371,7 +10371,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "premium",
-      "note_excerpt": "Closed API-only; no local weights; sparse bench coverage — planning estimate only re-verified 2026-10-17: anthropic.com/pricing ($10/$50).",
+      "note_excerpt": "Closed API-only; no local weights; sparse bench coverage — planning estimate only re-verified 2026-12-03: anthropic.com/pricing ($10/$50).",
       "indep": false
     },
     {
@@ -10443,7 +10443,7 @@
       "price_in_inr_per_mtok": 190.24,
       "price_out_inr_per_mtok": 570.72,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -10455,7 +10455,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Closed API-only; no local weights; sparse bench coverage — planning estimate only",
+      "note_excerpt": "Closed API-only; no local weights; sparse bench coverage — planning estimate only Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -10485,7 +10485,7 @@
       "price_in_inr_per_mtok": 20.93,
       "price_out_inr_per_mtok": 62.78,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -10497,7 +10497,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "budget",
-      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-10-17: api-docs.deepseek.com pricing…",
+      "note_excerpt": "Approx. release ≈ inferred from family/provider window; treat as planning estimate re-verified 2026-12-03: api-docs.deepseek.com pricing…",
       "indep": false
     },
     {
@@ -10527,7 +10527,7 @@
       "price_in_inr_per_mtok": 71.34,
       "price_out_inr_per_mtok": 356.7,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -10539,7 +10539,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "standard",
-      "note_excerpt": "Closed API-only; no local weights; sparse bench coverage — planning estimate only re-verified 2026-10-17: ai.google.dev + Vertex model docs.",
+      "note_excerpt": "Closed API-only; no local weights; sparse bench coverage — planning estimate only re-verified 2026-12-03: ai.google.dev + Vertex model docs.",
       "indep": false
     },
     {
@@ -10569,7 +10569,7 @@
       "price_in_inr_per_mtok": 118.9,
       "price_out_inr_per_mtok": 404.26,
       "model_type": "foundation",
-      "last_verified": "2026-10-14",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -10653,7 +10653,7 @@
       "price_in_inr_per_mtok": 951.2,
       "price_out_inr_per_mtok": 4756,
       "model_type": "foundation",
-      "last_verified": "2026-10-07",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -10665,7 +10665,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "premium",
-      "note_excerpt": "Closed API-only; no local weights; sparse bench coverage — planning estimate only",
+      "note_excerpt": "Closed API-only; no local weights; sparse bench coverage — planning estimate only Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -10695,7 +10695,7 @@
       "price_in_inr_per_mtok": 951.2,
       "price_out_inr_per_mtok": 4756,
       "model_type": "foundation",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -10707,7 +10707,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "premium",
-      "note_excerpt": "Closed API-only; no local weights; sparse bench coverage — planning estimate only",
+      "note_excerpt": "Closed API-only; no local weights; sparse bench coverage — planning estimate only Re-verified 2026-12-03: OpenRouter listing live.",
       "indep": false
     },
     {
@@ -10737,7 +10737,7 @@
       "price_in_inr_per_mtok": 28.54,
       "price_out_inr_per_mtok": 114.14,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "huggingface",
       "confidence": "high",
       "is_orchestrator": false,
@@ -10779,7 +10779,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "huggingface",
       "confidence": "high",
       "is_orchestrator": false,
@@ -10791,7 +10791,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "OpenBMB 2.5B dense; 131K; avg 53.9 over 34 benchmarks; strongest <4B re-verified 2026-10-17: HF openbmb/MiniCPM5-2B (apache-2.0).",
+      "note_excerpt": "OpenBMB 2.5B dense; 131K; avg 53.9 over 34 benchmarks; strongest <4B re-verified 2026-12-03: HF openbmb/MiniCPM5-2B (apache-2.0).",
       "indep": false
     },
     {
@@ -10821,7 +10821,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "huggingface",
       "confidence": "high",
       "is_orchestrator": false,
@@ -10833,7 +10833,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Fully open weights+data+code; IFM 375B/23B; 200GB Q4 re-verified 2026-10-17: HF IFM/K2-Horizon-375B-A23B (apache-2.0).",
+      "note_excerpt": "Fully open weights+data+code; IFM 375B/23B; 200GB Q4 re-verified 2026-12-03: HF IFM/K2-Horizon-375B-A23B (apache-2.0).",
       "indep": false
     },
     {
@@ -10947,7 +10947,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -10959,7 +10959,7 @@
       "released_src": "curated",
       "is_free": false,
       "price_band": "unknown",
-      "note_excerpt": "Sparse coding benchmarks; vendor-reported only; low signal — planning estimate only re-verified 2026-10-17: HF…",
+      "note_excerpt": "Sparse coding benchmarks; vendor-reported only; low signal — planning estimate only re-verified 2026-12-03: HF…",
       "indep": false
     },
     {
@@ -11157,7 +11157,7 @@
       "price_in_inr_per_mtok": 190.24,
       "price_out_inr_per_mtok": 570.72,
       "model_type": "orchestrator",
-      "last_verified": "2026-09-16",
+      "last_verified": "2026-12-03",
       "source": "manual",
       "confidence": "low",
       "is_orchestrator": true,
@@ -11367,7 +11367,7 @@
       "price_in_inr_per_mtok": 190.24,
       "price_out_inr_per_mtok": 570.72,
       "model_type": "foundation",
-      "last_verified": "2026-10-11",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -11409,7 +11409,7 @@
       "price_in_inr_per_mtok": 190.24,
       "price_out_inr_per_mtok": 951.2,
       "model_type": "foundation",
-      "last_verified": "2026-09-23",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -11451,7 +11451,7 @@
       "price_in_inr_per_mtok": 9.51,
       "price_out_inr_per_mtok": 47.56,
       "model_type": "foundation",
-      "last_verified": "2026-09-23",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -11787,7 +11787,7 @@
       "price_in_inr_per_mtok": 14.27,
       "price_out_inr_per_mtok": 44.71,
       "model_type": "foundation",
-      "last_verified": "2026-10-11",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -12333,7 +12333,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-05",
+      "last_verified": "2026-12-03",
       "source": "secondary",
       "confidence": "low",
       "is_orchestrator": false,
@@ -12375,7 +12375,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-05",
+      "last_verified": "2026-12-03",
       "source": "secondary",
       "confidence": "low",
       "is_orchestrator": false,
@@ -12417,7 +12417,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-05",
+      "last_verified": "2026-12-03",
       "source": "secondary",
       "confidence": "low",
       "is_orchestrator": false,
@@ -12459,7 +12459,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-07",
+      "last_verified": "2026-12-03",
       "source": "secondary",
       "confidence": "low",
       "is_orchestrator": false,
@@ -12501,7 +12501,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-07",
+      "last_verified": "2026-12-03",
       "source": "secondary",
       "confidence": "low",
       "is_orchestrator": false,
@@ -12543,7 +12543,7 @@
       "price_in_inr_per_mtok": 413.77,
       "price_out_inr_per_mtok": 827.54,
       "model_type": "foundation",
-      "last_verified": "2026-10-05",
+      "last_verified": "2026-12-03",
       "source": "secondary",
       "confidence": "low",
       "is_orchestrator": false,
@@ -12627,7 +12627,7 @@
       "price_in_inr_per_mtok": 66.58,
       "price_out_inr_per_mtok": 199.75,
       "model_type": "foundation",
-      "last_verified": "2026-10-29",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -12753,7 +12753,7 @@
       "price_in_inr_per_mtok": 95.12,
       "price_out_inr_per_mtok": 285.36,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -12921,7 +12921,7 @@
       "price_in_inr_per_mtok": 380.48,
       "price_out_inr_per_mtok": 1902.4,
       "model_type": "foundation",
-      "last_verified": "2026-10-25",
+      "last_verified": "2026-12-03",
       "source": "AA",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -13047,7 +13047,7 @@
       "price_in_inr_per_mtok": 285.36,
       "price_out_inr_per_mtok": 1426.8,
       "model_type": "foundation",
-      "last_verified": "2026-10-13",
+      "last_verified": "2026-12-03",
       "source": "secondary",
       "confidence": "low",
       "is_orchestrator": false,
@@ -13089,7 +13089,7 @@
       "price_in_inr_per_mtok": 266.34,
       "price_out_inr_per_mtok": 837.06,
       "model_type": "foundation",
-      "last_verified": "2026-10-13",
+      "last_verified": "2026-12-03",
       "source": "secondary",
       "confidence": "low",
       "is_orchestrator": false,
@@ -13131,7 +13131,7 @@
       "price_in_inr_per_mtok": 118.9,
       "price_out_inr_per_mtok": 404.26,
       "model_type": "foundation",
-      "last_verified": "2026-10-14",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -13215,7 +13215,7 @@
       "price_in_inr_per_mtok": 14.27,
       "price_out_inr_per_mtok": 57.07,
       "model_type": "foundation",
-      "last_verified": "2026-10-17",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -13257,7 +13257,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-16",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -13845,7 +13845,7 @@
       "price_in_inr_per_mtok": 0,
       "price_out_inr_per_mtok": 0,
       "model_type": "foundation",
-      "last_verified": "2026-10-23",
+      "last_verified": "2026-12-03",
       "source": "huggingface",
       "confidence": "high",
       "is_orchestrator": false,
@@ -13887,7 +13887,7 @@
       "price_in_inr_per_mtok": 7.13,
       "price_out_inr_per_mtok": 21.4,
       "model_type": "foundation",
-      "last_verified": "2026-10-23",
+      "last_verified": "2026-12-03",
       "source": "huggingface",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -13929,7 +13929,7 @@
       "price_in_inr_per_mtok": 28.54,
       "price_out_inr_per_mtok": 85.61,
       "model_type": "foundation",
-      "last_verified": "2026-10-27",
+      "last_verified": "2026-12-03",
       "source": "huggingface",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -13971,7 +13971,7 @@
       "price_in_inr_per_mtok": 14.27,
       "price_out_inr_per_mtok": 57.07,
       "model_type": "foundation",
-      "last_verified": "2026-10-23",
+      "last_verified": "2026-12-03",
       "source": "huggingface",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -14013,7 +14013,7 @@
       "price_in_inr_per_mtok": 28.54,
       "price_out_inr_per_mtok": 142.68,
       "model_type": "foundation",
-      "last_verified": "2026-10-23",
+      "last_verified": "2026-12-03",
       "source": "artificial-analysis",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -14055,7 +14055,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-23",
+      "last_verified": "2026-12-03",
       "source": "artificial-analysis",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -14097,7 +14097,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-23",
+      "last_verified": "2026-12-03",
       "source": "artificial-analysis",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -14139,7 +14139,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-23",
+      "last_verified": "2026-12-03",
       "source": "huggingface",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -14181,7 +14181,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-23",
+      "last_verified": "2026-12-03",
       "source": "huggingface",
       "confidence": "low",
       "is_orchestrator": false,
@@ -14223,7 +14223,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-23",
+      "last_verified": "2026-12-03",
       "source": "huggingface",
       "confidence": "low",
       "is_orchestrator": false,
@@ -14307,7 +14307,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-25",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -14349,7 +14349,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-25",
+      "last_verified": "2026-12-03",
       "source": "huggingface",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -14391,7 +14391,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "specialized",
-      "last_verified": "2026-10-25",
+      "last_verified": "2026-12-03",
       "source": "huggingface",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -14433,7 +14433,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-25",
+      "last_verified": "2026-12-03",
       "source": "huggingface",
       "confidence": "low",
       "is_orchestrator": false,
@@ -14475,7 +14475,7 @@
       "price_in_inr_per_mtok": 95.12,
       "price_out_inr_per_mtok": 475.6,
       "model_type": "foundation",
-      "last_verified": "2026-10-27",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -14517,7 +14517,7 @@
       "price_in_inr_per_mtok": 95.12,
       "price_out_inr_per_mtok": 475.6,
       "model_type": "foundation",
-      "last_verified": "2026-10-27",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -14601,7 +14601,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-27",
+      "last_verified": "2026-12-03",
       "source": "huggingface",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -14643,7 +14643,7 @@
       "price_in_inr_per_mtok": null,
       "price_out_inr_per_mtok": null,
       "model_type": "foundation",
-      "last_verified": "2026-10-31",
+      "last_verified": "2026-12-03",
       "source": "huggingface",
       "confidence": "medium",
       "is_orchestrator": false,
@@ -14685,7 +14685,7 @@
       "price_in_inr_per_mtok": 4.76,
       "price_out_inr_per_mtok": 47.56,
       "model_type": "foundation",
-      "last_verified": "2026-10-31",
+      "last_verified": "2026-12-03",
       "source": "vendor",
       "confidence": "low",
       "is_orchestrator": false,
@@ -16456,17 +16456,59 @@
       "slug": "recursive-flint-1-1",
       "hf_url": "https://huggingface.co/RecursiveSI/flint-v1.1",
       "id": "recursive-flint-1-1",
-      "released": null,
+      "released": "2026-12-02",
       "released_est": false,
       "released_src": "vendor",
       "is_free": true,
       "price_band": "free",
       "note_excerpt": "Recursive Flint 1.1, Apache 2.0 weights released Dec 2 2026 (HF RecursiveSI/flint-v1.1, created Dec 2; on OpenRouter as…",
       "indep": false
+    },
+    {
+      "rank": "393",
+      "model": "MiniMax M4",
+      "provider": "MiniMax",
+      "total_parameters": "2.74T",
+      "active_parameters": "66B",
+      "full_q4_vram_gb": "~1370",
+      "license": "Open weight announced (MiniMax M4, weights pending release as of Dec 3 2026; license TBD; API live)",
+      "swe_bench_verified": null,
+      "swe_bench_pro": null,
+      "livecodebench_v6": null,
+      "terminal_bench": null,
+      "terminal_bench_4": null,
+      "terminal_bench_4_1": "56.6% (vendor)",
+      "humaneval": null,
+      "mmlu_pro": null,
+      "gpqa_diamond": null,
+      "hle": null,
+      "math": null,
+      "aime_2026": null,
+      "arc_agi_2": null,
+      "price_in_usd_per_mtok": 0.8,
+      "price_out_usd_per_mtok": 3.1,
+      "context_window": "1M",
+      "price_in_inr_per_mtok": 76.1,
+      "price_out_inr_per_mtok": 294.87,
+      "model_type": "foundation",
+      "last_verified": "2026-12-03",
+      "source": "vendor",
+      "confidence": "medium",
+      "is_orchestrator": false,
+      "slug": "minimax-m4",
+      "hf_url": null,
+      "id": "minimax-m4",
+      "released": "2026-12-03",
+      "released_est": false,
+      "released_src": "vendor",
+      "is_free": false,
+      "price_band": "standard",
+      "note_excerpt": "MiniMax M4, Dec 3 2026 (minimax.io/blog/m4; tech report github.com/MiniMax-AI/MiniMax-M4): open-weight natively multimodal flagship MoE,…",
+      "indep": false
     }
   ],
-  "data_regen_at": "2026-12-03",
-  "model_count": 392,
-  "data_as_of": "2026-11-16",
-  "rechecked_count": 30
+  "data_regen_at": "2026-12-04",
+  "model_count": 393,
+  "data_as_of": "2026-12-03",
+  "rechecked_count": 178
 }
