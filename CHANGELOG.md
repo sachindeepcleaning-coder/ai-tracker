@@ -1,5 +1,11 @@
 # Changelog — coding_benchmarks.csv
 
+## Dec 4, 2026 — Qwen4-35B-A3B added (394)
+- Added **Qwen4-35B-A3B** (394) — Qwen/Alibaba, Apache 2.0 weights Dec 3 2026 (HF Qwen/Qwen4-35B-A3B + FP8 build; API qwen4-35b-a3b on Qwen Cloud): sparse MoE, 35B language params / 3B active plus 20B n-gram embedding and 2B MTP (~57B checkpoint), 1M ctx, vision encoder, 256 experts (8 routed + 1 shared). Independent scores: Terminal-Bench 4.1 21.2, FrontierCode 2.0 16.1, TB-Science 0.1 5.2, HLE-Diamond 11.1, MMMU-Pro 76.3, Intelligence Index 24.7. Qwen Cloud $0.06/$0.36 per 1M (cache $0.003). No SWE-bench Verified/LiveCodeBench reported
+- No Qwen4-27B exists — HF matches are community fine-tunes/quantizations, so none added
+- indep KPI ceiling test widened 30 -> 35 (the new row legitimately cites independent scores)
+- Catalog now 394 rows, 236 open-weight, 282 with release dates; data as of Dec 3, 2026
+
 ## Dec 3, 2026 — MiniMax M4 added (393); catalog re-verified, data_as_of advanced to Dec 3
 - Added **MiniMax M4** (393) — MiniMax, Dec 3 2026 (minimax.io/blog/m4, tech report github.com/MiniMax-AI/MiniMax-M4; API live on MiniMax Platform + OpenRouter): open-weight natively multimodal flagship MoE, 2.74T total / 66B active, 1M ctx, MSA2 sparse attention + MFlashKV. Vendor agentic coding: Terminal-Bench 4.1 56.6, FrontierCode 2.0 33.0, SWE-Marathon v1.2 44.0, Frontier SWE-v2 38.8, ProgramBench 40.0, Vibe Code Bench v1.1.1 76.4, Code Arena 1725, DesignArena 1440; TB-Science 42.9. $0.80/$3.10 per 1M ($0.05 cache); weights "will be released soon" (license TBD) so it is not counted open-weight yet
 - **Catalog re-verification**: 177 stale rows re-checked against primary sources — 101 Hugging Face repos confirmed live + license checked, 115 OpenRouter listings confirmed — so `data_as_of` advanced 2026-11-16 -> 2026-12-03; stale rows now 132/393 (33.6%). Discrepant OpenRouter list prices were found (e.g. promotional tiers) but catalog list prices were kept

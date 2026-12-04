@@ -72,8 +72,9 @@ describe('useModels wiring — regressions for #1, #2, #5, #8', () => {
     for (const m of pendingOnly) {
       expect(hasIndependentScore(m), `pending row "${m.model}" must not count`).toBe(false)
     }
-    // The count must be far below the old inflated figure.
-    expect(stats.indep).toBeLessThan(30)
+    // The count must stay far below the old inflated figure (60-71); it grows
+    // only as rows cite new independent scores (e.g. Qwen4-35B-A3B via AA).
+    expect(stats.indep).toBeLessThan(35)
     expect(stats.indep).toBeGreaterThan(0)
   })
 
