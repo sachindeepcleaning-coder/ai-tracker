@@ -1,5 +1,14 @@
 # Changelog — coding_benchmarks.csv
 
+## Dec 4, 2026 — Step 5 GA (395) + InfiX-V1-base (396) added; Gemini 4 post-intro pricing
+- Added **Step 5** (395) — StepFun, GA Dec 1 2026 (stepfun.com; API on StepFun/Bailian/OpenRouter at $1/$2.70 per 1M): 600B total / 27B active MoE, 1M ctx; intelligence index 40 (up from 29 at preview); vendor coding Terminal-Bench 4.1 44.4 (from 33.8) with 63% fewer output tokens, DeepSWE v1.1 74.8 (from 62.0), FrontierCode-v2 25.1 (2x preview), SWE-Sweep solve rate 3.88% (from 0.64%). GA is API-only; preview weights remain open under StepFun Model License 1.0
+- Restored **Step 5 Preview** (288) to preview status: its own TB4.1 33.8 is now in the TB4.1 column; the GA 44.4 score had been stored in the TB4.0 column and now lives on row 395. Preview release date stays 2026-09-20
+- Added **InfiX-V1-base** (396) — InfiX, MIT open weights released Dec 1 2026 (HF InfiX-ai/InfiX-V1-base; arXiv 2611.41324): 209B total / 14B active MoE pre-trained on 13.36T tokens for about US$1M of compute, 256K ctx extendable to 1M, base checkpoint (no chat template, no instruct version yet). Vendor base-model code evals: HumanEval+ 84.76, MBPP+ 77.78, LiveCodeBench 41.98, CRUXEval 80.07 (base average 80.59); no API price, SGLang recipe published
+- Updated **Gemini 4 Argon** (292) and **Gemini 4 Carbon** (357): introductory $2/$10 ended Dec 1 2026 -> $4/$20 per 1M ($0.20 cached, 95% off). Argon deprecates Dec 15 2026 and API requests route to Gemini 4 Carbon
+- Sweep Dec 4: Muse Glimmer 30B is already row 224 (new MLX repos are quants); skipped Solar Mini 4.5 (no coding scores), Unlimited-SVG (image-to-SVG), Lumine2 (game agent), BEN3 (segmentation), KLM-1.6 (99M chat), MolmoWeb 2 / DR Tulu 2 / VisionPsy2 / Evon v3.5 (non-coding), and community fine-tunes/quants (Gen_Z-Coder, blox-coder-3b, TideWire coder, Inkling-2-Mini-Cyber-Coder, Qwen3-Coder-Next-Turbo, etc.)
+- Tidied 48 stray blank lines in coding_benchmarks.csv (parse-neutral)
+- Catalog now 396 rows, 237 open-weight, 284 with release dates; data as of Dec 4, 2026
+
 ## Dec 4, 2026 — Qwen4-35B-A3B added (394)
 - Added **Qwen4-35B-A3B** (394) — Qwen/Alibaba, Apache 2.0 weights Dec 3 2026 (HF Qwen/Qwen4-35B-A3B + FP8 build; API qwen4-35b-a3b on Qwen Cloud): sparse MoE, 35B language params / 3B active plus 20B n-gram embedding and 2B MTP (~57B checkpoint), 1M ctx, vision encoder, 256 experts (8 routed + 1 shared). Independent scores: Terminal-Bench 4.1 21.2, FrontierCode 2.0 16.1, TB-Science 0.1 5.2, HLE-Diamond 11.1, MMMU-Pro 76.3, Intelligence Index 24.7. Qwen Cloud $0.06/$0.36 per 1M (cache $0.003). No SWE-bench Verified/LiveCodeBench reported
 - No Qwen4-27B exists — HF matches are community fine-tunes/quantizations, so none added
