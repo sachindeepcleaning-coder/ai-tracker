@@ -1,5 +1,10 @@
 # Changelog — coding_benchmarks.csv
 
+## Dec 5, 2026 — FLUNG 8B added (397)
+- Added **FLUNG 8B** (397) — Black Forest Labs, research artifact released Dec 4 2026 (HF black-forest-labs/flung-8b; arXiv 2612.06003): 7.9B dense language flow transformer (9.0B incl. embeddings) trained from scratch on ~1T open tokens, drafting 128 tokens per block with parallel decoding (4.8-6.5 tokens per forward pass, 64-step denoising default). CC BY-NC 4.0 — non-commercial research, explicitly not for production; not counted open-weight. Vendor zero-shot (3-seed mean): HumanEval 70.7, HumanEval+ 65.7, MBPP 56.5, MBPP+ 60.8; GSM8K 87.9, MATH 50.5, IFEval 76.0, MT-Bench 5.68. No SWE-bench or agentic evals
+- Sweep Dec 4-5: llm-releases, nocode.mba, pricepertoken, HF newest/trending, OpenRouter and Ollama showed only Qwen4-35B-A3B (already row 394) plus non-coding launches (MedGemma 2 E4B/26B, Molmo 3 4B/8B, MolmoWeb 2, Solar Mini 4.5, Granite Docling V2 / Vision 5.0 / Embedding R2, Fish Audio S3 Pro/TTS, MAI-Transcribe-2.5, CellGemma, Hy3D 3.6) and the cloaked stealth/tinsel-alpha on OpenRouter — no other new coding models
+- Catalog now 397 rows, 237 open-weight, 285 with release dates; data as of Dec 5, 2026
+
 ## Dec 4, 2026 — Step 5 GA (395) + InfiX-V1-base (396) added; Gemini 4 post-intro pricing
 - Added **Step 5** (395) — StepFun, GA Dec 1 2026 (stepfun.com; API on StepFun/Bailian/OpenRouter at $1/$2.70 per 1M): 600B total / 27B active MoE, 1M ctx; intelligence index 40 (up from 29 at preview); vendor coding Terminal-Bench 4.1 44.4 (from 33.8) with 63% fewer output tokens, DeepSWE v1.1 74.8 (from 62.0), FrontierCode-v2 25.1 (2x preview), SWE-Sweep solve rate 3.88% (from 0.64%). GA is API-only; preview weights remain open under StepFun Model License 1.0
 - Restored **Step 5 Preview** (288) to preview status: its own TB4.1 33.8 is now in the TB4.1 column; the GA 44.4 score had been stored in the TB4.0 column and now lives on row 395. Preview release date stays 2026-09-20

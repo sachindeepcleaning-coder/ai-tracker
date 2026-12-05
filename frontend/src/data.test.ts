@@ -136,11 +136,11 @@ describe('data.json integrity (regen gate)', () => {
       expect(r <= monthEnd, `${m.rank} ${m.model} released ${r} is future`).toBe(true)
     }
     // The newest real releases stay at the top of a valid-date sort
-    // (MiniMax M4, Dec 3 — update when a newer release is added).
+    // (FLUNG 8B, Dec 4 — update when a newer release is added).
     const top = [...models]
       .filter((m) => m.released)
       .sort((a, b) => (b.released ?? '').localeCompare(a.released ?? ''))[0]!.released
-    expect(top).toBe('2026-12-03')
+    expect(top).toBe('2026-12-04')
   })
 
   it('verification freshness: at most 50% of rows older than 30 days vs data_as_of', () => {
