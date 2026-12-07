@@ -1,5 +1,11 @@
 # Changelog — coding_benchmarks.csv
 
+## Dec 7, 2026 — Ling-3.2-flash (397) + MiniCPM5-15B-A2.5B (398) added; Flint 1.1 scores filled in
+- Added **Ling-3.2-flash** (397) — Ant Group (inclusionAI), launched Nov 5 2026 (Ant Ling developer changelog), MIT open weights posted Dec 7 2026 (HF inclusionAI/Ling-3.2-flash): 560B total / 25B active native multimodal MoE (text+image+video), 1M ctx. Vendor: DeepSWE 72.1 (up from 59.7 for Ling-3.1-flash-1019), Terminal-Bench-Science 0.1 19.1; third-party board: Terminal-Bench 4.1 35.4%, FrontierCode 2.0 17.4%, intelligence index 32.7. $0.30/$0.90 per 1M on OpenRouter
+- Added **MiniCPM5-15B-A2.5B** (398) — OpenBMB, Apache 2.0 public release Dec 3 2026 (HF openbmb/MiniCPM5-15B-A2.5B, repo created Nov 18; OpenBMB changelog): 15B total / 2.5B active on-device MoE (160 routed experts, 16+1 shared active), 524,288 ctx, hybrid thinking + tool calling. Vendor: SWE-Bench Verified 68.4, LiveCodeBench v6 82.1, Terminal-Bench 2.1 50.2, AIME 2025 97.3; intelligence index 11 (top under 20B), 52 tok/s on iPhone 18 Pro Max
+- Updated **Flint 1.1** (392): filled vendor SWE-bench Verified 76.6 and SWE-bench Pro v2 91.5 (mean pass@1 over 5 attempts; TB2.1 64.5 was already tracked); re-verified Dec 7 against HF RecursiveSI/flint-v1.1 + OpenRouter listing
+- Catalog now 398 rows, 239 open-weight, 286 with release dates; data as of Dec 7, 2026 (latest release still Dec 3, so the test anchor is unchanged)
+
 ## Dec 5, 2026 — FLUNG 8B reverted (not a coding model)
 - Removed **FLUNG 8B** (briefly added as 397) after scope review: Black Forest Labs' release is a general-purpose language-flow research artifact (parallel block decoding, CC BY-NC 4.0), not a coding model — its HumanEval/MBPP numbers are incidental general evals. The catalog stays coding-only
 - Sweep Dec 4-5 re-check: llm-releases, nocode.mba, pricepertoken, HF newest/trending, OpenRouter and Ollama showed no new coding models beyond Qwen4-35B-A3B (already row 394); OpenRouter's only new listing is the cloaked stealth/tinsel-alpha, which cannot be added until identified
