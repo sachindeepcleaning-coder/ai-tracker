@@ -1,5 +1,11 @@
 # Changelog — coding_benchmarks.csv
 
+## Dec 14, 2026 (follow-up) — ZAYA1.5-8B-Diffusion (402) + Nanbeige4.3-3B (403) added
+- Added **ZAYA1.5-8B-Diffusion** (402) — Zyphra, Apache 2.0 open weights Dec 9 2026 (HF Zyphra/ZAYA1.5-8B-Diffusion): 8.8B total / 1.3B active self-speculative diffusion MoE (16 experts, 1 active per token; +0.67B draft heads, 9.5B stored), 128K ctx; agentic midtraining on repo-level code + RL on multi-hour SWE/terminal sessions. Vendor: SWE-bench Verified 61.1, SWE-bench Pro v2 58.3, Terminal-Bench 2.1 27.7, WorkBuddy Coding 54.6 (LiveCodeBench v6 77.3 is a 100-prompt subset — kept in notes only). No API price published
+- Added **Nanbeige4.3-3B** (403) — Nanbeige, Apache 2.0 open weights Dec 8 2026 (HF Nanbeige/Nanbeige4.3-3B; base Nanbeige4.2-3B): 4.2B dense looped transformer (22 layers looped twice), 524K ctx, built for local agent harnesses. Vendor: SWE-bench Pro 67.85, LiveCodeBench v6 80.15, GPQA Diamond 89.40, AIME 2026 95.08. No API price published
+- Sweep Dec 9-14 re-check: skipped Basil-1B (Rhine AI general reasoning diffusion model — incidental code evals, FLUNG precedent), MAI Code 2.1 (preview announcement only, not publicly live), Bilge-9B (Turkish base), Kanana-2-o (on-device omni), Gavel-1/O11y-1 (judge/observability), BerryLM (Russian general), SPECTER3 + WeMM-Embedding (embeddings), Qwen-SVG (research repo, no weights). OpenRouter/HF org batches showed no M4 or GLM-5.4 weights yet (M4 delayed over cryptanalysis review per SCMP, Dec 7)
+- Catalog now 403 rows, 242 open-weight, 290 with release dates; data as of Dec 14, 2026 (test anchor advanced to Dec 9)
+
 ## Dec 14, 2026 — Muse Ember 1.1 (400) + Sage-Evolve-35B (401) added; SWE-2.1 promo marked ended
 - Added **Muse Ember 1.1** (400) — Meta, Dec 8 2026 (research.meta.ai/blog/muse-ember-1-1; Meta Model API + Muse Code + OpenRouter): closed-weights efficient-tier successor to Muse Ember 1.0 (row 363), built for agent subtasks (tool calls, coding fixes, routing, extraction), 1M ctx, multimodal input. $0.07/$0.35 per 1M ($0.002 cached), 30% cheaper than 1.0 with the long-context premium removed. Intelligence index 41 (up from 36); coding: Terminal-Bench 4.1 54.0 (up from 41.9), Coding Agent Index 46, AutomationBench 42.2 strict, FrontierCode 29.7
 - Updated **Muse Ember** (363): noted as replaced by 1.1 on Dec 8; re-verified Dec 14
