@@ -1,5 +1,10 @@
 # Changelog — coding_benchmarks.csv
 
+## Dec 14, 2026 (follow-up 2) — GPT-6.3 Astra (404) added
+- Added **GPT-6.3 Astra** (404) — OpenAI, GA Dec 11 2026 (openai.com/index/introducing-gpt-6-3-astra; API gpt-6.3-astra, ChatGPT + Codex): closed-weights flagship successor to GPT-6.2 Astra (row 370) for agentic coding, visual design and professional work with native audio/video understanding, 1.05M ctx, 128K max output, persistent-reasoning mode. $8/$40 per 1M (unchanged): Terminal-Bench 4.1 68.2 in Codex (up from 62.1), FrontierCode 48.4, Vals Code Migration 89.6; intelligence index 64.0 (#2, 1 point behind Fable 5.2 at ~4x lower cost per task)
+- Sweep Dec 11-14: skipped Inkling 2 Mini Base (Thinking Machines base checkpoint Dec 9/11 — card publishes no standalone benchmarks), Bienenelfe-Mini (Aleph Alpha German-English reasoning MoE — non-coding), Clef 2 (decision model), MoGe-2/3 (3D vision), Gavel-1/O11y-1 follow-ups. No M4/GLM-5.4 weights, Beam 2 post-trained, or Nemotron Decision releases yet
+- Catalog now 404 rows, 242 open-weight, 291 with release dates; data as of Dec 14, 2026 (test anchor advanced to Dec 11)
+
 ## Dec 14, 2026 (follow-up) — ZAYA1.5-8B-Diffusion (402) + Nanbeige4.3-3B (403) added
 - Added **ZAYA1.5-8B-Diffusion** (402) — Zyphra, Apache 2.0 open weights Dec 9 2026 (HF Zyphra/ZAYA1.5-8B-Diffusion): 8.8B total / 1.3B active self-speculative diffusion MoE (16 experts, 1 active per token; +0.67B draft heads, 9.5B stored), 128K ctx; agentic midtraining on repo-level code + RL on multi-hour SWE/terminal sessions. Vendor: SWE-bench Verified 61.1, SWE-bench Pro v2 58.3, Terminal-Bench 2.1 27.7, WorkBuddy Coding 54.6 (LiveCodeBench v6 77.3 is a 100-prompt subset — kept in notes only). No API price published
 - Added **Nanbeige4.3-3B** (403) — Nanbeige, Apache 2.0 open weights Dec 8 2026 (HF Nanbeige/Nanbeige4.3-3B; base Nanbeige4.2-3B): 4.2B dense looped transformer (22 layers looped twice), 524K ctx, built for local agent harnesses. Vendor: SWE-bench Pro 67.85, LiveCodeBench v6 80.15, GPQA Diamond 89.40, AIME 2026 95.08. No API price published
