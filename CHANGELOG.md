@@ -1,5 +1,9 @@
 # Changelog — coding_benchmarks.csv
 
+## Dec 14, 2026 (follow-up 3) — DeepSeek V4.1 Flash 1214 (405) added
+- Added **DeepSeek V4.1 Flash 1214** (405) — DeepSeek, MIT open weights Dec 12 2026 (HF deepseek-ai/DeepSeek-V4.1-Flash-1214; live Dec 14 under deepseek-flash at unchanged pricing): refreshed checkpoint of V4.1 Flash (row 256; 1017 snapshot row 315) jointly trained on NVIDIA + Ascend 950DT hardware, targeting long-horizon agents, parallel tool calls and computer use; same 552B backbone basis, 1M ctx. $0.15/$0.60 per 1M off-peak (unchanged). Vendor (HF card, vs 1017): Terminal-Bench 4.1 61.1 (39.2), TB-Science 46.5 (11.3), OSWorld V2.1 83.3 (74.9), SWE-sweep 13.1 (4.9)
+- Catalog now 405 rows, 243 open-weight, 292 with release dates; data as of Dec 14, 2026 (test anchor advanced to Dec 12)
+
 ## Dec 14, 2026 (follow-up 2) — GPT-6.3 Astra (404) added
 - Added **GPT-6.3 Astra** (404) — OpenAI, GA Dec 11 2026 (openai.com/index/introducing-gpt-6-3-astra; API gpt-6.3-astra, ChatGPT + Codex): closed-weights flagship successor to GPT-6.2 Astra (row 370) for agentic coding, visual design and professional work with native audio/video understanding, 1.05M ctx, 128K max output, persistent-reasoning mode. $8/$40 per 1M (unchanged): Terminal-Bench 4.1 68.2 in Codex (up from 62.1), FrontierCode 48.4, Vals Code Migration 89.6; intelligence index 64.0 (#2, 1 point behind Fable 5.2 at ~4x lower cost per task)
 - Sweep Dec 11-14: skipped Inkling 2 Mini Base (Thinking Machines base checkpoint Dec 9/11 — card publishes no standalone benchmarks), Bienenelfe-Mini (Aleph Alpha German-English reasoning MoE — non-coding), Clef 2 (decision model), MoGe-2/3 (3D vision), Gavel-1/O11y-1 follow-ups. No M4/GLM-5.4 weights, Beam 2 post-trained, or Nemotron Decision releases yet
