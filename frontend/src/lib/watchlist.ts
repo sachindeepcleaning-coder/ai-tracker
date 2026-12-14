@@ -37,22 +37,22 @@ export interface WatchItem {
 export const WATCH_STATUS_META: Record<WatchStatus, { label: string; cls: string; blurb: string }> = {
   announced: {
     label: 'Announced',
-    cls: 'bg-sky-500/15 text-sky-300 border-sky-500/30',
+    cls: 'bg-ink/10 text-ink/80 border-ink/15',
     blurb: 'Vendor announcement or clear launch signal, but not yet a normal broadly available release.',
   },
   preview: {
     label: 'Preview',
-    cls: 'bg-violet-500/15 text-violet-300 border-violet-500/30',
+    cls: 'bg-brass-500/15 text-brass-700 border-brass-500/30',
     blurb: 'Public preview or held pending additional safety testing.',
   },
   restricted: {
     label: 'Restricted',
-    cls: 'bg-amber-500/15 text-amber-300 border-amber-500/30',
+    cls: 'bg-brass-500/15 text-brass-700 border-brass-500/30',
     blurb: 'Reported as real but gated, suspended, or limited to vetted partners rather than the broader public.',
   },
   rumored: {
     label: 'Rumor',
-    cls: 'bg-zinc-500/15 text-zinc-300 border-white/10',
+    cls: 'bg-zinc-500/15 text-zinc-300 border-ink/10',
     blurb: 'Reports, executive comments, codenames, and launch-window claims not yet confirmed by a primary source.',
   },
 }

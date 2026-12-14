@@ -65,7 +65,7 @@ export default function DetailModal({ detail, onClose, onToggleCompare, inCompar
   }, [detail])
 
   return (
-    <div className="fixed inset-0 z-50 grid place-items-center p-4 bg-black/60 backdrop-blur-sm" onClick={onClose}>
+    <div className="fixed inset-0 z-50 grid place-items-center p-4 bg-[#0A0A09]/85" onClick={onClose}>
       <div
         ref={panelRef}
         role="dialog"
@@ -77,24 +77,24 @@ export default function DetailModal({ detail, onClose, onToggleCompare, inCompar
         <div className="flex items-start justify-between gap-4">
           <div>
             <div className="flex items-center gap-2 flex-wrap">
-              <span className="text-xs font-mono bg-white/10 border border-white/10 rounded-md px-1.5 py-0.5">#{detail.rank}</span>
+              <span className="text-xs font-mono bg-ink/10 border border-ink/10 rounded-md px-1.5 py-0.5">#{detail.rank}</span>
               <span className={`badge ${licenseBadge(detail.license).cls}`}>{licenseBadge(detail.license).label}</span>
-              {detail.is_orchestrator && <span className="badge bg-sky-500/15 text-sky-300 border-sky-500/30" role="status" aria-label="Orchestrator model">Orchestrator</span>}
+              {detail.is_orchestrator && <span className="badge bg-brass-500/15 text-brass-700 border-brass-500/30" role="status" aria-label="Orchestrator model">Orchestrator</span>}
               <DataQualityBadge confidence={detail.confidence} source={detail.source} />
-              <span className="text-xs text-white/70">{detail.provider}</span>
-              {detail.model_type && <span className="badge bg-white/5 text-white/70 border-white/10">{detail.model_type}</span>}
+              <span className="text-xs text-ink/70">{detail.provider}</span>
+              {detail.model_type && <span className="badge bg-ink/5 text-ink/70 border-ink/10">{detail.model_type}</span>}
             </div>
             <h3 id="model-detail-title" className="text-lg font-extrabold mt-2">{detail.model}</h3>
-            <p className="text-sm text-white/60">{detail.total_parameters} {detail.active_parameters !== 'Unknown' && detail.active_parameters ? `/ ${detail.active_parameters} active` : ''} · {detail.context_window} · Q4 {detail.full_q4_vram_gb ?? '—'} GB</p>
-            <p className="text-xs text-white/70 mt-1">Source: {detail.source ?? '—'} · Last verified: {detail.last_verified ?? '—'}{detail.last_verified ? ` (${verificationAge(detail.last_verified)} old)` : ''} · Confidence: {detail.confidence ?? '—'}</p>
+            <p className="text-sm text-ink/70">{detail.total_parameters} {detail.active_parameters !== 'Unknown' && detail.active_parameters ? `/ ${detail.active_parameters} active` : ''} · {detail.context_window} · Q4 {detail.full_q4_vram_gb ?? '—'} GB</p>
+            <p className="text-xs text-ink/70 mt-1">Source: {detail.source ?? '—'} · Last verified: {detail.last_verified ?? '—'}{detail.last_verified ? ` (${verificationAge(detail.last_verified)} old)` : ''} · Confidence: {detail.confidence ?? '—'}</p>
             {note && (
-              <div className="mt-2 bg-white/5 rounded-xl border border-white/5 p-3" data-testid="provenance-note">
-                <div className="text-[11px] uppercase tracking-wide text-white/70 font-bold">Provenance note</div>
-                <p className="text-xs text-white/70 mt-1 leading-relaxed">{note}</p>
+              <div className="mt-2 bg-ink/5 rounded-[3px] border border-ink/5 p-3" data-testid="provenance-note">
+                <div className="text-[11px] uppercase tracking-wide text-ink/70 font-bold">Provenance note</div>
+                <p className="text-xs text-ink/70 mt-1 leading-relaxed">{note}</p>
               </div>
             )}
           </div>
-          <button onClick={onClose} aria-label="Close model details" title="Close (Esc)" className="w-8 h-8 rounded-full bg-white/5 border border-white/10 grid place-items-center hover:bg-white/10">
+          <button onClick={onClose} aria-label="Close model details" title="Close (Esc)" className="w-8 h-8 rounded-[3px] bg-ink/5 border border-ink/10 grid place-items-center hover:bg-ink/10">
             <X size={14} aria-hidden="true" />
           </button>
         </div>
@@ -102,31 +102,31 @@ export default function DetailModal({ detail, onClose, onToggleCompare, inCompar
         <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 mt-4">
           {hasAnyBench ? (
             benches.map(([k, v]) => (
-              <div key={k} className="bg-white/5 rounded-xl p-3 border border-white/5 text-center">
-                <div className="text-[11px] tracking-widest font-bold text-white/70">{k}</div>
+              <div key={k} className="bg-ink/5 rounded-[3px] p-3 border border-ink/5 text-center">
+                <div className="text-[11px] tracking-widest font-bold text-ink/70">{k}</div>
                 <div className="font-bold">{v || '—'}</div>
-                {v && scoreSource(v) === 'vendor' && <div className="text-[9px] uppercase tracking-wide text-amber-400/80 mt-0.5">vendor-reported</div>}
-                {v && ['aa', 'scale', 'benchlm'].includes(scoreSource(v) ?? '') && <div className="text-[9px] uppercase tracking-wide text-sky-300/90 mt-0.5">independent</div>}
+                {v && scoreSource(v) === 'vendor' && <div className="text-[9px] uppercase tracking-wide text-brass-600/80 mt-0.5">vendor-reported</div>}
+                {v && ['aa', 'scale', 'benchlm'].includes(scoreSource(v) ?? '') && <div className="text-[9px] uppercase tracking-wide text-sage-700/90 mt-0.5">independent</div>}
               </div>
             ))
           ) : (
-            <div className="col-span-full bg-white/5 rounded-xl p-3 border border-white/5 text-center text-sm text-white/70" data-testid="no-benches">
+            <div className="col-span-full bg-ink/5 rounded-[3px] p-3 border border-ink/5 text-center text-sm text-ink/70" data-testid="no-benches">
               No benchmark scores published yet for this model.
             </div>
           )}
         </div>
 
         <div className="mt-4 grid grid-cols-2 gap-2 text-sm">
-          <div className="bg-white/5 rounded-xl p-3 border border-white/5">
-            <div className="text-xs text-white/70">Price (USD / Mtok)</div>
+          <div className="bg-ink/5 rounded-[3px] p-3 border border-ink/5">
+            <div className="text-xs text-ink/70">Price (USD / Mtok)</div>
             <div className="font-mono font-bold">{detail.price_in_usd_per_mtok != null ? `$${detail.price_in_usd_per_mtok} → $${detail.price_out_usd_per_mtok}` : '— (local/free)'}{detail.price_band && detail.price_band !== 'unknown' ? ` · ${detail.price_band}` : ''}</div>
-            <div className="text-xs text-white/70">INR: {detail.price_in_inr_per_mtok != null ? `₹${detail.price_in_inr_per_mtok} → ₹${detail.price_out_inr_per_mtok}` : '—'}</div>
-            <div className="text-xs text-white/70">Q4 {detail.full_q4_vram_gb ?? '—'} GB · ctx {detail.context_window}</div>
+            <div className="text-xs text-ink/70">INR: {detail.price_in_inr_per_mtok != null ? `₹${detail.price_in_inr_per_mtok} → ₹${detail.price_out_inr_per_mtok}` : '—'}</div>
+            <div className="text-xs text-ink/70">Q4 {detail.full_q4_vram_gb ?? '—'} GB · ctx {detail.context_window}</div>
           </div>
-          <div className="bg-white/5 rounded-xl p-3 border border-white/5">
-            <div className="text-xs text-white/70">License notes / Context</div>
+          <div className="bg-ink/5 rounded-[3px] p-3 border border-ink/5">
+            <div className="text-xs text-ink/70">License notes / Context</div>
             <div className="font-bold break-words">{detail.license}</div>
-            <div className="text-xs text-white/60">
+            <div className="text-xs text-ink/70">
               {detail.is_free ? 'Free tier' : 'Paid API'}
               {detail.released && <> · {detail.released_est ? 'Released ≈' : 'Released'} {fmtDateFull(detail.released)}</>}
             </div>
@@ -140,7 +140,7 @@ export default function DetailModal({ detail, onClose, onToggleCompare, inCompar
           <a href={`https://www.google.com/search?q=${encodeURIComponent(detail.model + ' pricing per million tokens')}`} target="_blank" rel="noopener noreferrer" className="btn btn-ghost text-sm">Pricing <ArrowUpRight size={12} aria-hidden="true" /></a>
           <a href={`https://www.google.com/search?q=${encodeURIComponent(detail.model + ' paper technical report')}`} target="_blank" rel="noopener noreferrer" className="btn btn-ghost text-sm">Paper <ArrowUpRight size={12} aria-hidden="true" /></a>
         </div>
-        <p className="text-xs text-white/70 mt-3">Scores vendor-reported unless AA/Scale/BenchLM. SWE-bench Verified contaminated per OpenAI Feb 2026 — prefer SWE-Pro Scale standardized for apples-to-apples.</p>
+        <p className="text-xs text-ink/70 mt-3">Scores vendor-reported unless AA/Scale/BenchLM. SWE-bench Verified contaminated per OpenAI Feb 2026 — prefer SWE-Pro Scale standardized for apples-to-apples.</p>
       </div>
     </div>
   )

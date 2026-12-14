@@ -57,7 +57,7 @@ export default function Leaderboards({ leaderboards }: { leaderboards: Record<st
     <div className="space-y-4">
       <div className="card p-4">
         <div className="flex items-center gap-2 flex-wrap">
-          <h2 className="font-bold flex items-center gap-2 text-base"><ScatterIcon size={16} className="text-violet-400" aria-hidden="true" /> Value frontier (analytics)</h2>
+          <h2 className="font-bold flex items-center gap-2 text-base"><ScatterIcon size={16} className="text-brass-600" aria-hidden="true" /> Value frontier (analytics)</h2>
           <div className="ml-auto flex gap-1">
             {SCATTER_METRICS.map((s) => (
               <button
@@ -65,23 +65,23 @@ export default function Leaderboards({ leaderboards }: { leaderboards: Record<st
                 type="button"
                 onClick={() => setScatterId(s.id)}
                 aria-pressed={scatterId === s.id}
-                className={`text-xs px-2.5 py-1 rounded-full border ${scatterId === s.id ? 'bg-violet-500/20 border-violet-500/40 text-violet-200' : 'bg-white/5 border-white/10 text-white/60 hover:bg-white/10'}`}
+                className={`text-xs px-2.5 py-1 rounded-[3px] border ${scatterId === s.id ? 'bg-brass-500/20 border-brass-500/40 text-brass-700' : 'bg-ink/5 border-ink/10 text-ink/70 hover:bg-ink/10'}`}
               >
                 {s.label}
               </button>
             ))}
           </div>
         </div>
-        <p className="text-xs text-white/70 mt-1">{scatterData.length} models with both metrics · green = open-weight · violet = closed/API · Pareto-friendly: up-left is better.</p>
+        <p className="text-xs text-ink/70 mt-1">{scatterData.length} models with both metrics · ink blue = open-weight · teal = closed/API · Pareto-friendly: up-left is better.</p>
         <div className="mt-3 h-[300px]">
           <ResponsiveContainer width="100%" height="100%">
             <ScatterChart>
               <CartesianGrid stroke="rgba(255,255,255,0.06)" />
-              <XAxis type="number" dataKey="x" name={metric.xLabel} tick={{ fontSize: 10, fill: '#94A3B8' }} domain={[0, 'auto']} />
-              <YAxis type="number" dataKey="y" name="SWE-V %" tick={{ fontSize: 10, fill: '#94A3B8' }} domain={[0, 100]} />
-              <Tooltip contentStyle={{ background: '#131C2E', border: '1px solid rgba(255,255,255,0.1)' }} cursor={{ strokeDasharray: '3 3' }} />
-              <ScatterPoints data={scatterData} fill="#10B981">
-                {scatterData.map((p) => <Cell key={p.name} fill={p.open ? '#10B981' : '#8B5CF6'} />)}
+              <XAxis type="number" dataKey="x" name={metric.xLabel} tick={{ fontSize: 10, fill: '#6F6455' }} domain={[0, 'auto']} />
+              <YAxis type="number" dataKey="y" name="SWE-V %" tick={{ fontSize: 10, fill: '#6F6455' }} domain={[0, 100]} />
+              <Tooltip contentStyle={{ background: '#FFF9F2', border: '1px solid rgba(26,23,20,0.15)' }} cursor={{ strokeDasharray: '3 3' }} />
+              <ScatterPoints data={scatterData} fill="#0F5499">
+                {scatterData.map((p) => <Cell key={p.name} fill={p.open ? '#0F5499' : '#379A8B'} />)}
               </ScatterPoints>
             </ScatterChart>
           </ResponsiveContainer>
@@ -94,38 +94,38 @@ export default function Leaderboards({ leaderboards }: { leaderboards: Record<st
           const data = leaderboards[bench.key] || []
           return (
             <div key={bench.key} className="card p-4">
-              <h3 className="font-bold flex items-center gap-2"><Icon size={16} className="text-emerald-400" aria-hidden="true" />{bench.title}</h3>
-              <p className="text-xs text-white/70 mb-3">{data.length} scored models · scroll for all · release dates shown where known (as-of {fmtDateFull(DATA_AS_OF)}).</p>
+              <h3 className="font-bold flex items-center gap-2"><Icon size={16} className="text-signal-600" aria-hidden="true" />{bench.title}</h3>
+              <p className="text-xs text-ink/70 mb-3">{data.length} scored models · scroll for all · release dates shown where known (as-of {fmtDateFull(DATA_AS_OF)}).</p>
               <div className="space-y-2 max-h-[380px] overflow-y-auto pr-1" aria-label={`${bench.title} rankings`} tabIndex={0}>
                 {data.map((m, i) => (
-                  <div key={m.id} className="flex items-center gap-3 p-2 rounded-xl hover:bg-white/5 border border-transparent hover:border-white/10">
-                    <span className={`w-7 h-7 rounded-full grid place-items-center text-xs font-black shrink-0 ${i < 3 ? 'bg-amber-500 text-black' : 'bg-white/10 text-white/70'}`} aria-hidden="true">{i + 1}</span>
+                  <div key={m.id} className="flex items-center gap-3 p-2 rounded-[3px] hover:bg-ink/5 border border-transparent hover:border-ink/10">
+                    <span className={`w-7 h-7 rounded-[3px] grid place-items-center text-xs font-black shrink-0 ${i < 3 ? 'bg-brass-500 text-black' : 'bg-ink/10 text-ink/70'}`} aria-hidden="true">{i + 1}</span>
                     <div className="min-w-0 flex-1">
                       <div className="text-sm font-semibold truncate">
                         {m.model}
-                        {m.released && <span className="ml-1.5 text-[10px] font-mono text-sky-300/80 align-middle" title={m.released_est ? 'Approximate release (inferred from family/provider window)' : 'Released'}>{m.released_est ? '≈' : ''}{fmtDate(m.released)}</span>}
+                        {m.released && <span className="ml-1.5 text-[10px] font-mono text-brass-700/80 align-middle" title={m.released_est ? 'Approximate release (inferred from family/provider window)' : 'Released'}>{m.released_est ? '≈' : ''}{fmtDate(m.released)}</span>}
                       </div>
-                      <div className="text-xs text-white/70">{m.provider} · {licenseBadge(m.license).label}</div>
+                      <div className="text-xs text-ink/70">{m.provider} · {licenseBadge(m.license).label}</div>
                     </div>
-                    <div className="text-sm font-mono font-bold text-emerald-400 shrink-0">
+                    <div className="text-sm font-mono font-bold text-signal-600 shrink-0">
                       {m[bench.key as keyof Model]}
                       {scoreSource(m[bench.key as keyof Model]) === 'vendor' ? (
-                        <span className="ml-1 align-middle text-[9px] font-sans font-semibold uppercase tracking-wide text-amber-400/80" title="Vendor-reported score (own harness) — not independently standardized">V</span>
+                        <span className="ml-1 align-middle text-[9px] font-sans font-semibold uppercase tracking-wide text-brass-600/80" title="Vendor-reported score (own harness) — not independently standardized">V</span>
                       ) : scoreSource(m[bench.key as keyof Model]) ? (
-                        <span className="ml-1 align-middle text-[9px] font-sans font-semibold uppercase tracking-wide text-sky-300/90" title={`Independently standardized (${(scoreSource(m[bench.key as keyof Model]) ?? '').toUpperCase()}) — apples-to-apples`}>i</span>
+                        <span className="ml-1 align-middle text-[9px] font-sans font-semibold uppercase tracking-wide text-sage-700/90" title={`Independently standardized (${(scoreSource(m[bench.key as keyof Model]) ?? '').toUpperCase()}) — apples-to-apples`}>i</span>
                       ) : null}
                     </div>
                   </div>
                 ))}
               </div>
               <div className="mt-3 h-[220px]">
-                <p className="text-[11px] text-white/70 mb-1">Top 12 shown in chart · full list above.</p>
+                <p className="text-[11px] text-ink/70 mb-1">Top 12 shown in chart · full list above.</p>
                 <ResponsiveContainer width="100%" height="100%">
                   <BarChart data={data.slice(0, 12).map((m) => ({ name: m.model.split(' ').slice(0, 2).join(' '), v: parsePct(m[bench.key as keyof Model]) || 0 }))} layout="vertical">
                     <XAxis type="number" domain={[0, 100]} hide />
-                    <YAxis dataKey="name" type="category" width={90} tick={{ fontSize: 10, fill: '#94A3B8' }} />
-                    <Tooltip contentStyle={{ background: '#131C2E', border: '1px solid rgba(255,255,255,0.1)' }} />
-                    <Bar dataKey="v" fill="#10B981" radius={[0, 8, 8, 0]} barSize={10} />
+                    <YAxis dataKey="name" type="category" width={90} tick={{ fontSize: 10, fill: '#6F6455' }} />
+                    <Tooltip contentStyle={{ background: '#FFF9F2', border: '1px solid rgba(26,23,20,0.15)' }} />
+                    <Bar dataKey="v" fill="#0F5499" radius={[0, 2, 2, 0]} barSize={10} />
                   </BarChart>
                 </ResponsiveContainer>
               </div>
@@ -135,7 +135,7 @@ export default function Leaderboards({ leaderboards }: { leaderboards: Record<st
       </div>
       <div className="card p-4">
         <h3 className="font-bold">Note: harness matters</h3>
-        <p className="text-sm text-white/60 mt-1">{frontierNote(leaderboards)}</p>
+        <p className="text-sm text-ink/70 mt-1">{frontierNote(leaderboards)}</p>
       </div>
     </div>
   )

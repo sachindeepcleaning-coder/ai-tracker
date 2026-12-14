@@ -40,12 +40,12 @@ function Select({ label, value, onChange, className = '', children, ...rest }: {
         aria-label={label}
         value={value}
         onChange={onChange}
-        className="appearance-none px-3 py-2.5 pr-8 rounded-xl bg-[#131C2E] border border-white/10 text-sm text-[#E2E8F0] cursor-pointer focus:outline-none focus:border-emerald-500/50 max-w-full"
+        className="appearance-none px-3 py-2.5 pr-8 rounded-[3px] bg-[#FFF9F2] border border-ink/10 text-sm text-[#EDEAE0] cursor-pointer focus:outline-none focus:border-signal-500/50 max-w-full"
         {...rest}
       >
         {children}
       </select>
-      <ChevronDown size={14} className="absolute right-2.5 top-1/2 -translate-y-1/2 text-white/70 pointer-events-none" aria-hidden="true" />
+      <ChevronDown size={14} className="absolute right-2.5 top-1/2 -translate-y-1/2 text-ink/70 pointer-events-none" aria-hidden="true" />
     </div>
   )
 }
@@ -121,13 +121,13 @@ export default function Explorer({
       <div className="card p-3 md:p-4">
         <div className="flex flex-col lg:flex-row gap-3">
           <div className="flex-1 relative">
-            <Search size={16} className="absolute left-3 top-1/2 -translate-y-1/2 text-white/70" aria-hidden="true" />
+            <Search size={16} className="absolute left-3 top-1/2 -translate-y-1/2 text-ink/70" aria-hidden="true" />
             <input
               value={q}
               onChange={(e) => set({ q: e.target.value })}
               placeholder="Search model or provider (e.g. Qwen, DeepSeek, GLM)"
               aria-label="Search models or providers"
-              className="w-full pl-9 pr-3 py-2.5 rounded-xl bg-white/5 border border-white/10 text-sm placeholder:text-white/70 focus:outline-none focus:border-emerald-500/50"
+              className="w-full pl-9 pr-3 py-2.5 rounded-[3px] bg-ink/5 border border-ink/10 text-sm placeholder:text-ink/70 focus:outline-none focus:border-signal-500/50"
             />
           </div>
           <div className="flex gap-2 flex-wrap">
@@ -171,22 +171,22 @@ export default function Explorer({
               aria-modal="true"
               tabIndex={-1}
               onKeyDown={(e) => { if (e.key === 'Escape') setShowFilters(false) }}
-              className="fixed inset-x-0 bottom-0 z-40 max-h-[85vh] overflow-y-auto rounded-t-2xl bg-[var(--bg-card)] border-t border-white/10 p-4 pb-6 shadow-2xl
-                         lg:static lg:z-auto lg:max-h-none lg:overflow-visible lg:rounded-none lg:bg-transparent lg:border-0 lg:shadow-none lg:p-0 lg:mt-3 lg:pt-3 lg:border-t lg:border-white/5"
+              className="fixed inset-x-0 bottom-0 z-40 max-h-[85vh] overflow-y-auto rounded-t-2xl bg-[var(--bg-card)] border-t border-ink/10 p-4 pb-6 shadow-2xl
+                         lg:static lg:z-auto lg:max-h-none lg:overflow-visible lg:rounded-none lg:bg-transparent lg:border-0 lg:shadow-none lg:p-0 lg:mt-3 lg:pt-3 lg:border-t lg:border-ink/5"
             >
               <div className="flex items-center justify-between mb-3 lg:hidden">
                 <span className="text-sm font-bold">Filters</span>
                 <button
                   onClick={() => setShowFilters(false)}
                   aria-label="Close filters"
-                  className="w-8 h-8 rounded-full bg-white/5 border border-white/10 grid place-items-center hover:bg-white/10"
+                  className="w-8 h-8 rounded-[3px] bg-ink/5 border border-ink/10 grid place-items-center hover:bg-ink/10"
                 >
                   <X size={14} aria-hidden="true" />
                 </button>
               </div>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3 lg:border-0">
-                <label className="flex items-center gap-2 text-sm bg-white/5 rounded-xl px-3 py-2 border border-white/10 cursor-pointer">
-                  <input type="checkbox" checked={openOnly} onChange={(e) => set({ openOnly: e.target.checked })} className="accent-emerald-500" />
+                <label className="flex items-center gap-2 text-sm bg-ink/5 rounded-[3px] px-3 py-2 border border-ink/10 cursor-pointer">
+                  <input type="checkbox" checked={openOnly} onChange={(e) => set({ openOnly: e.target.checked })} className="accent-signal-500" />
                   Open-weight only
                 </label>
                 <Select label="Maximum Q4 VRAM" value={maxQ4} onChange={(e) => set({ maxQ4: e.target.value })}>
@@ -205,26 +205,26 @@ export default function Explorer({
                   <option value="all">All confidence</option>
                   {confidenceGroups.map((c) => <option key={c} value={c}>{c}</option>)}
                 </Select>
-                <label className="flex items-center gap-2 text-sm bg-white/5 rounded-xl px-3 py-2 border border-white/10 cursor-pointer" title="Hide sparse = models without SWE-bench Verified and without Terminal-Bench 2.1">
-                  <input type="checkbox" checked={hideSparse} onChange={(e) => set({ hideSparse: e.target.checked })} className="accent-amber-500" />
+                <label className="flex items-center gap-2 text-sm bg-ink/5 rounded-[3px] px-3 py-2 border border-ink/10 cursor-pointer" title="Hide sparse = models without SWE-bench Verified and without Terminal-Bench 2.1">
+                  <input type="checkbox" checked={hideSparse} onChange={(e) => set({ hideSparse: e.target.checked })} className="accent-brass-500" />
                   Hide sparse
                 </label>
-                <label className="flex items-center gap-2 text-sm bg-white/5 rounded-xl px-3 py-2 border border-white/10 cursor-pointer">
-                  <input type="checkbox" checked={freeOnly} onChange={(e) => set({ freeOnly: e.target.checked })} className="accent-emerald-500" />
+                <label className="flex items-center gap-2 text-sm bg-ink/5 rounded-[3px] px-3 py-2 border border-ink/10 cursor-pointer">
+                  <input type="checkbox" checked={freeOnly} onChange={(e) => set({ freeOnly: e.target.checked })} className="accent-signal-500" />
                   Free only
                 </label>
-                <div className="text-xs text-white/70 flex items-center gap-2">
-                  <Check size={12} className="text-emerald-400" aria-hidden="true" />
+                <div className="text-xs text-ink/70 flex items-center gap-2">
+                  <Check size={12} className="text-signal-600" aria-hidden="true" />
                   <span aria-live="polite">{filtered.length} / {models.length} shown</span>
                 </div>
                 <div className="flex items-center gap-3 flex-wrap text-xs">
-                  <button onClick={() => exportModels(filtered, 'csv')} className="inline-flex items-center gap-1 text-white/70 underline" type="button"><Download size={11} aria-hidden="true" />Export CSV</button>
-                  <button onClick={() => exportModels(filtered, 'json')} className="text-white/70 underline" type="button">JSON</button>
-                  <button onClick={clearAll} className="text-white/70 underline" type="button">Clear all</button>
+                  <button onClick={() => exportModels(filtered, 'csv')} className="inline-flex items-center gap-1 text-ink/70 underline" type="button"><Download size={11} aria-hidden="true" />Export CSV</button>
+                  <button onClick={() => exportModels(filtered, 'json')} className="text-ink/70 underline" type="button">JSON</button>
+                  <button onClick={clearAll} className="text-ink/70 underline" type="button">Clear all</button>
                 </div>
               </div>
-              <div className="mt-3 text-[11px] text-white/70 leading-relaxed border-t border-white/5 pt-2">
-                <span className="font-bold text-white/60">Data quality:</span> <span className="badge bg-zinc-500/15 text-zinc-400 border-white/10 text-[10px]">LOW</span> no/sparse coding bench; <span className="badge bg-amber-500/15 text-amber-400 border-amber-500/30 text-[10px]">MEDIUM</span> 1 coding bench (SWE-V/LCB/TB); <span className="badge bg-emerald-500/15 text-emerald-400 border-emerald-500/30 text-[10px]">HIGH</span> ≥2 coding benches + recent (<span className="font-mono">2026-08-01</span>+) + independent source (AA/BenchLM/HF). <span className="text-white/70">Hide sparse</span> hides models without SWE-V and without TB 2.1.
+              <div className="mt-3 text-[11px] text-ink/70 leading-relaxed border-t border-ink/5 pt-2">
+                <span className="font-bold text-ink/70">Data quality:</span> <span className="badge bg-zinc-500/15 text-zinc-400 border-ink/10 text-[10px]">LOW</span> no/sparse coding bench; <span className="badge bg-brass-500/15 text-brass-600 border-brass-500/30 text-[10px]">MEDIUM</span> 1 coding bench (SWE-V/LCB/TB); <span className="badge bg-signal-500/15 text-signal-600 border-signal-500/30 text-[10px]">HIGH</span> ≥2 coding benches + recent (<span className="font-mono">2026-08-01</span>+) + independent source (AA/BenchLM/HF). <span className="text-ink/70">Hide sparse</span> hides models without SWE-V and without TB 2.1.
               </div>
             </div>
           </>
@@ -236,13 +236,13 @@ export default function Explorer({
         <div className="card p-3 flex items-center gap-2 flex-wrap" aria-label="Models selected for comparison">
           <span className="text-sm font-semibold">Compare ({compare.length}/6):</span>
           {compareModels.map((m) => (
-            <span key={m.id} className="inline-flex items-center gap-2 bg-white/10 border border-white/10 rounded-full pl-3 pr-1 py-1 text-sm">
+            <span key={m.id} className="inline-flex items-center gap-2 bg-ink/10 border border-ink/10 rounded-[3px] pl-3 pr-1 py-1 text-sm">
               {m.model}{' '}
               <button
                 onClick={() => toggleCompare(m.id)}
                 aria-label={`Remove ${m.model} from compare`}
                 title={`Remove ${m.model}`}
-                className="w-6 h-6 rounded-full bg-white/10 grid place-items-center hover:bg-white/20"
+                className="w-6 h-6 rounded-[3px] bg-ink/10 grid place-items-center hover:bg-ink/20"
               >
                 <X size={12} aria-hidden="true" />
               </button>
@@ -276,48 +276,48 @@ export default function Explorer({
               const age = daysOld(m.released)
               const isNew = age <= 7
               return (
-                <div key={m.id} role="listitem" data-testid="model-card" className={`card card-cv card-enter p-4 hover:border-white/15 transition group ${isSel ? 'ring-1 ring-emerald-500 border-emerald-500/30' : ''}`} style={{ animationDelay: `${Math.min(idx, 11) * 35}ms` }}>
+                <div key={m.id} role="listitem" data-testid="model-card" className={`card card-cv card-enter p-4 hover:border-ink/15 transition group ${isSel ? 'ring-1 ring-signal-500 border-signal-500/30' : ''}`} style={{ animationDelay: `${Math.min(idx, 11) * 35}ms` }}>
                   <div className="flex items-start justify-between gap-2">
                     <div className="min-w-0">
                       <div className="flex items-center gap-2 flex-wrap">
-                        <span className="text-[11px] font-mono bg-white/10 border border-white/10 rounded-md px-1.5 py-0.5">#{m.rank}</span>
+                        <span className="text-[11px] font-mono bg-ink/10 border border-ink/10 rounded-md px-1.5 py-0.5">#{m.rank}</span>
                         <span className={`badge ${lic.cls}`}>{lic.label}</span>
-                        {m.is_orchestrator && <span className="badge bg-sky-500/15 text-sky-300 border-sky-500/30" role="status" aria-label="Orchestrator model — routes to multiple models">Orchestrator</span>}
+                        {m.is_orchestrator && <span className="badge bg-brass-500/15 text-brass-700 border-brass-500/30" role="status" aria-label="Orchestrator model — routes to multiple models">Orchestrator</span>}
                         <DataQualityBadge confidence={m.confidence} source={m.source} />
-                        {m.is_free && <span className="badge bg-emerald-500/15 text-emerald-400 border-emerald-500/30">Free</span>}
+                        {m.is_free && <span className="badge bg-signal-500/15 text-signal-600 border-signal-500/30">Free</span>}
                         {m.released && (
-                          <span className={`badge ${isNew ? 'bg-sky-500/20 text-sky-300 border-sky-400/40' : 'bg-white/5 text-white/70 border-white/10'}`} title={`${m.released_est ? 'Approximate release' : 'Released'} ${m.released}${m.released_est ? ' (inferred from family/provider release window)' : ''} (data as-of ${fmtDateFull(DATA_AS_OF)})`}>
-                            {isNew && <span className="inline-block w-1.5 h-1.5 rounded-full bg-sky-400 mr-1" aria-hidden="true" />}
+                          <span className={`badge ${isNew ? 'bg-signal-500/20 text-signal-700 border-signal-400/40' : 'bg-ink/5 text-ink/70 border-ink/10'}`} title={`${m.released_est ? 'Approximate release' : 'Released'} ${m.released}${m.released_est ? ' (inferred from family/provider release window)' : ''} (data as-of ${fmtDateFull(DATA_AS_OF)})`}>
+                            {isNew && <span className="inline-block w-1.5 h-1.5 rounded-full bg-signal-400 mr-1" aria-hidden="true" />}
                             {isNew ? 'NEW · ' : ''}{m.released_est ? '≈' : ''}{fmtDate(m.released)}
                           </span>
                         )}
                       </div>
                       <h3 className="font-bold leading-tight mt-2 line-clamp-2">{m.model}</h3>
-                      <p className="text-xs text-white/70">{m.provider} · {paramsLabel(m)} · {m.context_window} · {m.source} · {m.last_verified ?? "—"}</p>
-                          {m.note_excerpt && <p className="text-[11px] text-amber-200/85 mt-1 line-clamp-2" title={m.note_excerpt}>Note: {m.note_excerpt}</p>}
+                      <p className="text-xs text-ink/70">{m.provider} · {paramsLabel(m)} · {m.context_window} · {m.source} · {m.last_verified ?? "—"}</p>
+                          {m.note_excerpt && <p className="text-[11px] text-brass-700/85 mt-1 line-clamp-2" title={m.note_excerpt}>Note: {m.note_excerpt}</p>}
                     </div>
                     <button
                       onClick={() => toggleCompare(m.id)}
                       aria-pressed={isSel}
                       aria-label={isSel ? `Remove ${m.model} from compare` : `Add ${m.model} to compare`}
                       title={isSel ? 'Remove from compare' : 'Add to compare'}
-                      className={`w-8 h-8 rounded-full grid place-items-center border text-xs shrink-0 ${isSel ? 'bg-emerald-500 text-white border-emerald-500' : 'bg-white/5 border-white/10 text-white/60 hover:bg-white/10'}`}
+                      className={`w-8 h-8 rounded-[3px] grid place-items-center border text-xs shrink-0 ${isSel ? 'bg-signal-500 text-white border-signal-500' : 'bg-ink/5 border-ink/10 text-ink/70 hover:bg-ink/10'}`}
                     >
                       {isSel ? <Check size={14} aria-hidden="true" /> : <span aria-hidden="true">+</span>}
                     </button>
                   </div>
 <div className="mt-3 grid grid-cols-3 gap-2">
                     {bench.grid.length === 0 ? (
-                      <div className="col-span-3 bg-white/[0.04] rounded-xl p-2 border border-white/5 text-center text-[11px] text-white/70" data-testid="no-card-benches">
+                      <div className="col-span-3 bg-ink/[0.04] rounded-[3px] p-2 border border-ink/5 text-center text-[11px] text-ink/70" data-testid="no-card-benches">
                         No published benchmark scores
                       </div>
                     ) : (
                       bench.grid.map((b) => (
-                       <div key={String(b.key)} data-testid="bench-cell" className="bg-white/[0.04] rounded-xl p-2 border border-white/5">
-                        <div className="text-[11px] tracking-widest font-bold text-white/70">{b.label}</div>
+                       <div key={String(b.key)} data-testid="bench-cell" className="bg-ink/[0.04] rounded-[3px] p-2 border border-ink/5">
+                        <div className="text-[11px] tracking-widest font-bold text-ink/70">{b.label}</div>
                         <div className="text-sm font-extrabold" title={b.value}>{b.pct != null ? b.pct.toFixed(1) + '%' : b.value}</div>
-                        <div className="h-1 bg-white/10 rounded-full mt-1 overflow-hidden" role="img" aria-label={`${b.label} ${b.value}`}>
-                          <div className="h-full bg-emerald-500" style={{ width: b.pct != null ? `${b.pct}%` : '0%' }} />
+                        <div className="h-1 bg-ink/10 rounded-[3px] mt-1 overflow-hidden" role="img" aria-label={`${b.label} ${b.value}`}>
+                          <div className="h-full bg-signal-500" style={{ width: b.pct != null ? `${b.pct}%` : '0%' }} />
                         </div>
                       </div>
                     ))
@@ -326,9 +326,9 @@ export default function Explorer({
 
                   {bench.extra.length > 0 && (
                     <div className="mt-1.5 flex flex-wrap gap-1.5 text-[10px]" data-testid="card-extra-benches">
-                      <span className="text-white/60 self-center">Also scored:</span>
+                      <span className="text-ink/70 self-center">Also scored:</span>
                       {bench.extra.map((b) => (
-                        <span key={String(b.key)} className="px-1.5 py-0.5 rounded-full bg-white/5 border border-white/10 text-white/80" title={b.value}>
+                        <span key={String(b.key)} className="px-1.5 py-0.5 rounded-[3px] bg-ink/5 border border-ink/10 text-ink/80" title={b.value}>
                           {b.label} {b.pct != null ? b.pct.toFixed(1) + '%' : b.value}
                         </span>
                       ))}
@@ -336,12 +336,12 @@ export default function Explorer({
                   )}
 
                   <div className="mt-3 flex flex-wrap gap-1.5 text-xs">
-                    <span className="px-2 py-1 rounded-full bg-white/5 border border-white/10">Q4 {q4 != null ? q4 + ' GB' : '—'}</span>
+                    <span className="px-2 py-1 rounded-[3px] bg-ink/5 border border-ink/10">Q4 {q4 != null ? q4 + ' GB' : '—'}</span>
                     {m.price_in_usd_per_mtok != null && (
-                      <span className="px-2 py-1 rounded-full bg-violet-500/10 border border-violet-500/20 text-violet-300">${m.price_in_usd_per_mtok}/$ {m.price_out_usd_per_mtok} /M</span>
+                      <span className="px-2 py-1 rounded-[3px] bg-brass-500/10 border border-brass-500/20 text-brass-700">${m.price_in_usd_per_mtok}/$ {m.price_out_usd_per_mtok} /M</span>
                     )}
                     {q4 != null && q4 <= 32 && (
-                      <span className="px-2 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300">Fits 1×5090</span>
+                      <span className="px-2 py-1 rounded-[3px] bg-signal-500/10 border border-signal-500/20 text-signal-700">Fits 1×5090</span>
                     )}
                   </div>
 
@@ -360,7 +360,7 @@ export default function Explorer({
               <button type="button" onClick={() => setState((s) => ({ ...s, visible: s.visible + PAGE }))} className="btn btn-ghost text-sm" aria-label={`Load more (${hidden} hidden)`}>
                 Load more ({hidden} hidden)
               </button>
-              <span className="text-xs text-white/70">Showing {shown.length} of {filtered.length}</span>
+              <span className="text-xs text-ink/70">Showing {shown.length} of {filtered.length}</span>
             </div>
           )}
         </>

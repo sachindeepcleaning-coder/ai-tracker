@@ -18,9 +18,9 @@ export function DataQualityBadge({ confidence, source }: Props) {
     )
   }
   const map: Record<string, { label: string; cls: string; tip: string; icon: boolean }> = {
-    high: { label: 'High', cls: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40', tip: 'HIGH: ≥2 coding benches + recent verification + independent source', icon: false },
-    medium: { label: 'Medium', cls: 'bg-amber-500/20 text-amber-300 border-amber-500/40', tip: 'MEDIUM: 1 coding bench', icon: false },
-    low: { label: 'Low', cls: 'bg-amber-500/20 text-amber-300 border-amber-500/50 font-bold', tip: 'LOW confidence: no/sparse coding bench — scores provisional', icon: true },
+    high: { label: 'High', cls: 'bg-signal-500/20 text-signal-700 border-signal-500/40', tip: 'HIGH: ≥2 coding benches + recent verification + independent source', icon: false },
+    medium: { label: 'Medium', cls: 'bg-brass-500/20 text-brass-700 border-brass-500/40', tip: 'MEDIUM: 1 coding bench', icon: false },
+    low: { label: 'Low', cls: 'bg-brass-500/20 text-brass-700 border-brass-500/50 font-bold', tip: 'LOW confidence: no/sparse coding bench — scores provisional', icon: true },
   }
   const v = map[c] || map.low
   return (

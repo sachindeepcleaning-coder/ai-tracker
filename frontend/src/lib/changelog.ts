@@ -36,13 +36,13 @@ export interface ChangeItem {
 }
 
 export const CHANGE_TYPE_META: Record<ChangeType, { label: string; cls: string }> = {
-  released: { label: 'Released', cls: 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30' },
-  retired: { label: 'Retired', cls: 'bg-red-500/15 text-red-300 border-red-500/30' },
-  deprecated: { label: 'Deprecated', cls: 'bg-orange-500/15 text-orange-300 border-orange-500/30' },
-  announced: { label: 'Announced', cls: 'bg-sky-500/15 text-sky-300 border-sky-500/30' },
-  'license-change': { label: 'License change', cls: 'bg-cyan-500/15 text-cyan-300 border-cyan-500/30' },
-  preview: { label: 'Preview', cls: 'bg-violet-500/15 text-violet-300 border-violet-500/30' },
-  updated: { label: 'Updated', cls: 'bg-amber-500/15 text-amber-300 border-amber-500/30' },
+  released: { label: 'Released', cls: 'bg-signal-500/15 text-signal-700 border-signal-500/30' },
+  retired: { label: 'Retired', cls: 'bg-clay-500/15 text-clay-600 border-clay-500/30' },
+  deprecated: { label: 'Deprecated', cls: 'bg-brass-500/15 text-brass-700 border-brass-500/30' },
+  announced: { label: 'Announced', cls: 'bg-ink/10 text-ink/80 border-ink/15' },
+  'license-change': { label: 'License change', cls: 'bg-sage-500/15 text-sage-700 border-sage-500/30' },
+  preview: { label: 'Preview', cls: 'bg-brass-500/15 text-brass-700 border-brass-500/30' },
+  updated: { label: 'Updated', cls: 'bg-brass-500/15 text-brass-700 border-brass-500/30' },
 }
 
 export const CHANGE_TYPES: ChangeType[] = [

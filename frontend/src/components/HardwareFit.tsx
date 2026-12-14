@@ -26,17 +26,17 @@ export default function HardwareFit({ hwModels }: { hwModels: Model[] }) {
     <div className="space-y-4">
       <div className="card p-4">
         <h2 className="font-bold flex items-center gap-2"><HardDrive size={16} aria-hidden="true" /> Hardware Fit Matrix (Q4 weights)</h2>
-        <p className="text-sm text-white/60">All {hwModels.length} open-weight models with a Q4 VRAM estimate, best SWE-V first. Closed / API-only models are excluded (no local weights), and open-weight rows without a published Q4 figure can't be placed in a VRAM matrix. Independent of Explorer filters.</p>
+        <p className="text-sm text-ink/70">All {hwModels.length} open-weight models with a Q4 VRAM estimate, best SWE-V first. Closed / API-only models are excluded (no local weights), and open-weight rows without a published Q4 figure can't be placed in a VRAM matrix. Independent of Explorer filters.</p>
         {activeTier && (
-          <p className="text-xs text-emerald-300/90 mt-1" aria-live="polite">{matrixRows.length} of {hwModels.length} models fit {activeTier.label} (✓ or ~)</p>
+          <p className="text-xs text-signal-700/90 mt-1" aria-live="polite">{matrixRows.length} of {hwModels.length} models fit {activeTier.label} (✓ or ~)</p>
         )}
         <div className="mt-3 flex items-center gap-2 flex-wrap text-xs">
-          <span className="text-white/70 font-semibold">Fits on my hardware:</span>
+          <span className="text-ink/70 font-semibold">Fits on my hardware:</span>
           <button
             type="button"
             onClick={() => setTierFilter('all')}
             aria-pressed={tierFilter === 'all'}
-            className={`px-2.5 py-1 rounded-full border ${tierFilter === 'all' ? 'bg-emerald-500/20 border-emerald-500/40 text-emerald-200' : 'bg-white/5 border-white/10 text-white/60 hover:bg-white/10'}`}
+            className={`px-2.5 py-1 rounded-[3px] border ${tierFilter === 'all' ? 'bg-signal-500/20 border-signal-500/40 text-signal-700' : 'bg-ink/5 border-ink/10 text-ink/70 hover:bg-ink/10'}`}
           >
             All
           </button>
@@ -46,7 +46,7 @@ export default function HardwareFit({ hwModels }: { hwModels: Model[] }) {
               type="button"
               onClick={() => setTierFilter(t.id)}
               aria-pressed={tierFilter === t.id}
-              className={`px-2.5 py-1 rounded-full border ${tierFilter === t.id ? 'bg-emerald-500/20 border-emerald-500/40 text-emerald-200' : 'bg-white/5 border-white/10 text-white/60 hover:bg-white/10'}`}
+              className={`px-2.5 py-1 rounded-[3px] border ${tierFilter === t.id ? 'bg-signal-500/20 border-signal-500/40 text-signal-700' : 'bg-ink/5 border-ink/10 text-ink/70 hover:bg-ink/10'}`}
             >
               {t.label.replace(' RTX', '')}
             </button>
@@ -55,12 +55,12 @@ export default function HardwareFit({ hwModels }: { hwModels: Model[] }) {
         <div className="overflow-auto mt-4 max-h-[70vh]" tabIndex={0} role="region" aria-label="Hardware fit matrix (scrollable)">
           <table className="w-full text-xs">
             <thead className="sticky top-0 z-10 bg-[var(--bg-card)]">
-              <tr className="border-b border-white/10">
+              <tr className="border-b border-ink/10">
                 <th className="text-left p-2 sticky left-0 bg-[var(--bg-card)] z-20">Model (Q4)</th>
                 {hardwareTiers.map((h) => (
                   <th key={h.id} className="p-2 text-center min-w-[110px] bg-[var(--bg-card)]">
                     <div className="font-bold">{h.label}</div>
-                    <div className="font-normal text-white/70">{h.cost} · {h.vram}GB</div>
+                    <div className="font-normal text-ink/70">{h.cost} · {h.vram}GB</div>
                   </th>
                 ))}
               </tr>
@@ -69,8 +69,8 @@ export default function HardwareFit({ hwModels }: { hwModels: Model[] }) {
               {matrixRows.map((m) => {
                 const q4 = parseQ4(m.full_q4_vram_gb)
                 return (
-                  <tr key={m.id} className="border-b border-white/5 hover:bg-white/[0.03]">
-                    <td className="p-2 sticky left-0 bg-[var(--bg-card)]"><div className="font-semibold">{m.model.slice(0, 28)}{m.released && <span className="ml-1 text-[10px] font-mono text-sky-300/80" title={m.released_est ? 'approximate' : 'released'}>{m.released_est ? '≈' : ''}{fmtDate(m.released)}</span>}</div><div className="text-white/70">{q4}GB · {m.provider}</div></td>
+                  <tr key={m.id} className="border-b border-ink/5 hover:bg-ink/[0.03]">
+                    <td className="p-2 sticky left-0 bg-[var(--bg-card)]"><div className="font-semibold">{m.model.slice(0, 28)}{m.released && <span className="ml-1 text-[10px] font-mono text-brass-700/80" title={m.released_est ? 'approximate' : 'released'}>{m.released_est ? '≈' : ''}{fmtDate(m.released)}</span>}</div><div className="text-ink/70">{q4}GB · {m.provider}</div></td>
                     {hardwareTiers.map((h) => {
                       const fit = fitsModel(parseQ4(m.full_q4_vram_gb), h.vram)
                       const symbol = fit === 'fit' ? '✓' : fit === 'offload' ? '~' : '×'
@@ -80,7 +80,7 @@ export default function HardwareFit({ hwModels }: { hwModels: Model[] }) {
                           <span
                             role="img"
                             aria-label={`${symbol} — ${m.model} on ${h.label}: ${fitLabel}`}
-                            className={`inline-flex w-8 h-8 items-center justify-center rounded-full text-xs font-bold ${fit === 'fit' ? 'bg-emerald-500 text-white' : fit === 'offload' ? 'bg-amber-500 text-black' : 'bg-white/10 text-white/30'}`}
+                            className={`inline-flex w-8 h-8 items-center justify-center rounded-[3px] text-xs font-bold ${fit === 'fit' ? 'bg-signal-500 text-white' : fit === 'offload' ? 'bg-brass-500 text-black' : 'bg-ink/10 text-ink/30'}`}
                           >
                             {symbol}
                           </span>
@@ -102,17 +102,17 @@ export default function HardwareFit({ hwModels }: { hwModels: Model[] }) {
           return (
             <div key={h.id} className="card p-4">
               <div className="text-sm font-bold">{h.label}</div>
-              <div className="text-xs text-white/70">{h.vram}GB VRAM/unified · {h.cost} India street · {h.tok}</div>
+              <div className="text-xs text-ink/70">{h.vram}GB VRAM/unified · {h.cost} India street · {h.tok}</div>
               <div className="mt-2 text-xs">Fits {n} / {q4Count} open-weight Q4 models</div>
-              <div className="mt-2 h-2 bg-white/10 rounded-full overflow-hidden" role="img" aria-label={`${pct}% of Q4 models fit`}>
-                <div className="h-full bg-emerald-500" style={{ width: `${pct}%` }} />
+              <div className="mt-2 h-2 bg-ink/10 rounded-[3px] overflow-hidden" role="img" aria-label={`${pct}% of Q4 models fit`}>
+                <div className="h-full bg-signal-500" style={{ width: `${pct}%` }} />
               </div>
             </div>
           )
         })}
       </div>
 
-      <div className="card p-4 text-sm text-white/60">
+      <div className="card p-4 text-sm text-ink/70">
         <p><b>India picks Aug 2026 street, 5-yr TCO:</b> Best value `1×5090 ~₹5L → Qwen27B ~105 tok/s single-stream`, Balanced `2× DGX Spark ~₹10-11L → V4 Flash 40 tok/s`, 4× Spark ~₹22-30L runs GLM-5.3+V4.1 Flash+Qwen, `DGX Station GB300 748GB ~₹94L` deskside for large Q4 models, `DGX B300 2.1TB ~₹5.5Cr` any model `README.md:149`.</p>
       </div>
     </div>

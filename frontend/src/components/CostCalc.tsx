@@ -111,14 +111,14 @@ export default function CostCalc() {
     <div className="grid lg:grid-cols-3 gap-4">
       <div className="lg:col-span-1 card p-4 space-y-4">
         <h2 className="font-bold flex items-center gap-2"><IndianRupee size={16} aria-hidden="true" /> Cost Calculator</h2>
-        <p className="text-xs text-white/70">99% input / 1% output agentic loop. ₹{INR_PER_USD}/USD `ai_coding_api_vs_local_summary.json:9`.</p>
+        <p className="text-xs text-ink/70">99% input / 1% output agentic loop. ₹{INR_PER_USD}/USD `ai_coding_api_vs_local_summary.json:9`.</p>
         <div>
-          <label htmlFor="modelPick" className="text-xs font-bold tracking-widest uppercase text-white/60">Price any catalog model</label>
+          <label htmlFor="modelPick" className="text-xs font-bold tracking-widest uppercase text-ink/70">Price any catalog model</label>
           <select
             id="modelPick"
             value={picked}
             onChange={(e) => setPicked(e.target.value)}
-            className="w-full mt-1 px-3 py-2.5 rounded-xl bg-[#131C2E] border border-white/10 text-sm text-[#E2E8F0] cursor-pointer focus:outline-none focus:border-emerald-500/50"
+            className="w-full mt-1 px-3 py-2.5 rounded-[3px] bg-[#FFF9F2] border border-ink/10 text-sm text-[#EDEAE0] cursor-pointer focus:outline-none focus:border-signal-500/50"
           >
             <option value="">— pick a model ({pickOptions.length} with pricing) —</option>
             {pickOptions.map((m) => (
@@ -127,37 +127,37 @@ export default function CostCalc() {
           </select>
         </div>
         <div>
-          <label htmlFor="tokensPerDay" className="text-xs font-bold tracking-widest uppercase text-white/60">Tokens / day (input+output)</label>
-          <input id="tokensPerDay" type="range" min={100_000_000} max={5_000_000_000} step={100_000_000} value={tokPerDay} onChange={(e) => setTokPerDay(parseInt(e.target.value))} className="w-full accent-emerald-500" />
+          <label htmlFor="tokensPerDay" className="text-xs font-bold tracking-widest uppercase text-ink/70">Tokens / day (input+output)</label>
+          <input id="tokensPerDay" type="range" min={100_000_000} max={5_000_000_000} step={100_000_000} value={tokPerDay} onChange={(e) => setTokPerDay(parseInt(e.target.value))} className="w-full accent-signal-500" />
           <div className="flex justify-between text-xs font-mono"><span>{(tokPerDay / 1e9).toFixed(1)}B</span><span>{tokPerDay.toLocaleString()} tok</span></div>
         </div>
         <div>
-          <label htmlFor="cacheHit" className="text-xs font-bold tracking-widest uppercase text-white/60">Cache hit % (prompt caching)</label>
-          <input id="cacheHit" type="range" min={0} max={95} step={5} value={cacheHit} onChange={(e) => setCacheHit(parseInt(e.target.value))} className="w-full accent-violet-500" />
+          <label htmlFor="cacheHit" className="text-xs font-bold tracking-widest uppercase text-ink/70">Cache hit % (prompt caching)</label>
+          <input id="cacheHit" type="range" min={0} max={95} step={5} value={cacheHit} onChange={(e) => setCacheHit(parseInt(e.target.value))} className="w-full accent-brass-500" />
           <div className="text-xs font-mono">{cacheHit}% hit → {100 - cacheHit}% miss recompute</div>
         </div>
         <div>
-          <label htmlFor="outputPct" className="text-xs font-bold tracking-widest uppercase text-white/60">Output % (default 1% for agentic 99/1)</label>
-          <input id="outputPct" type="range" min={1} max={10} step={1} value={outputPct} onChange={(e) => setOutputPct(parseInt(e.target.value))} className="w-full accent-amber-500" />
+          <label htmlFor="outputPct" className="text-xs font-bold tracking-widest uppercase text-ink/70">Output % (default 1% for agentic 99/1)</label>
+          <input id="outputPct" type="range" min={1} max={10} step={1} value={outputPct} onChange={(e) => setOutputPct(parseInt(e.target.value))} className="w-full accent-brass-500" />
           <div className="text-xs font-mono">{outputPct}% output / {100 - outputPct}% input</div>
         </div>
-        <div className="bg-emerald-500/10 border border-emerald-500/20 rounded-xl p-3 text-sm">
+        <div className="bg-signal-500/10 border border-signal-500/20 rounded-[3px] p-3 text-sm">
           At {(tokPerDay / 1e9).toFixed(1)}B tok/day, API cache-hit input ~₹10-30/M vs miss ₹400-800/M `docs/100k_concurrent_ai_coding_service.md:126` is where self-host wins.
         </div>
       </div>
 
       <div className="lg:col-span-2 space-y-3">
         {pickedRow && (
-          <div className="card p-4 ring-1 ring-violet-500/40">
+          <div className="card p-4 ring-1 ring-brass-500/40">
             <div className="flex flex-wrap items-center gap-4">
               <div className="min-w-[180px]">
-                <div className="font-bold text-sm text-violet-200">{pickedRow.name}</div>
-                <div className="text-xs text-white/70">${pickedRow.in}/$ {pickedRow.out} per M (no cache tier assumed)</div>
+                <div className="font-bold text-sm text-brass-700">{pickedRow.name}</div>
+                <div className="text-xs text-ink/70">${pickedRow.in}/$ {pickedRow.out} per M (no cache tier assumed)</div>
               </div>
               <div className="flex gap-4 flex-1 justify-end text-center">
-                <div><div className="text-xs text-white/70">Per day</div><div className="font-mono font-bold">₹{Math.round(pickedRow.day * INR_PER_USD).toLocaleString()}</div></div>
-                <div><div className="text-xs text-white/70">Per 30d</div><div className="font-mono font-bold text-violet-300">₹{(pickedRow.mo * INR_PER_USD / 100000).toFixed(1)}L</div></div>
-                <div><div className="text-xs text-white/70">Per yr</div><div className="font-mono font-bold text-violet-300">₹{(pickedRow.yr * INR_PER_USD / 10000000).toFixed(1)}Cr</div></div>
+                <div><div className="text-xs text-ink/70">Per day</div><div className="font-mono font-bold">₹{Math.round(pickedRow.day * INR_PER_USD).toLocaleString()}</div></div>
+                <div><div className="text-xs text-ink/70">Per 30d</div><div className="font-mono font-bold text-brass-700">₹{(pickedRow.mo * INR_PER_USD / 100000).toFixed(1)}L</div></div>
+                <div><div className="text-xs text-ink/70">Per yr</div><div className="font-mono font-bold text-brass-700">₹{(pickedRow.yr * INR_PER_USD / 10000000).toFixed(1)}Cr</div></div>
               </div>
             </div>
           </div>
@@ -166,12 +166,12 @@ export default function CostCalc() {
           <div key={row.name} className="card p-4 flex flex-wrap items-center gap-4">
             <div className="min-w-[180px]">
               <div className="font-bold text-sm">{row.name}</div>
-              <div className="text-xs text-white/70">${row.in}/$ {row.out} per M{row.cache != null ? ` · hit $ ${row.cache}/M` : ''}</div>
+              <div className="text-xs text-ink/70">${row.in}/$ {row.out} per M{row.cache != null ? ` · hit $ ${row.cache}/M` : ''}</div>
             </div>
             <div className="flex gap-4 flex-1 justify-end text-center">
-              <div><div className="text-xs text-white/70">Per day</div><div className="font-mono font-bold">₹{Math.round(row.day * INR_PER_USD).toLocaleString()}</div></div>
-              <div><div className="text-xs text-white/70">Per 30d</div><div className="font-mono font-bold text-emerald-400">₹{(row.mo * INR_PER_USD / 100000).toFixed(1)}L</div></div>
-              <div><div className="text-xs text-white/70">Per yr</div><div className="font-mono font-bold">₹{(row.yr * INR_PER_USD / 10000000).toFixed(1)}Cr</div></div>
+              <div><div className="text-xs text-ink/70">Per day</div><div className="font-mono font-bold">₹{Math.round(row.day * INR_PER_USD).toLocaleString()}</div></div>
+              <div><div className="text-xs text-ink/70">Per 30d</div><div className="font-mono font-bold text-signal-600">₹{(row.mo * INR_PER_USD / 100000).toFixed(1)}L</div></div>
+              <div><div className="text-xs text-ink/70">Per yr</div><div className="font-mono font-bold">₹{(row.yr * INR_PER_USD / 10000000).toFixed(1)}Cr</div></div>
             </div>
           </div>
         ))}
@@ -179,14 +179,14 @@ export default function CostCalc() {
         <div className="card p-4">
           <h3 className="font-bold text-sm">Local hardware (5-yr TCO) vs API — side by side</h3>
           {pickedRow && (
-            <p className="text-xs text-white/60 mt-2" aria-live="polite">
-              Your pick <b className="text-violet-200">{picked}</b>: API ₹{(pickedRow.yr * INR_PER_USD / 10000000).toFixed(1)}Cr/yr at current sliders → a ₹5L 1×5090 (if the model fits ≤32GB Q4) pays for itself in ~{Math.max(0.1, 5 / (pickedRow.yr * INR_PER_USD / 100000)).toFixed(1)} yr of API spend.
+            <p className="text-xs text-ink/70 mt-2" aria-live="polite">
+              Your pick <b className="text-brass-700">{picked}</b>: API ₹{(pickedRow.yr * INR_PER_USD / 10000000).toFixed(1)}Cr/yr at current sliders → a ₹5L 1×5090 (if the model fits ≤32GB Q4) pays for itself in ~{Math.max(0.1, 5 / (pickedRow.yr * INR_PER_USD / 100000)).toFixed(1)} yr of API spend.
             </p>
           )}
           <div className="grid grid-cols-3 gap-3 mt-3 text-sm">
-            <div className="bg-white/5 rounded-xl p-3 border border-white/10"><div className="font-bold">1×5090 ₹5L</div><div className="text-xs text-white/70">Qwen27B 200tok/s. API breakeven ~1.2 yr at 1B/day uncached V4 Flash `ai_coding_api_vs_local_summary.json:183`</div></div>
-            <div className="bg-white/5 rounded-xl p-3 border border-white/10"><div className="font-bold">4× Spark ₹24-30L</div><div className="text-xs text-white/70">GLM-5.3+V4.1 Flash+Qwen. Only sub-crore that runs all 3 `docs/single_user_india_local_ai.md:333`</div></div>
-            <div className="bg-white/5 rounded-xl p-3 border border-white/10"><div className="font-bold">12-rack Rubin ₹775Cr</div><div className="text-xs text-white/70">Top-10 models 100k concurrent, ₹2,450/mo break-even `docs/100k_concurrent_ai_coding_service.md:105`</div></div>
+            <div className="bg-ink/5 rounded-[3px] p-3 border border-ink/10"><div className="font-bold">1×5090 ₹5L</div><div className="text-xs text-ink/70">Qwen27B 200tok/s. API breakeven ~1.2 yr at 1B/day uncached V4 Flash `ai_coding_api_vs_local_summary.json:183`</div></div>
+            <div className="bg-ink/5 rounded-[3px] p-3 border border-ink/10"><div className="font-bold">4× Spark ₹24-30L</div><div className="text-xs text-ink/70">GLM-5.3+V4.1 Flash+Qwen. Only sub-crore that runs all 3 `docs/single_user_india_local_ai.md:333`</div></div>
+            <div className="bg-ink/5 rounded-[3px] p-3 border border-ink/10"><div className="font-bold">12-rack Rubin ₹775Cr</div><div className="text-xs text-ink/70">Top-10 models 100k concurrent, ₹2,450/mo break-even `docs/100k_concurrent_ai_coding_service.md:105`</div></div>
           </div>
         </div>
       </div>

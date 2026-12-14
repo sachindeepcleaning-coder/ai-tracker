@@ -4,11 +4,11 @@
 
 /* Self-hosted fonts — no third-party request at runtime (local/private-first product). */
 @font-face {
-  font-family: 'Inter';
+  font-family: 'Archivo';
   font-style: normal;
   font-weight: 100 900;
   font-display: swap;
-  src: url('./assets/fonts/inter-latin-variable.woff2') format('woff2');
+  src: url('./assets/fonts/archivo-latin-variable.woff2') format('woff2');
 }
 @font-face {
   font-family: 'JetBrains Mono';
@@ -18,40 +18,46 @@
   src: url('./assets/fonts/jetbrainsmono-latin-variable.woff2') format('woff2');
 }
 
+/* FT Paper: cream broadsheet, ink text, ruled hairlines, tabular mono data,
+   one signal accent (ink blue). Neutrals do the heavy lifting; color is rationed. */
 :root{
-  color-scheme:dark;
-  --bg:#0B1120;
-  --bg-card:#131C2E;
-  --bg-surf:#1A2540;
-  --border:rgba(255,255,255,0.07);
-  --text-primary:#E2E8F0;
-  --text-secondary:#94A3B8;
-  --primary:#10B981;
-  --primary-dim:rgba(16,185,129,0.12);
-  --violet:#8B5CF6;
-  --violet-dim:rgba(139,92,246,0.12);
+  color-scheme:light;
+  --bg:#FFF1E5;
+  --bg-card:#FFF9F2;
+  --bg-surf:#F7E8D8;
+  --border:rgba(26,23,20,0.13);
+  --text-primary:#1A1714;
+  --text-secondary:#4A443C;
+  --text-muted:#6F6455;
+  --primary:#0F5499;
+  --primary-deep:#0C447E;
+  --on-primary:#FFFFFF;
+  --primary-dim:rgba(15,84,153,0.10);
+  --sage:#2E7D5B;
+  --brass:#379A8B;
 }
 *{ scrollbar-width:thin; scrollbar-color: var(--border) transparent; }
-/* Explicit selection highlight — solid dark text on emerald; no light-on-light washout. */
-::selection{ background:#10B981 !important; color:#04120C !important; -webkit-text-fill-color:#04120C; text-shadow:none; }
-::-moz-selection{ background:#10B981 !important; color:#04120C !important; -webkit-text-fill-color:#04120C; text-shadow:none; }
-input::selection, textarea::selection, option::selection{ background:#10B981 !important; color:#04120C !important; -webkit-text-fill-color:#04120C; text-shadow:none; }
-/* Native dropdown options: keep dark menu so selected option text stays readable. */
-option{ background-color:#131C2E; color:#E2E8F0; }
-option:checked, option:hover{ background-color:#10B981; color:#04120C; }
-body{ margin:0; background:var(--bg); color:var(--text-primary); font-family:'Inter',system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
+/* Explicit selection highlight — paper-white on ink blue; no washout. */
+::selection{ background:#0F5499 !important; color:#FFFFFF !important; -webkit-text-fill-color:#FFFFFF; text-shadow:none; }
+::-moz-selection{ background:#0F5499 !important; color:#FFFFFF !important; -webkit-text-fill-color:#FFFFFF; text-shadow:none; }
+input::selection, textarea::selection, option::selection{ background:#0F5499 !important; color:#FFFFFF !important; -webkit-text-fill-color:#FFFFFF; text-shadow:none; }
+/* Native dropdown options: keep light menu so selected option text stays readable. */
+option{ background-color:#FFF9F2; color:#1A1714; }
+option:checked, option:hover{ background-color:#0F5499; color:#FFFFFF; }
+body{ margin:0; background:var(--bg); color:var(--text-primary); font-family:'Archivo',system-ui,sans-serif; font-variant-numeric:tabular-nums; -webkit-font-smoothing:antialiased; }
 ::-webkit-scrollbar{ width:6px; height:6px; }
 ::-webkit-scrollbar-thumb{ background:var(--border); border-radius:999px; }
-.card{ background:var(--bg-card); border:1px solid var(--border); border-radius:16px; }
-.badge{ font-size:11px; font-weight:600; letter-spacing:0.04em; text-transform:uppercase; padding:2px 8px; border-radius:999px; border:1px solid var(--border); }
-.btn{ @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold transition; }
-.btn-primary{ background:var(--primary); color:#fff; }
-.btn-primary:hover{ background:#059669; }
-.btn-ghost{ background:var(--bg-surf); border:1px solid var(--border); color:var(--text-primary); }
-.btn-ghost:hover{ background:rgba(255,255,255,0.06); }
+/* Ruled ledger panels: flat ink, hairline border, 3px corner. No soft shadows, no glass. */
+.card{ background:var(--bg-card); border:1px solid var(--border); border-radius:3px; }
+.badge{ font-family:'JetBrains Mono',monospace; font-size:10px; font-weight:600; letter-spacing:0.08em; text-transform:uppercase; padding:2px 7px; border-radius:3px; border:1px solid var(--border); }
+.btn{ @apply inline-flex items-center justify-center gap-2 rounded-[3px] px-4 py-2 text-sm font-semibold transition; }
+.btn-primary{ background:var(--primary); color:var(--on-primary); font-family:'JetBrains Mono',monospace; text-transform:uppercase; letter-spacing:0.06em; font-size:12px; }
+.btn-primary:hover{ background:var(--primary-deep); }
+.btn-ghost{ background:var(--bg-surf); border:1px solid var(--border); color:var(--text-primary); font-family:'JetBrains Mono',monospace; text-transform:uppercase; letter-spacing:0.06em; font-size:12px; }
+.btn-ghost:hover{ background:rgba(26,23,20,0.06); }
 
 /* Keyboard focus rings — visible for keyboard users, silent for mouse users. */
-:focus-visible{ outline:2px solid var(--primary); outline-offset:2px; border-radius:6px; }
+:focus-visible{ outline:2px solid var(--primary); outline-offset:2px; border-radius:2px; }
 select:focus-visible, input:focus-visible{ outline-offset:0; }
 
 /* Staggered card entrance — one orchestrated load sequence, capped via inline delay. */

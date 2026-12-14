@@ -4,7 +4,7 @@ import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGri
 import { parsePct, parseQ4, fmtDate } from '../lib/parse'
 import type { Model } from '../lib/types'
 
-const COLORS = ['#10B981', '#8B5CF6', '#06B6D4', '#F59E0B', '#EF4444', '#3B82F6']
+const COLORS = ['#0F5499', '#379A8B', '#5B7A99', '#C89608', '#B3325D', '#8A8073']
 
 type RadarPoint = { bench: string; [model: string]: string | number }
 
@@ -40,7 +40,7 @@ export default function Compare({ compareModels, onBack, onClear }: CompareProps
   if (compareModels.length < 2) {
     return (
       <div className="card p-10 text-center">
-        <Scale className="mx-auto text-white/30" aria-hidden="true" />
+        <Scale className="mx-auto text-ink/30" aria-hidden="true" />
         <p className="mt-3 font-semibold">Select 2-6 models in Explorer to compare</p>
         <button onClick={onBack} className="mt-3 btn btn-primary" type="button">Go to Explorer</button>
       </div>
@@ -60,9 +60,9 @@ export default function Compare({ compareModels, onBack, onClear }: CompareProps
         <div className="h-[320px]">
           <ResponsiveContainer width="100%" height="100%">
             <RadarChart data={radarData(compareModels)} outerRadius="75%">
-              <PolarGrid stroke="rgba(255,255,255,0.1)" />
-              <PolarAngleAxis dataKey="bench" tick={{ fontSize: 10, fill: '#94A3B8' }} />
-              <PolarRadiusAxis domain={[0, 100]} tick={{ fontSize: 9, fill: '#64748B' }} />
+              <PolarGrid stroke="rgba(26,23,20,0.15)" />
+              <PolarAngleAxis dataKey="bench" tick={{ fontSize: 10, fill: '#6F6455' }} />
+              <PolarRadiusAxis domain={[0, 100]} tick={{ fontSize: 9, fill: '#6F6455' }} />
               {compareModels.map((m, i) => (
                 <RadarSeries
                   key={m.id}
@@ -75,11 +75,11 @@ export default function Compare({ compareModels, onBack, onClear }: CompareProps
                 />
               ))}
               <Legend wrapperStyle={{ fontSize: 11 }} />
-              <Tooltip contentStyle={{ background: '#131C2E', border: '1px solid rgba(255,255,255,0.1)' }} />
+              <Tooltip contentStyle={{ background: '#FFF9F2', border: '1px solid rgba(26,23,20,0.15)' }} />
             </RadarChart>
           </ResponsiveContainer>
         </div>
-        <p className="text-[11px] text-white/70 mt-1">Unscored benchmarks plot at 0 — a missing axis is "no data", not a zero score.</p>
+        <p className="text-[11px] text-ink/70 mt-1">Unscored benchmarks plot at 0 — a missing axis is "no data", not a zero score.</p>
       </div>
       <div className="grid md:grid-cols-2 gap-4">
         <div className="card p-4">
@@ -88,10 +88,10 @@ export default function Compare({ compareModels, onBack, onClear }: CompareProps
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={compareModels.map((m) => ({ name: m.model.split(' ')[0], v: parsePct(m.swe_bench_verified) || 0 }))}>
                 <CartesianGrid stroke="rgba(255,255,255,0.06)" />
-                <XAxis dataKey="name" tick={{ fontSize: 10, fill: '#94A3B8' }} interval={0} angle={-20} textAnchor="end" height={60} />
-                <YAxis domain={[0, 100]} tick={{ fill: '#94A3B8' }} />
-                <Tooltip contentStyle={{ background: '#131C2E', border: '1px solid rgba(255,255,255,0.1)' }} />
-                <Bar dataKey="v" fill="#10B981" radius={[8, 8, 0, 0]} />
+                <XAxis dataKey="name" tick={{ fontSize: 10, fill: '#6F6455' }} interval={0} angle={-20} textAnchor="end" height={60} />
+                <YAxis domain={[0, 100]} tick={{ fill: '#6F6455' }} />
+                <Tooltip contentStyle={{ background: '#FFF9F2', border: '1px solid rgba(26,23,20,0.15)' }} />
+                <Bar dataKey="v" fill="#0F5499" radius={[2, 2, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
           </div>
@@ -102,9 +102,9 @@ export default function Compare({ compareModels, onBack, onClear }: CompareProps
             <ResponsiveContainer width="100%" height="100%">
               <ScatterChart>
                 <CartesianGrid stroke="rgba(255,255,255,0.06)" />
-                <XAxis type="number" dataKey="q4" name="Q4 GB" tick={{ fill: '#94A3B8' }} domain={[0, 'auto']} />
-                <YAxis type="number" dataKey="price" name="$ in/M" tick={{ fill: '#94A3B8' }} />
-                <Tooltip contentStyle={{ background: '#131C2E', border: '1px solid rgba(255,255,255,0.1)' }} cursor={{ strokeDasharray: '3 3' }} />
+                <XAxis type="number" dataKey="q4" name="Q4 GB" tick={{ fill: '#6F6455' }} domain={[0, 'auto']} />
+                <YAxis type="number" dataKey="price" name="$ in/M" tick={{ fill: '#6F6455' }} />
+                <Tooltip contentStyle={{ background: '#FFF9F2', border: '1px solid rgba(26,23,20,0.15)' }} cursor={{ strokeDasharray: '3 3' }} />
                 <Scatter data={compareModels
                   .map((m) => ({ q4: parseQ4(m.full_q4_vram_gb), price: m.price_in_usd_per_mtok, name: m.model }))
                   .filter((p) => p.q4 != null && p.price != null)
@@ -118,10 +118,10 @@ export default function Compare({ compareModels, onBack, onClear }: CompareProps
       </div>
       <div className="card overflow-x-auto">
         <table className="w-full text-sm">
-          <thead className="text-xs tracking-widest uppercase text-white/70 border-b border-white/5">
+          <thead className="text-xs tracking-widest uppercase text-ink/70 border-b border-ink/5">
             <tr><th className="text-left p-3">Field</th>{compareModels.map((m) => <th key={m.id} className="text-left p-3">{m.model}</th>)}</tr>
           </thead>
-          <tbody className="divide-y divide-white/5">
+          <tbody className="divide-y divide-ink/5">
             {([
               ['Provider', (m: Model) => m.provider],
               ['Released', (m: Model) => (m.released ? fmtDate(m.released) : '—')],
@@ -138,7 +138,7 @@ export default function Compare({ compareModels, onBack, onClear }: CompareProps
               ['Price in/out $/M', (m: Model) => m.price_in_usd_per_mtok != null ? `$${m.price_in_usd_per_mtok}/$${m.price_out_usd_per_mtok}` : '—'],
               ['Price INR', (m: Model) => m.price_in_inr_per_mtok != null ? `₹${m.price_in_inr_per_mtok}/₹${m.price_out_inr_per_mtok}` : '—'],
             ] as FieldRow[]).map(([label, fn]) => (
-              <tr key={label} className="hover:bg-white/[0.03]"><td className="p-3 font-semibold text-white/70">{label}</td>{compareModels.map((m) => <td key={m.id} className="p-3">{fn(m)}</td>)}</tr>
+              <tr key={label} className="hover:bg-ink/[0.03]"><td className="p-3 font-semibold text-ink/70">{label}</td>{compareModels.map((m) => <td key={m.id} className="p-3">{fn(m)}</td>)}</tr>
             ))}
           </tbody>
         </table>

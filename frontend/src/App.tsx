@@ -23,8 +23,8 @@ const GapAnalysis = lazy(() => import('./components/GapAnalysis'))
 function TabFallback() {
   return (
     <div className="card p-8 text-center" role="status" aria-live="polite">
-      <span className="inline-flex items-center gap-2 text-sm text-white/60">
-        <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" aria-hidden="true" />
+      <span className="inline-flex items-center gap-2 text-sm text-ink/70">
+        <span className="w-2 h-2 rounded-full bg-signal-400 animate-pulse" aria-hidden="true" />
         Loading panel…
       </span>
     </div>
@@ -122,7 +122,7 @@ export default function App() {
         catalogError ? (
           <div className="max-w-[1400px] mx-auto px-4 md:px-6 py-10" role="alert">
             <p className="font-bold">Catalog failed to load</p>
-            <p className="text-sm text-white/70 mt-1">{catalogError} — check your connection and reload.</p>
+            <p className="text-sm text-ink/70 mt-1">{catalogError} — check your connection and reload.</p>
           </div>
         ) : (
           <div className="max-w-[1400px] mx-auto px-4 md:px-6 py-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3" data-testid="catalog-loading" aria-label="Loading catalog">
@@ -154,9 +154,9 @@ export default function App() {
           const Icon = card.icon
           return (
             <div key={card.k} className="card p-3" title={(card as { t?: string }).t ?? undefined}>
-              <div className="flex items-center gap-2 text-[11px] tracking-widest font-bold text-white/70 uppercase"><Icon size={12} aria-hidden="true" />{card.k}</div>
+              <div className="flex items-center gap-2 text-[11px] tracking-widest font-bold text-ink/70 uppercase"><Icon size={12} aria-hidden="true" />{card.k}</div>
               <div className="text-xl font-extrabold mt-1">{card.v}</div>
-              <div className="text-xs text-white/70">{card.s}</div>
+              <div className="text-xs text-ink/70">{card.s}</div>
             </div>
           )
         })}
@@ -164,27 +164,27 @@ export default function App() {
 
       {/* Recent releases pointer — driven by the `released` field in data.json */}
       <section aria-label="Newest in the catalog" className="max-w-[1400px] mx-auto px-4 md:px-6 pb-4">
-        <div className="card p-4 bg-violet-500/5 border-violet-500/20">
+        <div className="card p-4 bg-brass-500/5 border-brass-500/20">
           <div className="flex items-center gap-2 flex-wrap">
-            <Zap size={16} className="text-violet-400" aria-hidden="true" />
+            <Zap size={16} className="text-brass-600" aria-hidden="true" />
             <span className="font-bold">Newest in the catalog</span>
             {latestModels.map((m) => (
               <button
                 key={m.id}
                 type="button"
                 onClick={() => setDetail(m)}
-                className="inline-flex items-center gap-1.5 bg-violet-500/10 border border-violet-500/25 rounded-full px-2.5 py-1 text-xs text-violet-200 hover:bg-violet-500/20"
+                className="inline-flex items-center gap-1.5 bg-brass-500/10 border border-brass-500/25 rounded-[3px] px-2.5 py-1 text-xs text-brass-700 hover:bg-brass-500/20"
                 title="Open details"
               >
                 <span className="font-semibold">{m.model}</span>
-                <span className="text-violet-300/70">{m.released_est ? '≈' : ''}{fmtDate(m.released)}</span>
+                <span className="text-brass-700/70">{m.released_est ? '≈' : ''}{fmtDate(m.released)}</span>
               </button>
             ))}
             <button type="button" onClick={() => setTab('tracker')} className="ml-auto btn btn-ghost text-xs py-1">
               Full tracker
             </button>
           </div>
-          <p className="text-xs text-white/70 mt-1">Explorer defaults to <b>Sort: Latest release ↓</b> so the freshest models are on top; switch to <b>Rank ↑</b> for the performance-ordered frontier list. Dates prefixed <b>≈</b> are approximations (inferred from family/provider release windows).</p>
+          <p className="text-xs text-ink/70 mt-1">Explorer defaults to <b>Sort: Latest release ↓</b> so the freshest models are on top; switch to <b>Rank ↑</b> for the performance-ordered frontier list. Dates prefixed <b>≈</b> are approximations (inferred from family/provider release windows).</p>
         </div>
       </section>
 
@@ -228,18 +228,18 @@ export default function App() {
         </Suspense>
       )}
 
-      <footer className="max-w-[1400px] mx-auto px-4 md:px-6 py-6 text-xs text-white/70 border-t border-white/5 mt-6">
+      <footer className="max-w-[1400px] mx-auto px-4 md:px-6 py-6 text-xs text-ink/70 border-t border-ink/5 mt-6">
         <details className="mb-3 group">
-          <summary className="cursor-pointer text-white/60 font-semibold hover:text-white/80 select-none">About & methodology</summary>
-          <div className="mt-2 space-y-2 text-white/70 leading-relaxed">
-            <p><b className="text-white/70">Data:</b> single source of truth <span className="text-white/70">coding_benchmarks.csv (ranks 1-{stats.total})</span>, regenerated into <span className="text-white/70">src/data.json</span> via <span className="font-mono">npm run data</span> (curated release dates and free-tier flags are preserved across regeneration; last refreshed {catalogMeta.data_regen_at ?? DATA_AS_OF}). {recheckLine()} against HuggingFace / Cognition / Sakana / DeepSeek / Anthropic / Google / llm-releases / AA v4.3. Not vendor quotes — planning estimates. Release dates: <b className="text-white/70">exact</b> where documented; dates prefixed <b className="text-white/70">≈</b> are approximations inferred from family/provider release windows ({stats.total ? Math.round((stats.dated / stats.total) * 100) : '—'}% of rows carry a release date, and growing).</p>
-            <p><b className="text-white/70">Scores:</b> vendor-reported by default; cells annotated <span className="font-mono">(vendor)</span> carry the vendor's own harness numbers, so treat a "+vendor" tag as self-reported unless marked AA / Scale / BenchLM. SWE-bench Verified is contaminated per OpenAI Feb 2026 — prefer SWE-bench Pro (Scale standardized) for apples-to-apples.</p>
-            <p><b className="text-white/70">License heuristics:</b> free-text license cells are classified by string heuristics (lib/license.js); "commercially gated open weights" (e.g. Modified MIT with revenue clauses) still counts as open-weight — weights are public even when commercial use is restricted.</p>
-            <p><b className="text-white/70">Cost model:</b> 99% input / 1% output agentic loop with prompt-cache hit discount; ₹{INR_PER_USD}/USD (standardized {fmtDateFull(FX_RATE_AS_OF) ?? FX_RATE_AS_OF}). Hardware fit assumes +10-15GB runtime overhead on top of Q4 weights (lib/hardware.js: ≤85% comfortable, ≤115% offload — weights exceed VRAM, partial offload required).</p>
-            <p><b className="text-white/70">Contribute:</b> corrections and new rows welcome via <a className="underline hover:text-white/70" href="https://github.com/sachindeepcleaning-coder/ai-tracker/issues" target="_blank" rel="noopener noreferrer">GitHub issues</a> — edit the CSV, run <span className="font-mono">npm run data</span>, and the integrity tests gate the deploy.</p>
+          <summary className="cursor-pointer text-ink/70 font-semibold hover:text-ink/80 select-none">About & methodology</summary>
+          <div className="mt-2 space-y-2 text-ink/70 leading-relaxed">
+            <p><b className="text-ink/70">Data:</b> single source of truth <span className="text-ink/70">coding_benchmarks.csv (ranks 1-{stats.total})</span>, regenerated into <span className="text-ink/70">src/data.json</span> via <span className="font-mono">npm run data</span> (curated release dates and free-tier flags are preserved across regeneration; last refreshed {catalogMeta.data_regen_at ?? DATA_AS_OF}). {recheckLine()} against HuggingFace / Cognition / Sakana / DeepSeek / Anthropic / Google / llm-releases / AA v4.3. Not vendor quotes — planning estimates. Release dates: <b className="text-ink/70">exact</b> where documented; dates prefixed <b className="text-ink/70">≈</b> are approximations inferred from family/provider release windows ({stats.total ? Math.round((stats.dated / stats.total) * 100) : '—'}% of rows carry a release date, and growing).</p>
+            <p><b className="text-ink/70">Scores:</b> vendor-reported by default; cells annotated <span className="font-mono">(vendor)</span> carry the vendor's own harness numbers, so treat a "+vendor" tag as self-reported unless marked AA / Scale / BenchLM. SWE-bench Verified is contaminated per OpenAI Feb 2026 — prefer SWE-bench Pro (Scale standardized) for apples-to-apples.</p>
+            <p><b className="text-ink/70">License heuristics:</b> free-text license cells are classified by string heuristics (lib/license.js); "commercially gated open weights" (e.g. Modified MIT with revenue clauses) still counts as open-weight — weights are public even when commercial use is restricted.</p>
+            <p><b className="text-ink/70">Cost model:</b> 99% input / 1% output agentic loop with prompt-cache hit discount; ₹{INR_PER_USD}/USD (standardized {fmtDateFull(FX_RATE_AS_OF) ?? FX_RATE_AS_OF}). Hardware fit assumes +10-15GB runtime overhead on top of Q4 weights (lib/hardware.js: ≤85% comfortable, ≤115% offload — weights exceed VRAM, partial offload required).</p>
+            <p><b className="text-ink/70">Contribute:</b> corrections and new rows welcome via <a className="underline hover:text-ink/70" href="https://github.com/sachindeepcleaning-coder/ai-tracker/issues" target="_blank" rel="noopener noreferrer">GitHub issues</a> — edit the CSV, run <span className="font-mono">npm run data</span>, and the integrity tests gate the deploy.</p>
           </div>
         </details>
-        Built from <span className="text-white/70">coding_benchmarks.csv (ranks 1-{stats.total}, single source of truth)</span> + regenerated <span className="text-white/70">ai_coding_api_vs_local_summary.json + frontend/src/data.json</span>. <span className="text-white/70">{recheckLine()} ({catalogMeta.model_count ?? stats.total} models; median verified age {medianAge ?? '—'}d, oldest {oldestAge ?? '—'}d) · site built {catalogMeta.data_regen_at ?? DATA_AS_OF}</span>. ₹{INR_PER_USD}/USD. Not vendor quotes — planning estimates. Source: GitHub repo `sachindeepcleaning-coder/ai-tracker`. <span className="text-amber-300/70">Planning estimates only. Benchmarks are mostly vendor-reported. Not official rankings or financial advice.</span>
+        Built from <span className="text-ink/70">coding_benchmarks.csv (ranks 1-{stats.total}, single source of truth)</span> + regenerated <span className="text-ink/70">ai_coding_api_vs_local_summary.json + frontend/src/data.json</span>. <span className="text-ink/70">{recheckLine()} ({catalogMeta.model_count ?? stats.total} models; median verified age {medianAge ?? '—'}d, oldest {oldestAge ?? '—'}d) · site built {catalogMeta.data_regen_at ?? DATA_AS_OF}</span>. ₹{INR_PER_USD}/USD. Not vendor quotes — planning estimates. Source: GitHub repo `sachindeepcleaning-coder/ai-tracker`. <span className="text-brass-700/70">Planning estimates only. Benchmarks are mostly vendor-reported. Not official rankings or financial advice.</span>
       </footer>
     </div>
   )

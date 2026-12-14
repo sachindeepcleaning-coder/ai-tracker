@@ -56,22 +56,22 @@ export function licenseBadge(lic: unknown): { label: string; cls: string } {
   const l = String(lic || '').toLowerCase()
   if (!isOpenWeight(lic)) {
     if (l.includes('api-only') || (l.includes('proprietary') && (l.includes('available') || l.includes('preview') || l.includes('ga')))) {
-      return { label: 'API-only', cls: 'bg-amber-500/15 text-amber-400 border-amber-500/30' }
+      return { label: 'API-only', cls: 'bg-brass-500/15 text-brass-700 border-brass-500/30' }
     }
     if (l.includes('closed') || l.includes('proprietary') || l.includes('gated') || l.includes('api (closed)')) {
-      return { label: 'Closed', cls: 'bg-zinc-500/15 text-zinc-400 border-white/10' }
+      return { label: 'Closed', cls: 'bg-zinc-500/15 text-zinc-400 border-ink/10' }
     }
-    return { label: String(lic), cls: 'bg-white/5 text-zinc-300 border-white/10' }
+    return { label: String(lic), cls: 'bg-ink/5 text-zinc-300 border-ink/10' }
   }
-  if (l.includes('apache')) return { label: 'Apache 2.0', cls: 'bg-emerald-500/15 text-emerald-400 border-emerald-500/30' }
-  if (/\bmit\b/.test(l)) return { label: 'MIT', cls: 'bg-blue-500/15 text-blue-400 border-blue-500/30' }
-  if (l.includes('qwen community')) return { label: 'Qwen Comm 1.0', cls: 'bg-violet-500/15 text-violet-400 border-violet-500/30' }
-  if (l.includes('qwen license')) return { label: 'Qwen (open)', cls: 'bg-violet-500/15 text-violet-400 border-violet-500/30' }
-  if (l.includes('kimi k3 license')) return { label: 'Kimi (open)', cls: 'bg-violet-500/15 text-violet-400 border-violet-500/30' }
-  if (l.includes('llama') && l.includes('community')) return { label: 'Llama Comm', cls: 'bg-blue-500/15 text-blue-400 border-blue-500/30' }
-  if (l.includes('researchrail')) return { label: 'Research RAIL', cls: 'bg-violet-500/15 text-violet-400 border-violet-500/30' }
-  if (l.includes('openrail')) return { label: 'OpenRAIL', cls: 'bg-violet-500/15 text-violet-400 border-violet-500/30' }
-  if (l.includes('custom (open weights')) return { label: 'Open (custom)', cls: 'bg-violet-500/15 text-violet-400 border-violet-500/30' }
-  if (l.includes('openmdw')) return { label: 'OpenMDW-1.1', cls: 'bg-violet-500/15 text-violet-400 border-violet-500/30' }
-  return { label: 'Open', cls: 'bg-violet-500/15 text-violet-400 border-violet-500/30' }
+  if (l.includes('apache')) return { label: 'Apache 2.0', cls: 'bg-sage-500/15 text-sage-700 border-sage-500/30' }
+  if (/\bmit\b/.test(l)) return { label: 'MIT', cls: 'bg-sage-500/15 text-sage-700 border-sage-500/30' }
+  if (l.includes('qwen community')) return { label: 'Qwen Comm 1.0', cls: 'bg-sage-500/15 text-sage-700 border-sage-500/30' }
+  if (l.includes('qwen license')) return { label: 'Qwen (open)', cls: 'bg-sage-500/15 text-sage-700 border-sage-500/30' }
+  if (l.includes('kimi k3 license')) return { label: 'Kimi (open)', cls: 'bg-sage-500/15 text-sage-700 border-sage-500/30' }
+  if (l.includes('llama') && l.includes('community')) return { label: 'Llama Comm', cls: 'bg-sage-500/15 text-sage-700 border-sage-500/30' }
+  if (l.includes('researchrail')) return { label: 'Research RAIL', cls: 'bg-sage-500/15 text-sage-700 border-sage-500/30' }
+  if (l.includes('openrail')) return { label: 'OpenRAIL', cls: 'bg-sage-500/15 text-sage-700 border-sage-500/30' }
+  if (l.includes('custom (open weights')) return { label: 'Open (custom)', cls: 'bg-sage-500/15 text-sage-700 border-sage-500/30' }
+  if (l.includes('openmdw')) return { label: 'OpenMDW-1.1', cls: 'bg-sage-500/15 text-sage-700 border-sage-500/30' }
+  return { label: 'Open', cls: 'bg-sage-500/15 text-sage-700 border-sage-500/30' }
 }
