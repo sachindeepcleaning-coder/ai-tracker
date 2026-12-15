@@ -149,6 +149,13 @@ jobs:
         with:
           path: frontend/dist
 
+      # actions/deploy-pages occasionally fails with "No artifacts named
+      # github-pages were found" when it starts within ~1s of the upload
+      # (artifact index not yet visible). A short settle wait eliminates
+      # that race; observed failures all hit the zero-delay path.
+      - name: Wait for artifact index
+        run: sleep 20
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
