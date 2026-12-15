@@ -1,11 +1,11 @@
 <!-- STATS:START -->
-# AI Knowledge Base — India Local & Private AI (Verified Dec 14, 2026)
+# AI Knowledge Base — India Local & Private AI (Verified Dec 15, 2026)
 
-**Scope:** Open-weight coding models for local/private deployment in India — models, benchmarks, pricing, hardware, and cost to serve. **405 models** (CSV ranks 1-405, single source of truth), **243 open-weight**, **292 with release dates — data as of **Dec 14, 2026**. All file prices use **₹95.12/USD** (standardized Aug 14, 2026). All benchmark scores are **vendor-reported** unless marked `AA` / `Scale` / `BenchLM` independent. **Last Update: Dec 14, 2026.**
+**Scope:** Open-weight coding models for local/private deployment in India — models, benchmarks, pricing, hardware, and cost to serve. **406 models** (CSV ranks 1-406, single source of truth), **243 open-weight**, **293 with release dates — data as of **Dec 15, 2026**. All file prices use **₹95.12/USD** (standardized Aug 14, 2026). All benchmark scores are **vendor-reported** unless marked `AA` / `Scale` / `BenchLM` independent. **Last Update: Dec 15, 2026.**
 <!-- STATS:END -->
 
 <!-- INTRO:START -->
-**ai-tracker** — open-weight coding-model catalog for local/private deployment in India: benchmarks, Q4 VRAM, ₹ pricing, and hardware fit. **405 models** (CSV ranks 1-405). Data as of Dec 14, 2026 · 8 of 405 rows re-checked against primary sources that day.
+**ai-tracker** — open-weight coding-model catalog for local/private deployment in India: benchmarks, Q4 VRAM, ₹ pricing, and hardware fit. **406 models** (CSV ranks 1-406). Data as of Dec 15, 2026 · 1 of 406 rows re-checked against primary sources that day.
 <!-- INTRO:END -->
 
 - Live site: https://sachindeepcleaning-coder.github.io/ai-tracker/

@@ -1,5 +1,10 @@
 # Changelog — coding_benchmarks.csv
 
+## Dec 15, 2026 — Maximo Atlas 1.6 (406) added
+- Added **Maximo Atlas 1.6** (406) — Maximo AI, GA Dec 15 2026 after a Dec 9 preview (maximoai.co/news/introducing-maximo-atlas-1-6; API maximo-atlas-1.6): closed-weights agent/coding model, first Atlas with native video input; also text, images, audio and PDFs; 1M ctx, 256K max output from GA (128K in preview), five reasoning levels. $0.20/$1.20 per 1M ($0.02 cached) from GA; preview half price ended Dec 14. Vendor: Terminal-Bench 4.1 54.3, DeepSWE v1.1 77.5, FrontierCode 2.0.1 30.0, Agents Last Exam 66
+- Sweep Dec 11-15: also saw ScaleDown Toolcall-Fast (constrained-decoding adapter, not a standalone model) and Sage-Decision-1.5 family (decision models) — both skipped. No M4/GLM-5.4 weights or Beam 2 post-trained release yet
+- Catalog now 406 rows, 243 open-weight, 293 with release dates; data as of Dec 15, 2026 (test anchor stays Dec 12 — Atlas preview date is Dec 9)
+
 ## Dec 14, 2026 (follow-up 3) — DeepSeek V4.1 Flash 1214 (405) added
 - Added **DeepSeek V4.1 Flash 1214** (405) — DeepSeek, MIT open weights Dec 12 2026 (HF deepseek-ai/DeepSeek-V4.1-Flash-1214; live Dec 14 under deepseek-flash at unchanged pricing): refreshed checkpoint of V4.1 Flash (row 256; 1017 snapshot row 315) jointly trained on NVIDIA + Ascend 950DT hardware, targeting long-horizon agents, parallel tool calls and computer use; same 552B backbone basis, 1M ctx. $0.15/$0.60 per 1M off-peak (unchanged). Vendor (HF card, vs 1017): Terminal-Bench 4.1 61.1 (39.2), TB-Science 46.5 (11.3), OSWorld V2.1 83.3 (74.9), SWE-sweep 13.1 (4.9)
 - Catalog now 405 rows, 243 open-weight, 292 with release dates; data as of Dec 14, 2026 (test anchor advanced to Dec 12)
