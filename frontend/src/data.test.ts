@@ -218,7 +218,7 @@ describe('data.json integrity (regen gate)', () => {
   })
 
   it('price_band is a valid UI grouping derived from input price', () => {
-    // free (free-tier flag) / budget (<=0.5) / standard (<=2) / premium (>2)
+    // free (free-tier flag OR $0 input price) / budget (<=0.5) / standard (<=2) / premium (>2)
     // / unknown (no price, not free). Thresholds documented in regen-data.mjs.
     for (const m of models) {
       expect(['free', 'budget', 'standard', 'premium', 'unknown'], `${m.rank} ${m.model}`).toContain(m.price_band)
@@ -228,6 +228,27 @@ describe('data.json integrity (regen gate)', () => {
 
   it('fx.generated.ts matches scripts/fx.json (single FX config)', () => {
     expect(INR_PER_USD, 'parse INR_PER_USD must come from fx.json').toBe(FX_RATE)
+  })
+
+  it('freshness distribution fields match the rows (missing dates count as stale)', () => {
+    const asOf = new Date(data.data_as_of + 'T00:00:00Z').getTime()
+    const within = models.filter((m) => {
+      if (!m.last_verified || !/^\d{4}-\d{2}-\d{2}$/.test(m.last_verified)) return false
+      const age = (asOf - new Date(m.last_verified + 'T00:00:00Z').getTime()) / 86400000
+      return age >= 0 && age <= 30
+    }).length
+    const d = data as { verified_within_30d_count?: number; verified_within_30d_pct?: number; median_last_verified?: string }
+    expect(d.verified_within_30d_count).toBe(within)
+    expect(d.verified_within_30d_pct).toBe(Math.round((within / models.length) * 100))
+    const dates = models.map((m) => m.last_verified).filter((x): x is string => !!x && /^\d{4}-\d{2}-\d{2}$/.test(x)).sort()
+    expect(d.median_last_verified).toBe(dates[Math.floor((dates.length - 1) / 2)])
+  })
+
+  it('source_url cells are single https URLs when present (never fabricated)', () => {
+    for (const m of models) {
+      const u = (m as { source_url?: string | null }).source_url
+      expect(u == null || /^https:\/\/[^\s]+$/.test(u), `${m.rank} ${m.model} source_url=${u}`).toBe(true)
+    }
   })
 
   it('rechecked_count equals rows with last_verified == data_as_of', () => {
