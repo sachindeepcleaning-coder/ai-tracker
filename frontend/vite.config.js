@@ -31,7 +31,7 @@ function siteMetaPlugin() {
       // Recheck line — MUST match parse.recheckLine() exactly (same date
       // format, same words); scripts/__tests__/recheck-agreement.test.ts fails
       // the build if dist meta and the UI helper ever disagree.
-      const recheckLine = `Data as of ${full} · ${meta.rechecked_count ?? 0} of ${count} rows re-checked against primary sources that day`
+      const recheckLine = `Data as of ${full} · ${meta.rechecked_count ?? 0} of ${count} rows re-checked against primary sources that day` + (meta.verified_within_30d_pct == null ? '' : ` · ${meta.verified_within_30d_pct}% of rows verified within 30 days of that date`)
       const out = html
         .replaceAll('%MODEL_COUNT%', String(count))
         .replaceAll('%DATA_MONTH_YEAR%', monthYear)
