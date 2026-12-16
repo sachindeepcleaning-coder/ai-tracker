@@ -4,6 +4,13 @@
  * A single append-only feed of releases, updates, deprecations, and
  * retractions. Each item links back to its catalog rank where applicable.
  * Source: CHANGELOG.md + docs/ai_model_tracker_aug29_2026.md §7 audit log.
+ *
+ * MAINTENANCE / DRIFT RISK: this is hand-maintained content (1,400+ lines),
+ * NOT generated from coding_benchmarks.csv, so it can drift from the catalog
+ * (ranks, names, dates). When a model is added/renamed/re-ranked in the CSV,
+ * check entries here that reference it. A future refactor could generate
+ * this feed from CHANGELOG.md; until then treat the CSV as truth and this
+ * file as a dated editorial feed.
  */
 
 export type ChangeType =
