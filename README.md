@@ -1,11 +1,11 @@
 <!-- STATS:START -->
 # AI Knowledge Base — India Local & Private AI (Verified Dec 15, 2026)
 
-**Scope:** Open-weight coding models for local/private deployment in India — models, benchmarks, pricing, hardware, and cost to serve. **406 models** (CSV ranks 1-406, single source of truth), **243 open-weight**, **293 with release dates — data as of **Dec 15, 2026**. All file prices use **₹95.12/USD** (standardized Aug 14, 2026). All benchmark scores are **vendor-reported** unless marked `AA` / `Scale` / `BenchLM` independent. **Last Update: Dec 15, 2026.**
+**Scope:** Coding models for local/private deployment in India — open-weight models plus closed/API-only models tracked for comparison — models, benchmarks, pricing, hardware, and cost to serve. **406 models** (CSV ranks 1-406, single source of truth), **243 open-weight** and **163 closed/API-only**, **293 with release dates — data as of **Dec 15, 2026**. Freshness: **55% of rows verified within 30 days** of that date (median Last Verified **Nov 16, 2026**) — the as-of date alone is just the newest row. All file prices use **₹95.12/USD** (standardized Aug 14, 2026). All benchmark scores are **vendor-reported** unless marked `AA` / `Scale` / `BenchLM` independent. **Last Update: Dec 15, 2026.**
 <!-- STATS:END -->
 
 <!-- INTRO:START -->
-**ai-tracker** — open-weight coding-model catalog for local/private deployment in India: benchmarks, Q4 VRAM, ₹ pricing, and hardware fit. **406 models** (CSV ranks 1-406). Data as of Dec 15, 2026 · 1 of 406 rows re-checked against primary sources that day.
+**ai-tracker** — coding-model catalog for local/private deployment in India (243 open-weight, 163 closed/API-only for comparison): benchmarks, Q4 VRAM, ₹ pricing, and hardware fit. **406 models** (CSV ranks 1-406). Data as of Dec 15, 2026 · 1 of 406 rows re-checked against primary sources that day · 55% of rows verified within 30 days of that date.
 <!-- INTRO:END -->
 
 - Live site: https://sachindeepcleaning-coder.github.io/ai-tracker/
@@ -14,7 +14,7 @@
 - History: dated update logs moved to CHANGELOG.md; research notes live in `docs/`.
 
 **Docs in this folder:**
-- `docs/local_ai_coding_models.md` — Full model tracker (60+ models) + verification + new-release log
+- `docs/local_ai_coding_models.md` — Historical model tracker (written when the catalog held 60+ models; the CSV now holds the full current catalog) + verification + new-release log
 - `docs/single_user_india_local_ai.md` — Single-user local deployment guide (RAM, tok/s, India cost)
 - `docs/vera_rubin_all_models.md` — Rack-scale deployment (Vera Rubin NVL72 vs Helios, all models at Q4/FP16, TCO)
 - `docs/100k_concurrent_ai_coding_service.md` — 100K concurrent users service sizing & pricing
@@ -23,16 +23,25 @@
 - `docs/dgx_b300_deep_research.md` / `docs/dgx_b300_supporting_infra.md` — DGX B300 single-node deep dive
 - `docs/data-notes-archive.md` — Retired `conversation_summary` scratch notes (were shipped in data.json)
 - `coding_benchmarks.csv` / `ai_coding_api_vs_local_summary.json` — Raw data
-- `archive/` — generated/large reference snapshots (`aa_models.html`, `aa_coding.html`, `meta_blog.html`): scraped leaderboard/blog pages kept for provenance, not used by the build
+- `archive/` — generated/large reference snapshots (`aa_models.html`, `aa_coding.html`, `meta_blog.html`, ~5.5 MB): scraped leaderboard/blog pages kept for provenance, not used by the build. **Flagged for removal** (third-party HTML, licensing/provenance weight, and the reason for the gitleaks ignores) — deletion needs a normal git push; it cannot be done via snapshot-style file uploads, so it is deliberately not deleted here.
 - `LICENSE` (MIT, code) + `DATA_LICENSE.md` (CC BY 4.0, data compilation) — see note below
 
 **Licenses:** code and site in this repo are MIT (`LICENSE`); the data compilation (`coding_benchmarks.csv` and derived `frontend/src/data.json`) is CC BY 4.0 (`DATA_LICENSE.md`) — credit this repo when reusing the data. Model weights, benchmarks and vendor figures keep their own licenses (see each row's `License/Type`).
+
+**Data semantics (read before quoting figures):**
+- `data_as_of` is the newest `Last Verified` date, not a whole-catalog verification date — always quote it with the freshness share/median in the stats block above.
+- `Source URL` (CSV) is the primary source for a row's figures. Legacy rows may leave it empty; never fabricate one. New high-confidence rows must carry one (regen warns on high-confidence rows without).
+- `is_free` (curated, in data.json) means a usable free tier exists — such rows may still carry a paid list price. A $0 list price without the flag is banded `free` for UI grouping but does not set `is_free`. Regen warns on both shapes.
+- Benchmark ranges (e.g. `76.4-85.0%`) rank on the **lower bound** — the conservative end of the vendor's own spread.
+- Rank 6 “DeepSeek V4 Pro Max” is an **unconfirmed name / possible duplicate** of rank 192 (see `docs/AUDIT_TODO.md`); its confidence is `low` until a merge decision is taken.
 
 **Deploy note:** the site deploys from `master` via GitHub Actions (`.github/workflows/deploy.yml`, Pages source mode). The legacy `gh-pages` branch is no longer used and is safe to delete.
 
 ---
 
-## Frontier Open Coding Benchmark Comparison (as of Aug 29)
+## Frontier Open Coding Benchmark Comparison (historical snapshot, as of Aug 29, 2026)
+
+> **Archived snapshot — not current.** This section and the pricing/hardware sections below were verified on Aug 29, 2026 and are kept for provenance. For current figures use the live site / `coding_benchmarks.csv` (see the stats block at the top for the current as-of date and freshness). Do not quote numbers below as current.
 
 > Vendor-reported harness scores — not directly comparable across harness labels. Only `Scale AI` mini-SWE-agent (identical scaffold) is apples-to-apples; see `docs/local_ai_coding_models.md:252`.
 
@@ -66,7 +75,7 @@
 
 ---
 
-## Pricing Changes That Broke Single-Number Models (verified Aug 29)
+## Pricing Changes That Broke Single-Number Models (historical snapshot, verified Aug 29, 2026)
 
 | Change | Old | New | When |
 |---|---|---|---|
@@ -85,7 +94,7 @@ DeepSeek = price increase (cheapest hour 2.3× old output; cache-hit +10×). Gem
 
 ---
 
-## Hardware — What Fits Where (Q4 weights only; +KV/cache at ctx)
+## Hardware — What Fits Where (Q4 weights only; +KV/cache at ctx; model picks are an Aug 2026 snapshot — Q4 definition below is still current)
 
 **How "Full Q4 VRAM (GB)" is computed:** weights-only size at standard 4-bit quantization (Q4_K_M-class, ≈0.5 bytes per parameter; e.g. 27B → ~14GB). Excludes KV cache, activations and runtime overhead (+10–15GB on top). Larger community builds (e.g. UD-Q4_K_XL, ≈0.63 bytes/param) run ~25% bigger and are labeled where used — a bare "Q4" figure always means the catalog definition, so the same model never shows two different Q4 sizes without a quant label. Named exception: **DeepSeek V4.1 Flash shows 280GB because that is 552B backbone × 0.5** (official card: "552B backbone parameters"); the full safetensors checkpoint is 763.2B including vision/Engram/MTP, so expect a ~763GB download even though the "fits" labels assume the 552B backbone. Convention for composite-param models: **total params stay the headline sum** (e.g. Flash-Next 125B + 51B n-gram + 4B MTP = 180B per its HF card), while **Q4 is whatever the published quant actually weighs** (Flash-Next 111GB = Unsloth GGUF, not 180 × 0.5) — the Notes cell always says which.
 
