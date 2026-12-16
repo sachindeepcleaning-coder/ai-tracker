@@ -39,8 +39,8 @@ describe('README intro block (generated, never stale)', () => {
   })
 
   it('carries exactly the recheck line the site renders', () => {
-    const dj = data as { data_as_of: string; model_count: number; rechecked_count: number }
-    setDataAnchor(dj.data_as_of, dj.rechecked_count, dj.model_count)
+    const dj = data as { data_as_of: string; model_count: number; rechecked_count: number; verified_within_30d_pct: number }
+    setDataAnchor(dj.data_as_of, dj.rechecked_count, dj.model_count, dj.verified_within_30d_pct)
     const expected = recheckLine()
     const m = readme.match(/<!-- INTRO:START -->\n([\s\S]*?)\n<!-- INTRO:END -->/)
     expect(m![1], 'README intro carries the site recheck line').toContain(expected)
