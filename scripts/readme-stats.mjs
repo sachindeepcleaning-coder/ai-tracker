@@ -82,11 +82,20 @@ const full = d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', yea
 
 let dated = null
 let rechecked = null
+let within30Pct = null
+let medianVerified = null
 try {
   const dj = JSON.parse(readFileSync(DATA_PATH, 'utf8'))
   dated = dj.all_coding_models.filter((m) => m.released).length
   rechecked = dj.rechecked_count ?? null
+  within30Pct = dj.verified_within_30d_pct ?? null
+  medianVerified = dj.median_last_verified ?? null
 } catch { /* data.json may not exist yet */ }
+const medianFull = medianVerified
+  ? new Date(medianVerified + 'T00:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' })
+  : null
+// data_as_of is only the newest row; always pair it with the distribution.
+const freshness = within30Pct == null ? '' : ` Freshness: **${within30Pct}% of rows verified within 30 days** of that date${medianFull ? ` (median Last Verified **${medianFull}**)` : ''} — the as-of date alone is just the newest row.`
 
 // FX rate from the single config (scripts/fx.json); the STATS block never
 // hardcodes it. Displayed as-given (2dp); as_of rendered like other dates.
@@ -101,7 +110,7 @@ const fxAsOf = new Date((fx.as_of ?? '') + 'T00:00:00Z')
 
 const block = `# AI Knowledge Base — India Local & Private AI (Verified ${full})
 
-**Scope:** Open-weight coding models for local/private deployment in India — models, benchmarks, pricing, hardware, and cost to serve. **${total} models** (CSV ranks 1-${total}, single source of truth), **${open} open-weight**, ${dated == null ? 'release dates in data.json' : `**${dated} with release dates`} — data as of **${full}**. All file prices use **₹${fxRate}/USD** (standardized ${fxAsOf}). All benchmark scores are **vendor-reported** unless marked \`AA\` / \`Scale\` / \`BenchLM\` independent. **Last Update: ${full}.**`
+**Scope:** Coding models for local/private deployment in India — open-weight models plus closed/API-only models tracked for comparison — models, benchmarks, pricing, hardware, and cost to serve. **${total} models** (CSV ranks 1-${total}, single source of truth), **${open} open-weight** and **${total - open} closed/API-only**, ${dated == null ? 'release dates in data.json' : `**${dated} with release dates`} — data as of **${full}**.${freshness} All file prices use **₹${fxRate}/USD** (standardized ${fxAsOf}). All benchmark scores are **vendor-reported** unless marked \`AA\` / \`Scale\` / \`BenchLM\` independent. **Last Update: ${full}.**`
 
 const readme = readFileSync(README_PATH, 'utf8')
 const start = '<!-- STATS:START -->'
@@ -123,8 +132,8 @@ console.log(`readme-stats: ${total} models, ${open} open, dated ${dated}, as of 
 {
   const recheckLine = rechecked == null
     ? `Data as of ${full}`
-    : `Data as of ${full} · ${rechecked} of ${total} rows re-checked against primary sources that day`
-  const intro = `**ai-tracker** — open-weight coding-model catalog for local/private deployment in India: benchmarks, Q4 VRAM, ₹ pricing, and hardware fit. **${total} models** (CSV ranks 1-${total}). ${recheckLine}.`
+    : `Data as of ${full} · ${rechecked} of ${total} rows re-checked against primary sources that day` + (within30Pct == null ? '' : ` · ${within30Pct}% of rows verified within 30 days of that date`)
+  const intro = `**ai-tracker** — coding-model catalog for local/private deployment in India (${open} open-weight, ${total - open} closed/API-only for comparison): benchmarks, Q4 VRAM, ₹ pricing, and hardware fit. **${total} models** (CSV ranks 1-${total}). ${recheckLine}.`
   const readme2 = readFileSync(README_PATH, 'utf8')
   const iStart = '<!-- INTRO:START -->'
   const iEnd = '<!-- INTRO:END -->'

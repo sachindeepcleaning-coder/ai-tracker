@@ -19,6 +19,11 @@ describe('parsePct', () => {
     expect(parsePct('')).toBeNull()
     expect(parsePct('—')).toBeNull()
   })
+  it('ranks vendor ranges on the lower bound, never the headline top', () => {
+    expect(parsePct('76.4-85.0%')).toBe(76.4)
+    expect(parsePct('46.0-56.0%')).toBe(46.0)
+    expect(parsePct('85.0% - 76.4%')).toBe(76.4)
+  })
   it('handles decimals', () => {
     expect(parsePct('88.30%')).toBe(88.3)
     expect(parsePct('100%')).toBe(100)

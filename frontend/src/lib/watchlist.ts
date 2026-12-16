@@ -9,6 +9,11 @@
  *
  * Rumors stay labeled until a primary source or public release confirms them.
  * Source: docs/ai_model_tracker_aug29_2026.md §1 CONFIRMED UPCOMING + §6 WATCH LIST.
+ *
+ * MAINTENANCE / DRIFT RISK: hand-maintained content, NOT generated from
+ * coding_benchmarks.csv. When a watched model ships and enters the catalog,
+ * remove/retire its entry here in the same change, or the Tracker will show
+ * it as both rumored and released.
  */
 
 export type WatchStatus = 'announced' | 'preview' | 'restricted' | 'rumored'

@@ -28,6 +28,9 @@ export interface CatalogPayload {
   data_as_of?: string
   data_regen_at?: string
   rechecked_count?: number
+  verified_within_30d_count?: number
+  verified_within_30d_pct?: number
+  median_last_verified?: string | null
 }
 
 const REQUIRED_ROW_STRINGS = ['id', 'slug', 'rank', 'model', 'provider', 'license'] as const
@@ -55,7 +58,7 @@ export function assertCatalogPayload(raw: unknown): asserts raw is CatalogPayloa
 
 /** Set by useModels after the catalog loads (or test-setup in tests). Throws
     on a missing/invalid anchor — parse must never run dateless. */
-export function setDataAnchor(iso: string, rechecked = 0, total = 0) {
+export function setDataAnchor(iso: string, rechecked = 0, total = 0, within30Pct: number | null = null) {
   if (!iso || !/^\d{4}-\d{2}-\d{2}$/.test(iso)) {
     throw new Error('parse: data_as_of is missing or invalid — run `npm run data`')
   }
@@ -63,6 +66,7 @@ export function setDataAnchor(iso: string, rechecked = 0, total = 0) {
   VERIFIED_AT = fmtDateFull(iso) as string
   RECHECKED_COUNT = rechecked
   RECHECKED_TOTAL = total
+  VERIFIED_WITHIN_30D_PCT = within30Pct
   const [y, mo] = iso.split('-').map(Number)
   RELEASE_MONTH_END = new Date(Date.UTC(y, mo, 0)).toISOString().slice(0, 10)
 }
@@ -71,12 +75,17 @@ export function setDataAnchor(iso: string, rechecked = 0, total = 0) {
     honest date line. Set alongside the anchor; 0/0 before the catalog loads. */
 export let RECHECKED_COUNT = 0
 export let RECHECKED_TOTAL = 0
+/** Share of rows verified within 30 days of data_as_of (regen-data.mjs).
+    data_as_of alone is only the newest row, so the date line always carries
+    this distribution figure alongside it. Null until the catalog loads. */
+export let VERIFIED_WITHIN_30D_PCT: number | null = null
 
 /** Single definition of the date line, used by header/footer/meta alike so
     the wordings cannot disagree: catalog date + how many rows were actually
     re-checked that day. Never "fact-checked <date>" for the whole catalog. */
 export function recheckLine(): string {
-  return `Data as of ${fmtDateFull(DATA_AS_OF)} · ${RECHECKED_COUNT} of ${RECHECKED_TOTAL} rows re-checked against primary sources that day`
+  const base = `Data as of ${fmtDateFull(DATA_AS_OF)} · ${RECHECKED_COUNT} of ${RECHECKED_TOTAL} rows re-checked against primary sources that day`
+  return VERIFIED_WITHIN_30D_PCT == null ? base : `${base} · ${VERIFIED_WITHIN_30D_PCT}% of rows verified within 30 days of that date`
 }
 
 /** A "real recent" release date: valid ISO YYYY-MM-DD, not future relative to
@@ -152,6 +161,10 @@ export function timeAgo(iso: string | null | undefined) {
 export function parsePct(v: unknown) {
   if (!v || v === '-') return null
   const s = String(v)
+  // Vendor-reported ranges ("76.4-85.0%") rank on the LOWER bound: the
+  // conservative end of the vendor's own spread, never the headline top.
+  const range = s.match(/(\d+(?:\.\d+)?)\s*%?\s*[-\u2013\u2014]\s*(\d+(?:\.\d+)?)\s*%/)
+  if (range) return Math.min(parseFloat(range[1]), parseFloat(range[2]))
   const pct = s.match(/(\d+(?:\.\d+)?)\s*%/)
   if (pct) return parseFloat(pct[1])
   const all = [...s.matchAll(/(\d+(?:\.\d+)?)/g)]

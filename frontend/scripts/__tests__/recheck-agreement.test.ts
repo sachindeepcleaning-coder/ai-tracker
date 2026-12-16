@@ -20,8 +20,8 @@ type HtmlPlugin = { name: string; transformIndexHtml: (html: string) => string }
  */
 describe('recheck line agreement (index.html + plugin vs UI helper)', () => {
   it('plugin output carries exactly what recheckLine() renders', () => {
-    const dj = data as { data_as_of: string; model_count: number; rechecked_count: number }
-    setDataAnchor(dj.data_as_of, dj.rechecked_count, dj.model_count)
+    const dj = data as { data_as_of: string; model_count: number; rechecked_count: number; verified_within_30d_pct: number }
+    setDataAnchor(dj.data_as_of, dj.rechecked_count, dj.model_count, dj.verified_within_30d_pct)
     const expected = recheckLine()
     // Sanity: the line states the catalog date + rechecked/total counts.
     expect(expected).toContain('Data as of')
