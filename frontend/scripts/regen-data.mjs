@@ -133,6 +133,7 @@ const HEADER_MAP = {
   'Is Orchestrator': 'is_orchestrator',
   'Slug': 'slug',
   'HF URL': 'hf_url',
+  'Source URL': 'source_url',
 }
 
 const rows = parseCsv(stripBom(readFileSync(CSV_PATH, 'utf8')))
@@ -292,10 +293,15 @@ const out = rows.slice(1)
     row.is_free = false
   }
   // Price band (UI grouping only, derived from input $/Mtok — not a fact):
-  // free (free-tier flag) / budget (<=0.5) / standard (<=2) / premium (>2) /
-  // unknown (no price and not free). Must follow the curation merge: is_free
-  // comes from the preserved curated flag, not the CSV.
-  if (row.is_free) row.price_band = 'free'
+  // free (free-tier flag OR a $0 input price) / budget (<=0.5) / standard
+  // (<=2) / premium (>2) / unknown (no price and not free). Must follow the
+  // curation merge: is_free comes from the preserved curated flag, not the
+  // CSV. Semantics: is_free means "a usable free tier exists" — it does NOT
+  // mean the paid list price is $0, so is_free rows may legitimately carry a
+  // price; conversely a $0 list price without the flag bands as free here
+  // but does not set is_free. Both combinations are counted and warned
+  // about below so curators can confirm they are intentional.
+  if (row.is_free || row.price_in_usd_per_mtok === 0) row.price_band = 'free'
   else if (row.price_in_usd_per_mtok == null) row.price_band = 'unknown'
   else if (row.price_in_usd_per_mtok <= 0.5) row.price_band = 'budget'
   else if (row.price_in_usd_per_mtok <= 2) row.price_band = 'standard'
@@ -334,6 +340,26 @@ const out = rows.slice(1)
       process.exit(1)
     }
   }
+  // Source URL gate: optional primary-source link per row (vendor docs /
+  // pricing page / official card). Empty is allowed (legacy rows predate the
+  // column; never fabricate a URL to fill it). Populated cells must be a
+  // single https URL. High-confidence rows without one are WARNED (count
+  // only), not failed, until backfill catches up; new high-confidence rows
+  // should always carry one (see CONTRIBUTING.md).
+  for (const m of out) {
+    if (m.source_url != null && !/^https:\/\/[^\s]+$/.test(m.source_url)) {
+      console.error(`regen-data: bad source_url ${m.id} ${JSON.stringify(m.source_url)}`)
+      process.exit(1)
+    }
+  }
+  const highNoSource = out.filter((m) => m.confidence === 'high' && !m.source_url).length
+  if (highNoSource) console.warn(`regen-data: WARNING ${highNoSource} high-confidence row(s) have no Source URL (backfill from primary sources; do not guess)`)
+  // Price-semantics warnings (see price_band comment): flag, don't fail —
+  // both shapes can be legitimate free-tier/list-price combinations.
+  const freePriced = out.filter((m) => m.is_free && m.price_in_usd_per_mtok > 0)
+  const zeroNotFree = out.filter((m) => !m.is_free && m.price_in_usd_per_mtok === 0)
+  if (freePriced.length) console.warn(`regen-data: WARNING ${freePriced.length} is_free row(s) carry a paid list price (free tier + paid tier): ${freePriced.map((m) => m.slug).join(', ')}`)
+  if (zeroNotFree.length) console.warn(`regen-data: WARNING ${zeroNotFree.length} row(s) have $0 input price but is_free=false (banded free; confirm flag): ${zeroNotFree.map((m) => m.slug).join(', ')}`)
   const allowedTypes = new Set(['foundation','orchestrator','router','cascade','specialized'])
   const allowedConf = new Set(['high','medium','low'])
   const allowedBands = new Set(['free','budget','standard','premium','unknown'])
@@ -433,7 +459,21 @@ for (const m of out) {
 }
 const { data_version: _dropped, conversation_summary: _archived, ...rest } = existing // legacy keys retired (TASK 3 + audit: notes live in docs/data-notes-archive.md)
 const rechecked = out.filter((m) => m.last_verified === dataAsOf).length
-const payload = { ...rest, data_regen_at: today, model_count: out.length, data_as_of: dataAsOf, rechecked_count: rechecked, all_coding_models: out }
+// Freshness distribution relative to data_as_of (deterministic, like the
+// staleness test): data_as_of alone is just the newest row and overstates
+// catalog freshness, so publish the median verified date and the share
+// verified within 30 days of the anchor alongside it. Rows with a
+// missing/unparseable date count as NOT within 30 days (same rule as the
+// weekly freshness workflow).
+const anchorMs = dataAsOf ? new Date(dataAsOf + 'T00:00:00Z').getTime() : NaN
+const within30 = out.filter((m) => {
+  if (!m.last_verified || !/^\d{4}-\d{2}-\d{2}$/.test(m.last_verified)) return false
+  const age = (anchorMs - new Date(m.last_verified + 'T00:00:00Z').getTime()) / 86400000
+  return age >= 0 && age <= 30
+}).length
+const within30Pct = out.length ? Math.round((within30 / out.length) * 100) : 0
+const medianVerified = verifiedDates.length ? verifiedDates[Math.floor((verifiedDates.length - 1) / 2)] : null
+const payload = { ...rest, data_regen_at: today, model_count: out.length, data_as_of: dataAsOf, rechecked_count: rechecked, verified_within_30d_count: within30, verified_within_30d_pct: within30Pct, median_last_verified: medianVerified, all_coding_models: out }
 writeFileSync(OUT_PATH, JSON.stringify(payload, null, 2) + '\n')
 // sw-version.js: build-id cache name for the service worker. Busting the
 // cache name on every data rebuild guarantees a fresh deploy can never serve
