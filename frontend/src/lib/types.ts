@@ -40,6 +40,8 @@ export interface Model {
   indep: boolean
   is_orchestrator: boolean
   hf_url: string | null
+  /** Primary-source URL for the row's figures (CSV `Source URL`); null on legacy rows. */
+  source_url?: string | null
   price_band: string | null
   released: string | null
   released_est: boolean
