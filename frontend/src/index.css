@@ -35,6 +35,47 @@
   --primary-dim:rgba(15,84,153,0.10);
   --sage:#2E7D5B;
   --brass:#379A8B;
+  /* RGB triplets for Tailwind utilities (tailwind.config.js). */
+  --c-bg:255 241 229; --c-card:255 249 242; --c-surf:247 232 216;
+  --c-ink:26 23 20; --c-white:255 249 242; --c-black:26 23 20;
+  --c-signal-200:191 212 232; --c-signal-300:143 180 214; --c-signal-400:74 134 188;
+  --c-signal-500:15 84 153; --c-signal-600:12 68 126; --c-signal-700:9 54 95;
+  --c-brass-200:191 227 219; --c-brass-300:127 191 169; --c-brass-400:62 156 133;
+  --c-brass-500:55 154 139; --c-brass-600:14 124 107; --c-brass-700:11 92 80;
+  --c-sage-200:190 227 210; --c-sage-300:127 191 158; --c-sage-400:76 154 116;
+  --c-sage-500:46 125 91; --c-sage-600:34 96 72; --c-sage-700:26 74 56;
+  --c-clay-300:229 160 155; --c-clay-400:217 108 102; --c-clay-500:179 52 44; --c-clay-600:143 42 35;
+  --c-slate-300:207 205 191; --c-slate-400:168 165 154; --c-slate-500:139 137 126;
+  --c-slate-600:110 108 100; --c-slate-700:76 74 67; --c-slate-800:46 46 41; --c-slate-900:34 35 31;
+}
+/* Dark theme: same broadsheet, ink-black paper. Toggled via
+   document.documentElement.dataset.theme (Header toggle, persisted). */
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#14110E;
+  --bg-card:#1E1A16;
+  --bg-surf:#2A241E;
+  --border:rgba(245,237,225,0.16);
+  --text-primary:#F5EDE1;
+  --text-secondary:#D8CDBB;
+  --text-muted:#A99B86;
+  --primary:#6FA8DC;
+  --primary-deep:#8FBCE8;
+  --on-primary:#0B1520;
+  --primary-dim:rgba(111,168,220,0.16);
+  --sage:#7FBF9E;
+  --brass:#5FC4B0;
+  --c-bg:20 17 14; --c-card:30 26 22; --c-surf:42 36 30;
+  --c-ink:245 237 225; --c-white:245 237 225; --c-black:10 9 8;
+  --c-signal-200:38 58 82; --c-signal-300:74 110 150; --c-signal-400:111 168 220;
+  --c-signal-500:111 168 220; --c-signal-600:143 188 232; --c-signal-700:175 210 242;
+  --c-brass-200:28 58 52; --c-brass-300:62 130 114; --c-brass-400:95 196 176;
+  --c-brass-500:95 196 176; --c-brass-600:127 216 198; --c-brass-700:168 230 216;
+  --c-sage-200:30 58 44; --c-sage-300:84 150 112; --c-sage-400:127 191 158;
+  --c-sage-500:127 191 158; --c-sage-600:158 212 182; --c-sage-700:190 227 210;
+  --c-clay-300:120 52 48; --c-clay-400:224 122 114; --c-clay-500:232 138 130; --c-clay-600:240 168 160;
+  --c-slate-300:74 72 64; --c-slate-400:120 118 108; --c-slate-500:158 156 146;
+  --c-slate-600:190 188 178; --c-slate-700:214 212 202; --c-slate-800:232 230 222; --c-slate-900:245 243 238;
 }
 *{ scrollbar-width:thin; scrollbar-color: var(--border) transparent; }
 /* Explicit selection highlight — paper-white on ink blue; no washout. */
@@ -42,7 +83,7 @@
 ::-moz-selection{ background:#0F5499 !important; color:#FFFFFF !important; -webkit-text-fill-color:#FFFFFF; text-shadow:none; }
 input::selection, textarea::selection, option::selection{ background:#0F5499 !important; color:#FFFFFF !important; -webkit-text-fill-color:#FFFFFF; text-shadow:none; }
 /* Native dropdown options: keep light menu so selected option text stays readable. */
-option{ background-color:#FFF9F2; color:#1A1714; }
+option{ background-color:var(--bg-card); color:var(--text-primary); }
 option:checked, option:hover{ background-color:#0F5499; color:#FFFFFF; }
 body{ margin:0; background:var(--bg); color:var(--text-primary); font-family:'Archivo',system-ui,sans-serif; font-variant-numeric:tabular-nums; -webkit-font-smoothing:antialiased; }
 ::-webkit-scrollbar{ width:6px; height:6px; }
@@ -54,7 +95,7 @@ body{ margin:0; background:var(--bg); color:var(--text-primary); font-family:'Ar
 .btn-primary{ background:var(--primary); color:var(--on-primary); font-family:'JetBrains Mono',monospace; text-transform:uppercase; letter-spacing:0.06em; font-size:12px; }
 .btn-primary:hover{ background:var(--primary-deep); }
 .btn-ghost{ background:var(--bg-surf); border:1px solid var(--border); color:var(--text-primary); font-family:'JetBrains Mono',monospace; text-transform:uppercase; letter-spacing:0.06em; font-size:12px; }
-.btn-ghost:hover{ background:rgba(26,23,20,0.06); }
+.btn-ghost:hover{ background:rgb(var(--c-ink) / 0.06); }
 
 /* Keyboard focus rings — visible for keyboard users, silent for mouse users. */
 :focus-visible{ outline:2px solid var(--primary); outline-offset:2px; border-radius:2px; }

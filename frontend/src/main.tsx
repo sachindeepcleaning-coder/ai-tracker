@@ -13,6 +13,15 @@ if (typeof requestIdleCallback !== 'undefined') {
   setTimeout(initSentry, 0)
 }
 
+// Theme: saved choice wins, else follow the OS. Set before first render
+// so the shell paints in the right palette (Header toggle flips it live).
+try {
+  const saved = localStorage.getItem('ai-tracker-theme')
+  const dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches
+  document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+  if (dark) document.querySelector('meta[name="theme-color"]')?.setAttribute('content', '#14110E')
+} catch { /* storage/media unavailable: light default */ }
+
 const rootEl = document.getElementById('root')
 if (!rootEl) throw new Error('missing #root element')
 createRoot(rootEl).render(

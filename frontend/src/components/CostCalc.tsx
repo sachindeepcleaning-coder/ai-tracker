@@ -118,7 +118,7 @@ export default function CostCalc() {
             id="modelPick"
             value={picked}
             onChange={(e) => setPicked(e.target.value)}
-            className="w-full mt-1 px-3 py-2.5 rounded-[3px] bg-[#FFF9F2] border border-ink/10 text-sm text-[#EDEAE0] cursor-pointer focus:outline-none focus:border-signal-500/50"
+            className="w-full mt-1 px-3 py-2.5 rounded-[3px] bg-card border border-ink/10 text-sm text-ink cursor-pointer focus:outline-none focus:border-signal-500/50"
           >
             <option value="">— pick a model ({pickOptions.length} with pricing) —</option>
             {pickOptions.map((m) => (

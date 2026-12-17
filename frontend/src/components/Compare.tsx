@@ -75,7 +75,7 @@ export default function Compare({ compareModels, onBack, onClear }: CompareProps
                 />
               ))}
               <Legend wrapperStyle={{ fontSize: 11 }} />
-              <Tooltip contentStyle={{ background: '#FFF9F2', border: '1px solid rgba(26,23,20,0.15)' }} />
+              <Tooltip contentStyle={{ background: 'var(--bg-card)', border: '1px solid var(--border)', color: 'var(--text-primary)' }} />
             </RadarChart>
           </ResponsiveContainer>
         </div>
@@ -90,7 +90,7 @@ export default function Compare({ compareModels, onBack, onClear }: CompareProps
                 <CartesianGrid stroke="rgba(255,255,255,0.06)" />
                 <XAxis dataKey="name" tick={{ fontSize: 10, fill: '#6F6455' }} interval={0} angle={-20} textAnchor="end" height={60} />
                 <YAxis domain={[0, 100]} tick={{ fill: '#6F6455' }} />
-                <Tooltip contentStyle={{ background: '#FFF9F2', border: '1px solid rgba(26,23,20,0.15)' }} />
+                <Tooltip contentStyle={{ background: 'var(--bg-card)', border: '1px solid var(--border)', color: 'var(--text-primary)' }} />
                 <Bar dataKey="v" fill="#0F5499" radius={[2, 2, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>
@@ -104,7 +104,7 @@ export default function Compare({ compareModels, onBack, onClear }: CompareProps
                 <CartesianGrid stroke="rgba(255,255,255,0.06)" />
                 <XAxis type="number" dataKey="q4" name="Q4 GB" tick={{ fill: '#6F6455' }} domain={[0, 'auto']} />
                 <YAxis type="number" dataKey="price" name="$ in/M" tick={{ fill: '#6F6455' }} />
-                <Tooltip contentStyle={{ background: '#FFF9F2', border: '1px solid rgba(26,23,20,0.15)' }} cursor={{ strokeDasharray: '3 3' }} />
+                <Tooltip contentStyle={{ background: 'var(--bg-card)', border: '1px solid var(--border)', color: 'var(--text-primary)' }} cursor={{ strokeDasharray: '3 3' }} />
                 <Scatter data={compareModels
                   .map((m) => ({ q4: parseQ4(m.full_q4_vram_gb), price: m.price_in_usd_per_mtok, name: m.model }))
                   .filter((p) => p.q4 != null && p.price != null)

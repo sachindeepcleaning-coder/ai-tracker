@@ -1,5 +1,5 @@
-import React, { useEffect, useRef } from 'react'
-import { Search, Award, HardDrive, IndianRupee, Scale, Timer, ArrowLeftRight } from 'lucide-react'
+import React, { useEffect, useRef, useState } from 'react'
+import { Search, Award, HardDrive, IndianRupee, Scale, Timer, ArrowLeftRight, Moon, Sun } from 'lucide-react'
 import { VERIFIED_AT, INR_PER_USD, recheckLine } from '../lib/parse'
 
 const TABS = [
@@ -17,6 +17,15 @@ const JSON_URL = 'https://github.com/sachindeepcleaning-coder/ai-tracker/blob/ma
 
 export default function Header({ tab, onTab, stats, explorerCount }: { tab: string; onTab: (t: string) => void; stats: { total: number }; explorerCount: number }) {
   const navRef = useRef<HTMLDivElement>(null)
+  const [theme, setTheme] = useState<'light' | 'dark'>(() =>
+    typeof document !== 'undefined' && document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light')
+  const toggleTheme = () => {
+    const next = theme === 'dark' ? 'light' : 'dark'
+    setTheme(next)
+    document.documentElement.dataset.theme = next
+    try { localStorage.setItem('ai-tracker-theme', next) } catch { /* private mode */ }
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', next === 'dark' ? '#14110E' : '#FFF1E5')
+  }
   // Shell-first render: stats.total is 0 until the catalog lands — show an
   // ellipsis, never "0 models (CSV ranks 1-0…)".
   const totalLabel = stats.total > 0 ? String(stats.total) : '…'
@@ -44,6 +53,12 @@ export default function Header({ tab, onTab, stats, explorerCount }: { tab: stri
           </div>
           <span className="hidden md:inline-flex badge bg-signal-500/15 text-signal-600 border-signal-500/30" title={recheckLine()}>Data as of {VERIFIED_AT}</span>
           <span className="badge bg-brass-500/15 text-brass-700 border-brass-500/30 text-[10px]">{totalLabel} models</span>
+          <button type="button" onClick={toggleTheme} data-testid="theme-toggle" aria-pressed={theme === 'dark'}
+            aria-label={theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'}
+            title={theme === 'dark' ? 'Light theme' : 'Dark theme'} className="btn btn-ghost text-xs py-2 px-3">
+            {theme === 'dark' ? <Sun size={14} aria-hidden="true" /> : <Moon size={14} aria-hidden="true" />}
+            <span className="hidden sm:inline">{theme === 'dark' ? 'Light' : 'Dark'}</span>
+          </button>
         </div>
       </div>
       <nav ref={navRef} className="max-w-[1400px] mx-auto px-4 md:px-6 pb-3 flex items-center gap-2 overflow-x-auto" aria-label="Dashboard sections">
@@ -58,11 +73,11 @@ export default function Header({ tab, onTab, stats, explorerCount }: { tab: stri
               data-testid={`tab-${t.id}`}
               onClick={() => onTab(t.id)}
               aria-current={active ? 'page' : undefined}
-              className={`inline-flex items-center gap-2 px-3 py-2 rounded-[3px] text-sm font-semibold whitespace-nowrap border transition ${active ? 'bg-ink text-[#FFF1E5] border-ink' : 'bg-ink/5 text-ink/70 border-ink/10 hover:bg-ink/10 hover:text-ink'}`}
+              className={`inline-flex items-center gap-2 px-3 py-2 rounded-[3px] text-sm font-semibold whitespace-nowrap border transition ${active ? 'bg-ink text-bg border-ink' : 'bg-ink/5 text-ink/70 border-ink/10 hover:bg-ink/10 hover:text-ink'}`}
             >
               <Icon size={14} aria-hidden="true" />
               {t.label}
-              {count != null && <span className={`ml-1 px-1.5 py-0.5 rounded-[3px] text-xs ${active ? 'bg-[#FFF1E5]/20' : 'bg-ink/10'}`}>{count}</span>}
+              {count != null && <span className={`ml-1 px-1.5 py-0.5 rounded-[3px] text-xs ${active ? 'bg-bg/20' : 'bg-ink/10'}`}>{count}</span>}
             </button>
           )
         })}
