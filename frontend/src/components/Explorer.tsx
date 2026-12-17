@@ -40,7 +40,7 @@ function Select({ label, value, onChange, className = '', children, ...rest }: {
         aria-label={label}
         value={value}
         onChange={onChange}
-        className="appearance-none px-3 py-2.5 pr-8 rounded-[3px] bg-[#FFF9F2] border border-ink/10 text-sm text-[#EDEAE0] cursor-pointer focus:outline-none focus:border-signal-500/50 max-w-full"
+        className="appearance-none px-3 py-2.5 pr-8 rounded-[3px] bg-card border border-ink/10 text-sm text-ink cursor-pointer focus:outline-none focus:border-signal-500/50 max-w-full"
         {...rest}
       >
         {children}

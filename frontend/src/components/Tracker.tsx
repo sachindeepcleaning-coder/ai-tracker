@@ -241,7 +241,7 @@ function RumorsView() {
               value={provider}
               onChange={(e) => setProvider(e.target.value)}
               aria-label="Filter by provider"
-              className="appearance-none px-2.5 py-1 rounded-[3px] bg-[#FFF9F2] border border-ink/10 text-xs text-ink/70 cursor-pointer"
+              className="appearance-none px-2.5 py-1 rounded-[3px] bg-card border border-ink/10 text-xs text-ink/70 cursor-pointer"
             >
               <option value="all">All providers</option>
               {providers.map((p) => <option key={p} value={p}>{p}</option>)}
@@ -253,7 +253,7 @@ function RumorsView() {
               value={sort}
               onChange={(e) => setSort(e.target.value as typeof sort)}
               aria-label="Sort watchlist"
-              className="appearance-none px-2.5 py-1 rounded-[3px] bg-[#FFF9F2] border border-ink/10 text-xs text-ink/70 cursor-pointer"
+              className="appearance-none px-2.5 py-1 rounded-[3px] bg-card border border-ink/10 text-xs text-ink/70 cursor-pointer"
             >
               <option value="new">Newest signal</option>
               <option value="old">Oldest signal</option>
@@ -332,7 +332,7 @@ function HighlightsView() {
                 <CartesianGrid stroke="rgba(255,255,255,0.06)" />
                 <XAxis dataKey="n" tick={{ fontSize: 10, fill: '#6F6455' }} />
                 <YAxis domain={[55, 70]} tick={{ fill: '#6F6455' }} />
-                <Tooltip contentStyle={{ background: '#FFF9F2', border: '1px solid rgba(26,23,20,0.15)' }} />
+                <Tooltip contentStyle={{ background: 'var(--bg-card)', border: '1px solid var(--border)', color: 'var(--text-primary)' }} />
                 <Bar dataKey="tb" fill="#379A8B" radius={[2, 2, 0, 0]} />
               </BarChart>
             </ResponsiveContainer>

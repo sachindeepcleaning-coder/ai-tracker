@@ -79,7 +79,7 @@ export default function Leaderboards({ leaderboards }: { leaderboards: Record<st
               <CartesianGrid stroke="rgba(255,255,255,0.06)" />
               <XAxis type="number" dataKey="x" name={metric.xLabel} tick={{ fontSize: 10, fill: '#6F6455' }} domain={[0, 'auto']} />
               <YAxis type="number" dataKey="y" name="SWE-V %" tick={{ fontSize: 10, fill: '#6F6455' }} domain={[0, 100]} />
-              <Tooltip contentStyle={{ background: '#FFF9F2', border: '1px solid rgba(26,23,20,0.15)' }} cursor={{ strokeDasharray: '3 3' }} />
+              <Tooltip contentStyle={{ background: 'var(--bg-card)', border: '1px solid var(--border)', color: 'var(--text-primary)' }} cursor={{ strokeDasharray: '3 3' }} />
               <ScatterPoints data={scatterData} fill="#0F5499">
                 {scatterData.map((p) => <Cell key={p.name} fill={p.open ? '#0F5499' : '#379A8B'} />)}
               </ScatterPoints>
@@ -124,7 +124,7 @@ export default function Leaderboards({ leaderboards }: { leaderboards: Record<st
                   <BarChart data={data.slice(0, 12).map((m) => ({ name: m.model.split(' ').slice(0, 2).join(' '), v: parsePct(m[bench.key as keyof Model]) || 0 }))} layout="vertical">
                     <XAxis type="number" domain={[0, 100]} hide />
                     <YAxis dataKey="name" type="category" width={90} tick={{ fontSize: 10, fill: '#6F6455' }} />
-                    <Tooltip contentStyle={{ background: '#FFF9F2', border: '1px solid rgba(26,23,20,0.15)' }} />
+                    <Tooltip contentStyle={{ background: 'var(--bg-card)', border: '1px solid var(--border)', color: 'var(--text-primary)' }} />
                     <Bar dataKey="v" fill="#0F5499" radius={[0, 2, 2, 0]} barSize={10} />
                   </BarChart>
                 </ResponsiveContainer>
