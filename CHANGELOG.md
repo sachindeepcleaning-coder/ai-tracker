@@ -1,5 +1,11 @@
 # Changelog — coding_benchmarks.csv
 
+## Dec 17, 2026 — Doubao Seed 2.2 Turbo (412) added; Mistral 5 rows enriched
+- Added **Doubao Seed 2.2 Turbo** (412) — ByteDance Seed, GA Dec 15 2026 on Volcano Engine Ark (API doubao-seed-2-2-turbo-261215; closed weights): next-generation Seed deep-thinking model for general agents, office/knowledge work and multimodal understanding; 1M ctx (4x of 2.1), 256K max output, text+image+video+audio input. CNY 3/15 per 1M list (unchanged from 2.1 turbo; audio input CNY 45/M). No official benchmark table published yet; third-party Code Arena WebDev 1672
+- Enriched **Mistral 5 Flash** (407) + **Mistral 5 Nano** (408) from HF cards: Mistral Ecosystem Open-Weight 5 License (modified MIT, verified), list prices $0.21/$0.60 and $0.105/$0.30, TB4.1 44.4 / 32.8 (vendor), intelligence index 40.4 / 35.7; confirmed HF URLs
+- Rows 407-411 (Mistral 5, Fugu Max v2, Hydra 1 Flash, Gemini Titanium) landed via merged PRs; catalog verified healthy at 411 before this entry
+- Catalog now 412 rows, 246 open-weight, 299 with release dates; data as of Dec 17, 2026
+
 ## Dec 15, 2026 — Maximo Atlas 1.6 (406) added
 - Added **Maximo Atlas 1.6** (406) — Maximo AI, GA Dec 15 2026 after a Dec 9 preview (maximoai.co/news/introducing-maximo-atlas-1-6; API maximo-atlas-1.6): closed-weights agent/coding model, first Atlas with native video input; also text, images, audio and PDFs; 1M ctx, 256K max output from GA (128K in preview), five reasoning levels. $0.20/$1.20 per 1M ($0.02 cached) from GA; preview half price ended Dec 14. Vendor: Terminal-Bench 4.1 54.3, DeepSWE v1.1 77.5, FrontierCode 2.0.1 30.0, Agents Last Exam 66
 - Sweep Dec 11-15: also saw ScaleDown Toolcall-Fast (constrained-decoding adapter, not a standalone model) and Sage-Decision-1.5 family (decision models) — both skipped. No M4/GLM-5.4 weights or Beam 2 post-trained release yet
