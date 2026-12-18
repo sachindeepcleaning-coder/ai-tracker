@@ -1,5 +1,9 @@
 # Changelog — coding_benchmarks.csv
 
+## Dec 18, 2026 — InfiX-V1-preview (413) added
+- Added **InfiX-V1-preview** (413) — InfiX, MIT open weights Dec 10 2026 (HF InfiX-ai/InfiX-V1-preview; post-trained from InfiX-V1-base, row 396): 209B total / 14B active MoE, 256K native ctx extendable to 1M, thinking/non-thinking dual modes, MXFP4 experts. Vendor (HF card): SWE-bench Verified 91.40, Terminal-Bench 2.1 84.27, GPQA Diamond 90.91, HumanEval+ 84.76, LiveCodeBench 41.98. No API price published. Distinct row from the base checkpoint (396), same convention as other base/post-trained pairs
+- Catalog now 413 rows, 247 open-weight, 300 with release dates; data as of Dec 18, 2026 (test anchor stays Dec 17)
+
 ## Dec 17, 2026 — Doubao Seed 2.2 Turbo (412) added; Mistral 5 rows enriched
 - Added **Doubao Seed 2.2 Turbo** (412) — ByteDance Seed, GA Dec 15 2026 on Volcano Engine Ark (API doubao-seed-2-2-turbo-261215; closed weights): next-generation Seed deep-thinking model for general agents, office/knowledge work and multimodal understanding; 1M ctx (4x of 2.1), 256K max output, text+image+video+audio input. CNY 3/15 per 1M list (unchanged from 2.1 turbo; audio input CNY 45/M). No official benchmark table published yet; third-party Code Arena WebDev 1672
 - Enriched **Mistral 5 Flash** (407) + **Mistral 5 Nano** (408) from HF cards: Mistral Ecosystem Open-Weight 5 License (modified MIT, verified), list prices $0.21/$0.60 and $0.105/$0.30, TB4.1 44.4 / 32.8 (vendor), intelligence index 40.4 / 35.7; confirmed HF URLs
