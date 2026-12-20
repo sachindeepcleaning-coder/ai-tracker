@@ -73,8 +73,9 @@ describe('useModels wiring — regressions for #1, #2, #5, #8', () => {
       expect(hasIndependentScore(m), `pending row "${m.model}" must not count`).toBe(false)
     }
     // The count must stay far below the old inflated figure (60-71); it grows
-    // only as rows cite new independent scores (e.g. Qwen4-35B-A3B via AA).
-    expect(stats.indep).toBeLessThan(35)
+    // only as rows cite new independent scores (e.g. Qwen4-35B-A3B via AA,
+    // Gemini Helium via AA — ceiling widened 35 -> 40 on 2026-12-18).
+    expect(stats.indep).toBeLessThan(40)
     expect(stats.indep).toBeGreaterThan(0)
   })
 

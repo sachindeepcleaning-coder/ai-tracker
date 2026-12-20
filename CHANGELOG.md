@@ -1,5 +1,13 @@
 # Changelog — coding_benchmarks.csv
 
+## Dec 18, 2026 (follow-up) — Muse Glimmer 1.5 (414), Gemini Helium (415), INTELLECT-4 (416), Nemotron Labs Cascade 3 (417) added
+- Added **Muse Glimmer 1.5** (414) — Meta, Apache 2.0 open weights Dec 18 2026 (HF meta-models/Muse-Glimmer-1.5-30B): 30B dense multimodal successor to Glimmer 1.0 (row 224), text+image+video input, 1M ctx, runs locally on a single consumer GPU. $0.30/$1.20 per 1M on OpenRouter. Vendor/AA: Terminal-Bench 4.1 34.9, DeepSWE v1.1 74.1, FrontierCode 26.2, intelligence index 34
+- Added **Gemini Helium** (415) — Google, Dec 18 2026 (closed weights; adapted from Gemini 4 Hydrogen): fast cost-efficient successor, unified 1M ctx, five thinking levels. $1.50/$7.50 per 1M. Independent (AA): Terminal-Bench 4.1 61.6% xhigh; index 55, level with Claude Opus 5.5 at about a third of its cost per task
+- Added **INTELLECT-4** (416) — Prime Intellect, MIT open weights Dec 18 2026 (HF PrimeIntellect/INTELLECT-4): 284B total / 13B active MoE post-trained from DeepSeek-V4-Flash-Base, trained natively as a recursive language model for long-running agentic work in the Prime Agent harness; 1M ctx, text only. $0.10/$0.40 per 1M. Vendor (native harness): Terminal-Bench 2.1 81.0, DeepSWE 58.0, SWE-sweep 2.35, HLE-Diamond 68.3
+- Added **Nemotron Labs Cascade 3** (417) — NVIDIA, OpenMDW 1.1 open weights Dec 18 2026 (HF nvidia/Nemotron-Labs-Cascade-3-30B-A3B): 30B total / 3B active MoE post-trained from Nemotron-3-Nano-30B-A3B-Base with Cascade RL + MOPD across ~1M agentic environments; 1M ctx. Vendor: SWE Verified 75.7, SWE Pro V2 95.3, Terminal-Bench 2.1 85.3, LiveCodeBench v6 80.4, GPQA 86.0. No API price published
+- Perf: data-json-gz budget 48 -> 54KB (417 models; payload ~47KB)
+- Catalog now 417 rows, 250 open-weight, 304 with release dates; data as of Dec 18, 2026 (test anchor advanced to Dec 18)
+
 ## Dec 18, 2026 — InfiX-V1-preview (413) added
 - Added **InfiX-V1-preview** (413) — InfiX, MIT open weights Dec 10 2026 (HF InfiX-ai/InfiX-V1-preview; post-trained from InfiX-V1-base, row 396): 209B total / 14B active MoE, 256K native ctx extendable to 1M, thinking/non-thinking dual modes, MXFP4 experts. Vendor (HF card): SWE-bench Verified 91.40, Terminal-Bench 2.1 84.27, GPQA Diamond 90.91, HumanEval+ 84.76, LiveCodeBench 41.98. No API price published. Distinct row from the base checkpoint (396), same convention as other base/post-trained pairs
 - Catalog now 413 rows, 247 open-weight, 300 with release dates; data as of Dec 18, 2026 (test anchor stays Dec 17)

@@ -23,14 +23,15 @@ const DIST = join(here, '../dist')
 const BASELINE_PATH = join(here, 'perf-baseline.json')
 
 // Gzip-KB budgets (blocking). data.json ceiling raised 40 -> 48 (Oct 25 2026)
-// when the payload hit 39.96KB; the full provenance notes live in a deferred
+// when the payload hit 39.96KB, then 48 -> 54 (Dec 18 2026) when the catalog
+// reached 417 models; the full provenance notes live in a deferred
 // notes.json fetched on demand by the detail modal. Their size is reported but
 // not budgeted (limit removed Nov 18 2026).
 const BUDGETS = [
   { id: 'entry-js-gz', maxKb: 90, desc: 'entry chunk (first paint JS)' },
   { id: 'initial-js-gz', maxKb: 100, desc: 'all non-lazy JS (entry + shared)' },
   { id: 'css-gz', maxKb: 10, desc: 'stylesheet' },
-  { id: 'data-json-gz', maxKb: 48, desc: 'catalog payload over the wire' },
+  { id: 'data-json-gz', maxKb: 54, desc: 'catalog payload over the wire' },
 ]
 
 function kb(n) { return n / 1024 }
