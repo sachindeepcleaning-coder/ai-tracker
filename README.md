@@ -1,11 +1,11 @@
 <!-- STATS:START -->
-# AI Knowledge Base — India Local & Private AI (Verified Dec 21, 2026)
+# AI Knowledge Base — India Local & Private AI (Verified Dec 22, 2026)
 
-**Scope:** Coding models for local/private deployment in India — open-weight models plus closed/API-only models tracked for comparison — models, benchmarks, pricing, hardware, and cost to serve. **421 models** (CSV ranks 1-421, single source of truth), **250 open-weight** and **171 closed/API-only**, **308 with release dates — data as of **Dec 21, 2026**. Freshness: **53% of rows verified within 30 days** of that date (median Last Verified **Dec 3, 2026**) — the as-of date alone is just the newest row. All file prices use **₹95.12/USD** (standardized Aug 14, 2026). All benchmark scores are **vendor-reported** unless marked `AA` / `Scale` / `BenchLM` independent. **Last Update: Dec 21, 2026.**
+**Scope:** Coding models for local/private deployment in India — open-weight models plus closed/API-only models tracked for comparison — models, benchmarks, pricing, hardware, and cost to serve. **422 models** (CSV ranks 1-422, single source of truth), **250 open-weight** and **172 closed/API-only**, **309 with release dates — data as of **Dec 22, 2026**. Freshness: **53% of rows verified within 30 days** of that date (median Last Verified **Dec 3, 2026**) — the as-of date alone is just the newest row. All file prices use **₹95.12/USD** (standardized Aug 14, 2026). All benchmark scores are **vendor-reported** unless marked `AA` / `Scale` / `BenchLM` independent. **Last Update: Dec 22, 2026.**
 <!-- STATS:END -->
 
 <!-- INTRO:START -->
-**ai-tracker** — coding-model catalog for local/private deployment in India (250 open-weight, 171 closed/API-only for comparison): benchmarks, Q4 VRAM, ₹ pricing, and hardware fit. **421 models** (CSV ranks 1-421). Data as of Dec 21, 2026 · 4 of 421 rows re-checked against primary sources that day · 53% of rows verified within 30 days of that date.
+**ai-tracker** — coding-model catalog for local/private deployment in India (250 open-weight, 172 closed/API-only for comparison): benchmarks, Q4 VRAM, ₹ pricing, and hardware fit. **422 models** (CSV ranks 1-422). Data as of Dec 22, 2026 · 1 of 422 rows re-checked against primary sources that day · 53% of rows verified within 30 days of that date.
 <!-- INTRO:END -->
 
 - Live site: https://sachindeepcleaning-coder.github.io/ai-tracker/

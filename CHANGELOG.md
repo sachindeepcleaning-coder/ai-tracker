@@ -1,5 +1,9 @@
 # Changelog — coding_benchmarks.csv
 
+## Dec 22, 2026 — Kimi K3.2 Flash (422) added
+- Added **Kimi K3.2 Flash** (422) — Moonshot AI, GA Dec 22 2026 (kimi.ai/blog/kimi-k3-2-flash; Kimi Work/Code/Kimi.ai/app): first Flash-series model, smaller and cheaper than K3.1 Pro (row 340), optimized for Huawei Ascend 950DT + T-Head Zhenwu 890 inference; 1M ctx, native image+video input. $0.30/$1.20 per 1M ($0.006 cached). Weights + API planned in coming weeks (closed for now). Independent (AA): intelligence index 43 (level with K3.1 Pro), Terminal-Bench 4.1 57.1%, FrontierCode 30.3%, HLE-Diamond 39.3%
+- Catalog now 422 rows, 250 open-weight, 309 with release dates; data as of Dec 22, 2026 (test anchor advanced to Dec 22)
+
 ## Dec 21, 2026 — Claude Opus 5.6 (418), Sonnet 5.6 (419), GPT-6.2 Cyber (420), SubQ Savant 1.5 (421) added
 - Added **Claude Opus 5.6** (418) — Anthropic, GA Dec 21 2026 (API claude-opus-5-6): flagship successor to Opus 5.5 (row 274) for coding, analysis and design with strong vision/spatial skills; same $4/$20 pricing, thinking always on. Vendor/AA: Terminal-Bench 4.1 73.0, FrontierCode 2.0 57.6 (51% AA max run), TB-Science 79.3; intelligence index 65 (#1)
 - Added **Claude Sonnet 5.6** (419) — Anthropic, GA Dec 21 2026 (API claude-sonnet-5-6): Sonnet-class successor to Sonnet 5.5 (row 284) for high-volume coding and everyday knowledge work; new Free-plan default. Same $2/$10 pricing. Vendor: Terminal-Bench 4.1 67.9, FrontierCode 2.0 52.1, intelligence index 59
