@@ -1,5 +1,9 @@
 # Changelog — coding_benchmarks.csv
 
+## Dec 23, 2026 — Nemotron Labs Dory2.0-4B (423) added
+- Added **Nemotron Labs Dory2.0-4B** (423) — NVIDIA, OpenMDW 1.1 open weights Dec 20 2026 (HF nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16; NVFP4/GGUF builds Dec 22): 4B looped hybrid GDP language model succeeding Dory1.0 (row 316), 256K ctx, English; 1–4 loops per request balance accuracy/compute from one checkpoint (SWE-bench Verified 47.1 at 1 loop → 65.5 at 4 loops). Vendor (HF card, 4-loop): SWE Verified 65.5, Terminal-Bench 2.1 43.4, LiveCodeBench v6 79.9, AIME25 94.6. No API price published
+- Catalog now 423 rows, 251 open-weight, 310 with release dates; data as of Dec 23, 2026 (test anchor stays Dec 22)
+
 ## Dec 22, 2026 — Kimi K3.2 Flash (422) added
 - Added **Kimi K3.2 Flash** (422) — Moonshot AI, GA Dec 22 2026 (kimi.ai/blog/kimi-k3-2-flash; Kimi Work/Code/Kimi.ai/app): first Flash-series model, smaller and cheaper than K3.1 Pro (row 340), optimized for Huawei Ascend 950DT + T-Head Zhenwu 890 inference; 1M ctx, native image+video input. $0.30/$1.20 per 1M ($0.006 cached). Weights + API planned in coming weeks (closed for now). Independent (AA): intelligence index 43 (level with K3.1 Pro), Terminal-Bench 4.1 57.1%, FrontierCode 30.3%, HLE-Diamond 39.3%
 - Catalog now 422 rows, 250 open-weight, 309 with release dates; data as of Dec 22, 2026 (test anchor advanced to Dec 22)
