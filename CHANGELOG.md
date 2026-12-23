@@ -1,5 +1,9 @@
 # Changelog — coding_benchmarks.csv
 
+## Dec 23, 2026 (follow-up) — GLM-5.4 open weights released (row 382 updated)
+- Updated **GLM-5.4** (382): open weights published Dec 23 2026 after safety hardening (HF zai-org/GLM-5.4, 754B FP8 ~780GB; custom GLM-5.4 license with $10B/yr MaaS security-review gate). Was tracked proprietary/API-only since Nov 23; params/active/VRAM filled in (754B, ~32B est. active, ~390GB Q4), license cell rewritten, HF URL + re-verification stamp added. Counts as open-weight from now (open count 251 -> 252)
+- Catalog still 423 rows, now 252 open-weight, 310 with release dates; data as of Dec 23, 2026 (test anchor stays Dec 22)
+
 ## Dec 23, 2026 — Nemotron Labs Dory2.0-4B (423) added
 - Added **Nemotron Labs Dory2.0-4B** (423) — NVIDIA, OpenMDW 1.1 open weights Dec 20 2026 (HF nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16; NVFP4/GGUF builds Dec 22): 4B looped hybrid GDP language model succeeding Dory1.0 (row 316), 256K ctx, English; 1–4 loops per request balance accuracy/compute from one checkpoint (SWE-bench Verified 47.1 at 1 loop → 65.5 at 4 loops). Vendor (HF card, 4-loop): SWE Verified 65.5, Terminal-Bench 2.1 43.4, LiveCodeBench v6 79.9, AIME25 94.6. No API price published
 - Catalog now 423 rows, 251 open-weight, 310 with release dates; data as of Dec 23, 2026 (test anchor stays Dec 22)
