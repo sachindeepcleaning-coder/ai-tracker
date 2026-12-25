@@ -1,5 +1,13 @@
 # Changelog — coding_benchmarks.csv
 
+## Dec 25, 2026 — 5 models added (425-429): Ling-3.3-flash, Agent-Venus x2, Neutrino-2, LLM-jp-4.2-8B
+- Added **Ling-3.3-flash** (425) — inclusionAI (Ant Group), MIT open weights Dec 24 2026 (HF inclusionAI/Ling-3.3-flash): 560B total / 25B active hybrid-linear MoE, native multimodal text+image+video, 1M ctx. Vendor: AA Intelligence Index v5.1.1 41 (+11 vs Ling-3.2-flash), Terminal-Bench-Science 39.0, HLE Diamond 37.1. No API price yet
+- Added **Agent-Venus-125BA6B** (426) and **Agent-Venus-35BA3B** (427) — Ant Group Venus Team, open weights Dec 23 2026 (HF inclusionAI): multimodal MoE agents (125B/6B Qwen Community License 1.0; 35B/3B Apache 2.0), 256K ctx, tools/browser/desktop use. Vendor: 20-benchmark mean 68.2 / 64.3, OSWorld-Verified 85.9 / 83.1; no independent replication yet
+- Added **Neutrino-2** (428) — Fermion Research, Dec 23 2026 (HF FermionResearch/Neutrino-2): 26.4B Inkling-2-Mini compressed to 4.80GB, 131K ctx, Fermion Community License 1.1 (not open source). Vendor 9-benchmark avg 86.97 (98.8% of official), HumanEval+ 93.29, MMLU-Pro 82.20; unverified
+- Added **LLM-jp-4.2-8B Thinking** (429) — NII LLMC Japan, Apache 2.0 Dec 25 2026 (HF llm-jp/llm-jp-4.2-8b-thinking): 8.6B dense, 64K ctx, GGUF Q4_K_M 5.5GB. Vendor overall 67.14, SWE-bench Verified 38.70, LiveCodeBench v6 58.97. Research release
+- Updated **GLM-5.4** (382): HF LICENSE MaaS security-review cap lowered $10B -> $1B/yr revenue (spotted Dec 24)
+- Catalog now 429 rows; data as of Dec 25, 2026 (test anchor Dec 25)
+
 ## Dec 24, 2026 — Hy4.1 flash (424) added
 - Added **Hy4.1 flash** (424) — Tencent Hunyuan, Tencent Hy License 1.0 open weights Dec 22 2026 (HF tencent/Hy4.1-flash; INT4 variant too): 220B total (155.5B backbone + 63.5B Engram + DFly2.1 drafter) / ~12B active MoE (LatentMoE, 16 of 512 experts + shared), 1M ctx, text+image input; successor to Hy4 flash (row 367) with expanded WorkBuddy post-training. List $0.07/$0.281 per 1M ($0.003 cached); OpenRouter launch route $0.035/$0.1405. Vendor (HF card): OSWorld 2.1 74.9, MMLU 88.7, MMLU-Pro 71.1, MBPP-plus 73.7; Agent Arena #7 open overall, #6 open in Coding
 - Catalog now 424 rows, 253 open-weight, 311 with release dates; data as of Dec 24, 2026 (test anchor stays Dec 22)
