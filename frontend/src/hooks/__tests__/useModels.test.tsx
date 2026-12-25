@@ -74,8 +74,8 @@ describe('useModels wiring — regressions for #1, #2, #5, #8', () => {
     }
     // The count must stay far below the old inflated figure (60-71); it grows
     // only as rows cite new independent scores (e.g. Qwen4-35B-A3B via AA,
-    // Gemini Helium via AA — ceiling widened 35 -> 40 on 2026-12-18).
-    expect(stats.indep).toBeLessThan(40)
+    // Gemini Helium via AA — ceiling widened 35 -> 40 on 2026-12-18, 40 -> 45 on 2026-12-25 (Ling-3.3-flash AA score, Agent-Venus vendor comparisons)).
+    expect(stats.indep).toBeLessThan(45)
     expect(stats.indep).toBeGreaterThan(0)
   })
 
