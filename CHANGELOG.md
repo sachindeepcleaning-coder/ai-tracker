@@ -1,5 +1,10 @@
 # Changelog — coding_benchmarks.csv
 
+## Dec 26, 2026 — Ling-3.3-flash (425) enriched; CHANGELOG comment line restored
+- Enriched **Ling-3.3-flash** (425): API pricing verified ($0.35/$1.40 per 1M, Ant Ling price card Dec 25 2026: CNY 2.20/8.80, cache CNY 0.22) and HF-card scores added (Terminal-Bench 4.1 61.1 vendor, FrontierCode 23.9 in notes); license cell updated with pricing
+- Restored the mid-file `# See CHANGELOG.md for update history` comment line (file line 362, between ranks 360/361) dropped by the Dec 25 batch commit (ac5ff0e)
+- Catalog still 429 rows, 257 open-weight, 316 with release dates; data as of Dec 26, 2026 (test anchor stays Dec 25)
+
 ## Dec 25, 2026 — 5 models added (425-429): Ling-3.3-flash, Agent-Venus x2, Neutrino-2, LLM-jp-4.2-8B
 - Added **Ling-3.3-flash** (425) — inclusionAI (Ant Group), MIT open weights Dec 24 2026 (HF inclusionAI/Ling-3.3-flash): 560B total / 25B active hybrid-linear MoE, native multimodal text+image+video, 1M ctx. Vendor: AA Intelligence Index v5.1.1 41 (+11 vs Ling-3.2-flash), Terminal-Bench-Science 39.0, HLE Diamond 37.1. No API price yet
 - Added **Agent-Venus-125BA6B** (426) and **Agent-Venus-35BA3B** (427) — Ant Group Venus Team, open weights Dec 23 2026 (HF inclusionAI): multimodal MoE agents (125B/6B Qwen Community License 1.0; 35B/3B Apache 2.0), 256K ctx, tools/browser/desktop use. Vendor: 20-benchmark mean 68.2 / 64.3, OSWorld-Verified 85.9 / 83.1; no independent replication yet
