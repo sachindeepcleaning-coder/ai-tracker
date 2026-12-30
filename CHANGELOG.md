@@ -1,5 +1,11 @@
 # Changelog — coding_benchmarks.csv
 
+## Dec 30, 2026 — LLaDA3.0-Air-Preview (431) + Matilda Quokka 1 (430) added
+- Added **LLaDA3.0-Air-Preview** (431) — inclusionAI (Ant Group), MIT open weights Dec 30 2026 (HF inclusionAI/LLaDA3.0-Air-Preview): 124B total / 5.5B active block-diffusion MoE built on Ling-3.2-Air (hybrid attention KDA + Gated MLA), jointly trained next-token + masked block reconstruction with self-speculative decoding; 256K ctx. Vendor (HF card): SWE-bench Pro 51.98, Terminal-Bench 2.1 73.03, LiveCodeBench v6 79.52, GPQA Diamond 86.11, AIME 2026 93.33. No API price published
+- Added **Matilda Quokka 1** (430) — Maincode, Apache 2.0 open weights Dec 14 2026 (announced Dec 17; HF Maincode/Matilda-Quokka-1-40B): 39.1B dense retrofit transformer spliced from two pretrained Qwen 27B models (~8,800 GPU-hours base) + 0.46B image tower, 262K ctx. Vendor (Maincode harness): SWE-bench Verified 73.8, SWE-bench Pro 62.9, Terminal-Bench 2.1 71.2, IFBench 80.3. No API price published
+- Coding-only filter reaffirmed (user directive Dec 30): only models with real coding benchmarks are added going forward; existing non-coding rows (409-412, 420, 424, 427, 428) kept per user instruction
+- Catalog now 431 rows, 259 open-weight, 318 with release dates; data as of Dec 30, 2026 (test anchor advanced to Dec 30)
+
 ## Dec 26, 2026 — Ling-3.3-flash (425) enriched; CHANGELOG comment line restored
 - Enriched **Ling-3.3-flash** (425): API pricing verified ($0.35/$1.40 per 1M, Ant Ling price card Dec 25 2026: CNY 2.20/8.80, cache CNY 0.22) and HF-card scores added (Terminal-Bench 4.1 61.1 vendor, FrontierCode 23.9 in notes); license cell updated with pricing
 - Restored the mid-file `# See CHANGELOG.md for update history` comment line (file line 362, between ranks 360/361) dropped by the Dec 25 batch commit (ac5ff0e)

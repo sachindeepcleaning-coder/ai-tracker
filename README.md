@@ -1,11 +1,11 @@
 <!-- STATS:START -->
 # AI Knowledge Base — India Local & Private AI (Verified Dec 30, 2026)
 
-**Scope:** Coding models for local/private deployment in India — open-weight models plus closed/API-only models tracked for comparison — models, benchmarks, pricing, hardware, and cost to serve. **430 models** (CSV ranks 1-430, single source of truth), **258 open-weight** and **172 closed/API-only**, **316 with release dates — data as of **Dec 30, 2026**. Freshness: **54% of rows verified within 30 days** of that date (median Last Verified **Dec 3, 2026**) — the as-of date alone is just the newest row. All file prices use **₹95.12/USD** (standardized Aug 14, 2026). All benchmark scores are **vendor-reported** unless marked `AA` / `Scale` / `BenchLM` independent. **Last Update: Dec 30, 2026.**
+**Scope:** Coding models for local/private deployment in India — open-weight models plus closed/API-only models tracked for comparison — models, benchmarks, pricing, hardware, and cost to serve. **431 models** (CSV ranks 1-431, single source of truth), **259 open-weight** and **172 closed/API-only**, **318 with release dates — data as of **Dec 30, 2026**. Freshness: **54% of rows verified within 30 days** of that date (median Last Verified **Dec 3, 2026**) — the as-of date alone is just the newest row. All file prices use **₹95.12/USD** (standardized Aug 14, 2026). All benchmark scores are **vendor-reported** unless marked `AA` / `Scale` / `BenchLM` independent. **Last Update: Dec 30, 2026.**
 <!-- STATS:END -->
 
 <!-- INTRO:START -->
-**ai-tracker** — coding-model catalog for local/private deployment in India (258 open-weight, 172 closed/API-only for comparison): benchmarks, Q4 VRAM, ₹ pricing, and hardware fit. **430 models** (CSV ranks 1-430). Data as of Dec 30, 2026 · 1 of 430 rows re-checked against primary sources that day · 54% of rows verified within 30 days of that date.
+**ai-tracker** — coding-model catalog for local/private deployment in India (259 open-weight, 172 closed/API-only for comparison): benchmarks, Q4 VRAM, ₹ pricing, and hardware fit. **431 models** (CSV ranks 1-431). Data as of Dec 30, 2026 · 2 of 431 rows re-checked against primary sources that day · 54% of rows verified within 30 days of that date.
 <!-- INTRO:END -->
 
 - Live site: https://sachindeepcleaning-coder.github.io/ai-tracker/
