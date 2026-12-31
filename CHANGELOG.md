@@ -1,5 +1,10 @@
 # Changelog — coding_benchmarks.csv
 
+## Dec 31, 2026 — Agnes 3.1 Pro (432) + Agnes 3.1 Flash (433) added
+- Added **Agnes 3.1 Pro** (432) — Agnes AI, open weights Dec 31 2026 (HF Agnes-AI/Agnes-3.1-Pro): multimodal MoE, ~147B language model with ~8.3B activated per token plus a 51B n-gram embedding table and 0.45B vision encoder (~198B in all), 1M ctx, text+image+video input, selectable thinking effort. Vendor (HF card): Terminal-Bench 4.1 66.3, HLE-Diamond 73.9. No API price published
+- Added **Agnes 3.1 Flash** (433) — Agnes AI, Apache 2.0 open weights Dec 31 2026 (HF Agnes-AI/Agnes-3.1-Flash): fast sparse MoE vision-language model, ~42B language model with ~4.4B activated per token plus a 20B n-gram embedding table, 0.9B MTP module and 0.45B vision encoder (~63B in all), 1,048,576 ctx, text+image+video input. Vendor (HF card): Terminal-Bench 4.1 32.8, GPQA Diamond 85.86, HLE-Diamond 23.80. No API price published
+- Catalog now 433 rows, 260 open-weight, 320 with release dates; data as of Dec 31, 2026 (test anchor advanced to Dec 31)
+
 ## Dec 30, 2026 — LLaDA3.0-Air-Preview (431) + Matilda Quokka 1 (430) added
 - Added **LLaDA3.0-Air-Preview** (431) — inclusionAI (Ant Group), MIT open weights Dec 30 2026 (HF inclusionAI/LLaDA3.0-Air-Preview): 124B total / 5.5B active block-diffusion MoE built on Ling-3.2-Air (hybrid attention KDA + Gated MLA), jointly trained next-token + masked block reconstruction with self-speculative decoding; 256K ctx. Vendor (HF card): SWE-bench Pro 51.98, Terminal-Bench 2.1 73.03, LiveCodeBench v6 79.52, GPQA Diamond 86.11, AIME 2026 93.33. No API price published
 - Added **Matilda Quokka 1** (430) — Maincode, Apache 2.0 open weights Dec 14 2026 (announced Dec 17; HF Maincode/Matilda-Quokka-1-40B): 39.1B dense retrofit transformer spliced from two pretrained Qwen 27B models (~8,800 GPU-hours base) + 0.46B image tower, 262K ctx. Vendor (Maincode harness): SWE-bench Verified 73.8, SWE-bench Pro 62.9, Terminal-Bench 2.1 71.2, IFBench 80.3. No API price published
