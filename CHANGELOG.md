@@ -1,5 +1,10 @@
 # Changelog — coding_benchmarks.csv
 
+## Dec 31, 2026 (follow-up) — River-1-Base (434) + Grok 5 (435) added
+- Added **River-1-Base** (434) — River AI, River Open Model License open weights Dec 31 2026 (HF riverai-org/River-1-Base): 2.66T-parameter MoE foundation model (52.8B active per token, 50.4x sparsity; 62 layers, 1,536 experts top-16 + 2 shared; Engram conditional memory ~235B), native 1M ctx, trained from scratch on 15.42T tokens in ~60 days on 2,304 GB300 GPUs by a four-person team; base checkpoint (not instruction-tuned). Vendor (HF card, greedy pre-instruction-tuning): SWE-bench Verified Func execution 59.91 (vs DeepSeek-V4-Pro-Base 44.40), MATH four-shot 82.18, GPQA Diamond Base 57.07. No API price published
+- Added **Grok 5** (435) — xAI (SpaceXSI), beta Dec 31 2026 for Ultra subscribers + invited testers (closed weights; $2/$6 list, 50% off during beta): frontier model for coding, engineering and knowledge work. Vendor (SpaceX launch table): Terminal-Bench 4.1 67.7, CodeBench 4.1 67.5, SWE-Marathon v1.2 85.0, HLE-Diamond 60.2; intelligence index 60 (AA, #4 overall). Still in beta; full GA pending
+- Catalog now 435 rows, 261 open-weight, 322 with release dates; data as of Dec 31, 2026 (test anchor stays Dec 31)
+
 ## Dec 31, 2026 — Agnes 3.1 Pro (432) + Agnes 3.1 Flash (433) added
 - Added **Agnes 3.1 Pro** (432) — Agnes AI, open weights Dec 31 2026 (HF Agnes-AI/Agnes-3.1-Pro): multimodal MoE, ~147B language model with ~8.3B activated per token plus a 51B n-gram embedding table and 0.45B vision encoder (~198B in all), 1M ctx, text+image+video input, selectable thinking effort. Vendor (HF card): Terminal-Bench 4.1 66.3, HLE-Diamond 73.9. No API price published
 - Added **Agnes 3.1 Flash** (433) — Agnes AI, Apache 2.0 open weights Dec 31 2026 (HF Agnes-AI/Agnes-3.1-Flash): fast sparse MoE vision-language model, ~42B language model with ~4.4B activated per token plus a 20B n-gram embedding table, 0.9B MTP module and 0.45B vision encoder (~63B in all), 1,048,576 ctx, text+image+video input. Vendor (HF card): Terminal-Bench 4.1 32.8, GPQA Diamond 85.86, HLE-Diamond 23.80. No API price published
